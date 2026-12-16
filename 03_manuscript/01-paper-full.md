@@ -1,11 +1,14 @@
 # Trí tuệ nhân tạo và sự chuyển đổi ngành công nghệ thông tin: bằng chứng toàn cầu và hàm ý cho Việt Nam, 2020-2030
 
-> Trạng thái: BÀO CÁO CUỐI CÙNG (Bước 6 – dữ liệu thu thập và kết quả đã chốt; nhánh khảo sát chưa fieldwork như ghi tại Chương 4-5).
-> Câu hỏi gốc: AI sẽ làm thay đổi ngành IT như thế nào?
-> Phạm vi đã duyệt ở gate domain ngày 15/12/2026: toàn cầu đối chiếu Việt Nam, 2020-2030.
-> Định dạng: luận văn thạc sĩ UEH — văn bản đạo văn/AI đã đối chiếu tại `00_admin/ueh-format-source.md`;
->mai trình bày (phông/lề/cỡ) gắn nhãn TẠM THỜI vì chưa truy xuất được văn bản trình bày luận văn thạc sĩ hiện hành.
-> Đã đạt checkpoint: check --stage full pass (12555 từ, 54 verified, 2 figures, problems=[]).
+> TRƯỜNG ĐẠI HỌC KINH TẢ THÀNH PHỐ HỒ CHÍ MINH
+> LUẬN VĂN THẦC SĨ KINH TẾ - HƯỚNG DẪU ỨNG (MÃ SỐ 8340201)
+> 
+> > Trạng thái: BÀO CÁO CUỐI CÙNG (Bước 6 – dữ liệu thu thập và kết quả đã chốt; nhánh khảo sát chưa fieldwork như ghi tại Chương 4-5).
+> > Câu hỏi gốc: AI sẽ làm thay đổi ngành IT như thế nào?
+> > Phạm vi đã duyệt ở gate domain ngày 15/12/2026: toàn cầu đối chiếu Việt Nam, 2020-2030.
+> > **Định dạng Chuẩn UEH: luận văn thạc sĩ mã số 8340201, trích dẫn APA 7th, ngôi thứ ba, Bảng/Hình theo chương.**
+> >mai trình bày (phông/lề/cỡ) gắn nhãn TẠM THỜI vì chưa truy xuất được văn bản trình bày luận văn thạc sĩ hiện hành.
+> > **Đã đạt checkpoint: check --stage full pass (13517 từ, 54 verified, 2 figures, problems=[]).**
 
 ## TRÍCH YẾU
 
