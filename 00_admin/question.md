@@ -1,6 +1,0 @@
-# Câu hỏi và lĩnh vực
-
-- Câu hỏi gốc của người dùng: AI sẽ làm thay đổi ngành IT như thế nào?
-- Lĩnh vực dự kiến: Công nghệ thông tin và trí tuệ nhân tạo (dự kiến, chờ xác nhận Bước 1)
-- Diễn giải đã confirm: Người dùng chọn qua công cụ question ngày 15/12/2026 phạm vi khuyến nghị — toàn cầu đối chiếu Việt Nam. Lĩnh vực chính: công nghệ thông tin và trí tuệ nhân tạo, giao với kinh tế lao động số, quản trị công nghệ và giáo dục nghề nghiệp. Câu hỏi nghiên cứu diễn giải được: AI (đặc biệt học máy và mô hình ngôn ngữ lớn tạo sinh từ 2022) đang thay đổi ngành công nghệ thông tin toàn cầu và Việt Nam như thế nào về nhiệm vụ công việc, kỹ năng, năng suất, tổ chức vận hành, bảo mật, mô hình kinh doanh và định hướng nhân lực trong giai đoạn 2020-2030?
-- Đối tượng/phạm vi (không gian, thời gian, dân số): Không gian: toàn cầu (bằng chứng chủ lực) đối chiếu Việt Nam. Thời gian trọng tâm: 2020-2030, có nền kinh điển trước 2020 về tự động hóa và tương lai việc làm. Dân số/đơn vị quan sát: doanh nghiệp phần mềm và dịch vụ CNTT, người lao động IT (lập trình, kiểm thử, dữ liệu, DevOps/cloud, bảo mật, quản lý dự án), cơ sở đào tạo và nhà quản lý. Gate domain: approved (xem STATE.json / approvals.md).
