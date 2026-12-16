@@ -1,2 +1,0 @@
-https://remotive.io/api/remote-jobs?category=software-development&limit=1000
-HTTP Error 526: <none>

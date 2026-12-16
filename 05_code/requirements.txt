@@ -1,2 +1,0 @@
-# Step 5 pipeline uses Python standard library + matplotlib only.
-matplotlib==3.10.7
