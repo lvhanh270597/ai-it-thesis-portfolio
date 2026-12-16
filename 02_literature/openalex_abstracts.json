@@ -1,0 +1,262 @@
+[
+ {
+  "doi": "10.1162/003355303322552801",
+  "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
+  "authors": [
+   "David Autor",
+   "Frank S. Levy",
+   "Richard J. Murnane"
+  ],
+  "year": 2003,
+  "abstract": "We apply an understanding of what computers do to study how computerization alters job skill demands. We argue that computer capital (1) substitutes for workers in performing cognitive and manual tasks that can be accomplished by following explicit rules; and (2) complements workers in performing nonroutine problem-solving and complex communications tasks. Provided that these tasks are imperfect substitutes, our model implies measurable changes in the composition of job tasks, which we explore using representative data on task input for 1960 to 1998. We find that within industries, occupations, and education groups, computerization is associated with reduced labor input of routine manual and routine cognitive tasks and increased labor input of nonroutine cognitive tasks. Translating task shifts into education demand, the model can explain 60 percent of the estimated relative demand shift favoring college labor during 1970 to 1998. Task changes within nominally identical occupations account for almost half of this impact."
+ },
+ {
+  "doi": "10.1016/j.techfore.2016.08.019",
+  "title": "The future of employment: How susceptible are jobs to computerisation?",
+  "authors": [
+   "Carl Benedikt Frey",
+   "Michael A. Osborne"
+  ],
+  "year": 2016,
+  "abstract": ""
+ },
+ {
+  "doi": "10.1086/718327",
+  "title": "Artificial Intelligence and Jobs: Evidence from Online Vacancies",
+  "authors": [
+   "Daron Acemoğlu",
+   "David Autor",
+   "Jonathon Hazell",
+   "Pascual Restrepo"
+  ],
+  "year": 2022,
+  "abstract": "We study the impact of artificial intelligence (AI) on labor markets using establishment-level data on the near universe of online vacancies in the United States from 2010 onward. There is rapid growth in AI-related vacancies over 2010–18 that is driven by establishments whose workers engage in tasks compatible with AI’s current capabilities. As these AI-exposed establishments adopt AI, they simultaneously reduce hiring in non-AI positions and change the skill requirements of remaining postings. While visible at the establishment level, the aggregate impacts of AI-labor substitution on employment and wage growth in more exposed occupations and industries is currently too small to be detectable."
+ },
+ {
+  "doi": "10.1126/science.adj0998",
+  "title": "GPTs are GPTs: Labor market impact potential of LLMs",
+  "authors": [
+   "Tyna Eloundou",
+   "Sam Manning",
+   "Pamela Mishkin",
+   "Daniel Rock"
+  ],
+  "year": 2024,
+  "abstract": "Research is needed to estimate how jobs may be affected."
+ },
+ {
+  "doi": "10.1016/j.techfore.2025.124042",
+  "title": "Skills or degree? The rise of skill-based hiring for AI and green jobs",
+  "authors": [
+   "Matthew Bone",
+   "Eugenia González Ehlinger",
+   "Fabian Stephany"
+  ],
+  "year": 2025,
+  "abstract": "Emerging professions in fields like Artificial Intelligence (AI) and sustainability (green jobs) are experiencing labour shortages as industry demand outpaces labour supply. In this context, our study aims to understand whether employers have begun focusing more on individual skills rather than formal qualifications in their recruitment processes. We analysed a large time-series dataset of approximately eleven million online job vacancies in the UK from 2018 to mid-2024, drawing on diverse literature on technological change and labour market signalling. Our findings provide evidence that employers have initiated “skill-based hiring” for AI roles, adopting more flexible hiring practices to expand the available talent pool. From 2018 to 2023, demand for AI roles grew by 21 % as a proportion of all postings (and accelerated into 2024). Simultaneously, mentions of university education requirements for AI roles declined by 15 %. Our regression analysis shows that university degrees have a significantly lower wage premium for both AI and green roles. In contrast, AI skills command a wage premium of 23 %, exceeding the value of degrees up until the PhD-level (33 %). In occupations with high demand for AI skills, the premium for skills is high, and the reward for degrees is relatively low. We recommend leveraging alternative skill-building formats such as apprenticeships , on-the-job training, MOOCs , vocational education and training, micro-certificates, and online bootcamps to fully utilise human capital and address talent shortages."
+ },
+ {
+  "doi": "10.1787/88684e36-en",
+  "title": "Artificial intelligence and the changing demand for skills in the labour market",
+  "authors": [
+   "Andrew Green"
+  ],
+  "year": 2024,
+  "abstract": "Most workers who will be exposed to artificial intelligence (AI) will not require specialised AI skills (e.g. machine learning, natural language processing, etc.). Even so, AI will change the tasks these workers do, and the skills they require. This report provides first estimates for the effect of artificial intelligence on the demand for skills in jobs that do not require specialised AI skills. The results show that the skills most demanded in occupations highly exposed to AI are management and business skills. These include skills in general project management, finance, administration and clerical tasks. The results also show that there have been increases over time in the demand for these skills in occupations highly exposed to AI. For example, the share of vacancies in these occupations that demand at least one emotional, cognitive or digital skill has increased by 8 percentage points. However, using a panel of establishments (which induces plausibly exogenous variation in AI exposure), the report finds evidence that the demand for these skills is beginning to fall."
+ },
+ {
+  "doi": "10.1596/1813-9450-9567",
+  "title": "Firm-Level Technology Adoption in Vietnam",
+  "authors": [
+   "Diego Comín",
+   "Xavier Cirera",
+   "Kyung Min Lee",
+   "Márcio Cruz",
+   "Antonio Martins-Neto"
+  ],
+  "year": 2021,
+  "abstract": "This paper describes the results of a new firm survey to measure technology use and adoption implemented prior to the COVID-19 pandemic in Vietnam. It analyzes the use and adoption of technology among Vietnamese firms and identifies some of the key barriers to adoption and diffusion. The analysis offers new and important stylized facts on firm-level use of technologies. First, although access to the internet is almost universal in Vietnam, firms had low digital readiness to face the COVID-19 pandemic; and the share of establishments with their own website, social media, and cloud computing is still small. Second, the use of Industry 4.0 technologies is incipient. Third, the technology gap with the use of frontier technologies in some general business functions, such as quality control, production planning, sales, and sourcing and procurement, is large. Fourth, the manufacturing sector faces the largest technological gap, larger than services and agricultural firms. The analysis of the main barriers and drivers to technology adoption and use shows the importance of good management quality for technology adoption, and that there is a technology premium associated with exporting activities. Finally, the analysis also shows that firms are largely unaware of the available public policy support for technology upgrading."
+ },
+ {
+  "doi": "10.1109/icse-fose59343.2023.00008",
+  "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+  "authors": [
+   "Angela Fan",
+   "Beliz U. Gokkaya",
+   "Mark Harman",
+   "Mitya Lyubarskiy",
+   "Shubho Sengupta",
+   "Shin Yoo",
+   "Jie M. Zhang"
+  ],
+  "year": 2023,
+  "abstract": "This paper provides a survey of the emerging area of Large Language Models (LLMs) for Software Engineering (SE). It also sets out open research challenges for the application of LLMs to technical problems faced by software engineers. LLMs' emergent properties bring novelty and creativity with applications right across the spectrum of Software Engineering activities including coding, design, requirements, repair, refactoring, performance improvement, documentation and analytics. However, these very same emergent properties also pose significant technical challenges; we need techniques that can reliably weed out incorrect solutions, such as hallucinations. Our survey reveals the pivotal role that hybrid techniques (traditional SE plus LLMs) have to play in the development and deployment of reliable, efficient and effective LLM-based SE."
+ },
+ {
+  "doi": "10.1145/3491101.3519665",
+  "title": "Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models",
+  "authors": [
+   "Priyan Vaithilingam",
+   "Tianyi Zhang",
+   "Elena Leah Glassman"
+  ],
+  "year": 2022,
+  "abstract": "Recent advances in Large Language Models (LLM) have made automatic code generation possible for real-world programming tasks in general-purpose programming languages such as Python. However, there are few human studies on the usability of these tools and how they fit the programming workflow. In this work, we conducted a within-subjects user study with 24 participants to understand how programmers use and perceive Copilot, a LLM-based code generation tool. We found that, while Copilot did not necessarily improve the task completion time or success rate, most participants preferred to use Copilot in daily programming tasks, since Copilot often provided a useful starting point and saved the effort of searching online. However, participants did face difficulties in understanding, editing, and debugging code snippets generated by Copilot, which significantly hindered their task-solving effectiveness. Finally, we highlighted several promising directions for improving the design of Copilot based on our observations and participants’ feedback."
+ },
+ {
+  "doi": "10.1145/3597503.3639187",
+  "title": "Using an LLM to Help With Code Understanding",
+  "authors": [
+   "Daye Nam",
+   "Andrew Macvean",
+   "Vincent Josua Hellendoorn",
+   "Bogdan Vasilescu",
+   "Brad A. Myers"
+  ],
+  "year": 2024,
+  "abstract": "Understanding code is challenging, especially when working in new and complex development environments. Code comments and documentation can help, but are typically scarce or hard to navigate. Large language models (LLMs) are revolutionizing the process of writing code. Can they do the same for helping understand it? In this study, we provide a first investigation of an LLM-based conversational UI built directly in the IDE that is geared towards code understanding. Our IDE plugin queries OpenAI's GPT-3.5-turbo model with four high-level requests without the user having to write explicit prompts: to explain a highlighted section of code, provide details of API calls used in the code, explain key domain-specific terms, and provide usage examples for an API. The plugin also allows for open-ended prompts, which are automatically contextualized to the LLM with the program being edited. We evaluate this system in a user study with 32 participants, which confirms that using our plugin can aid task completion more than web search. We additionally provide a thorough analysis of the ways developers use, and perceive the usefulness of, our system, among others finding that the usage and benefits differ between students and professionals. We conclude that in-IDE prompt-less interaction with LLMs is a promising future direction for tool builders."
+ },
+ {
+  "doi": "10.1145/3597503.3639219",
+  "title": "Evaluating Large Language Models in Class-Level Code Generation",
+  "authors": [
+   "Xueying Du",
+   "Mingwei Liu",
+   "Kaixin Wang",
+   "Hanlin Wang",
+   "Liu Jun-wei",
+   "Yixuan Chen",
+   "Jiayi Feng",
+   "Chaofeng Sha",
+   "Xin Peng",
+   "Yiling Lou"
+  ],
+  "year": 2024,
+  "abstract": "Recently, many large language models (LLMs) have been proposed, showing advanced proficiency in code generation. Meanwhile, many efforts have been dedicated to evaluating LLMs on code generation benchmarks such as HumanEval. Although being very helpful for comparing different LLMs, existing evaluation focuses on a simple code generation scenario (i.e., function-level or statement-level code generation), which mainly asks LLMs to generate one single code unit (e.g., a function or a statement) for the given natural language description. Such evaluation focuses on generating independent and often small-scale code units, thus leaving it unclear how LLMs perform in real-world software development scenarios. To fill this knowledge gap, we make the first attempt to evaluate LLMs in a more challenging code generation scenario, i.e., class-level code generation. Compared with existing code generation benchmarks, it better reflects real-world software development scenarios due to it comprising broader contextual dependencies and multiple, interdependent units of code. We first manually construct the first class-level code generation benchmark ClassEval of 100 class-level Python code generation tasks with approximately 500 person-hours. Based on the new benchmark ClassEval, we then perform the first study of 11 state-of-the-art LLMs on class-level code generation. Based on our results, we find that all LLMs perform much worse on class-level code generation compared to the method-level. While GPT models still dominate other LLMs on class-level code generation, the performance rankings of other models on method-level code generation no longer holds for class-level code generation. Besides, most models (except GPT models) perform better when generating the class method by method; and they have the limited ability of generating dependent code. Based on our findings, we call for software engineering (SE) researchers' expertise to build more LLM benchmarks based on practical and complicated software development scenarios."
+ },
+ {
+  "doi": "10.1145/3696630.3730566",
+  "title": "Human-AI Collaboration in Software Development: A Mixed-Methods Study of Developers’ Use of GitHub Copilot and ChatGPT",
+  "authors": [
+   "Viktoria Gulliksen Stray",
+   "Astri Barbala",
+   "Viggo Tellefsen Wivestad"
+  ],
+  "year": 2025,
+  "abstract": "The integration of AI-powered coding assistants into software development presents both opportunities and challenges. These tools promise enhanced productivity and code quality while introducing significant concerns related to workflow integration, accuracy, reliability, and ethical considerations. This study investigates how software developers interact with Generative AI (GenAI) tools in a large-scale public sector organization. Using a mixed-methods approach, we analyze 13 interviews and a survey with 114 respondents to explore the impact of GitHub Copilot (IDE-integrated AI) and ChatGPT (conversational AI assistant) on software engineering workflows. The Human-AI Collaboration and Adaptation Framework (HACAF) is central to our analysis, which integrates insights from several technology acceptance models and theories. Our findings reveal that compatibility within existing workflows plays a crucial role in effectively utilizing GenAI tools. We explore individual, technological, and social factors that influence the adoption of these tools, highlighting the importance of organizational support and collective user patterns within teams. By studying both users and non-users, we provide insights into the factors driving GenAI adoption and the barriers preventing full integration. Our findings contribute to discussions on AI-enhanced IDEs, human-AI collaboration in coding, and the evolving role of LLM-based assistants in modern software development."
+ },
+ {
+  "doi": "10.1109/forge66646.2025.00033",
+  "title": "How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineering",
+  "authors": [
+   "Christoph Treude",
+   "Marco Aurélio Gerosa"
+  ],
+  "year": 2025,
+  "abstract": "Artificial intelligence (AI), including large language models and generative AI, is emerging as a significant force in software development, offering developers powerful tools that span the entire development lifecycle. Although software engineering research has extensively studied AI tools in software development, the specific types of interactions between developers and these AI-powered tools have only recently begun to receive attention. Understanding and improving these interactions has the potential to enhance productivity, trust, and efficiency in AI-driven workflows. In this paper, we propose a taxonomy of interaction types between developers and AI tools, identifying eleven distinct interaction types, such as auto-complete code suggestions, command-driven actions, and conversational assistance. Building on this taxonomy, we outline a research agenda focused on optimizing AI interactions, improving developer control, and addressing trust and usability challenges in AI-assisted development. By establishing a structured foundation for studying developer-AI interactions, this paper aims to stimulate research on creating more effective, adaptive AI tools for software development."
+ },
+ {
+  "doi": "10.1109/access.2020.2968045",
+  "title": "Harnessing Artificial Intelligence Capabilities to Improve Cybersecurity",
+  "authors": [
+   "Sherali Zeadally",
+   "Erwin Adi",
+   "Zubair Ahmed Baig",
+   "Imran Ali Khan"
+  ],
+  "year": 2020,
+  "abstract": "Cybersecurity is a fast-evolving discipline that is always in the news over the last decade, as the number of threats rises and cybercriminals constantly endeavor to stay a step ahead of law enforcement. Over the years, although the original motives for carrying out cyberattacks largely remain unchanged, cybercriminals have become increasingly sophisticated with their techniques. Traditional cybersecurity solutions are becoming inadequate at detecting and mitigating emerging cyberattacks. Advances in cryptographic and Artificial Intelligence (AI) techniques (in particular, machine learning and deep learning) show promise in enabling cybersecurity experts to counter the ever-evolving threat posed by adversaries. Here, we explore AI's potential in improving cybersecurity solutions, by identifying both its strengths and weaknesses. We also discuss future research opportunities associated with the development of AI techniques in the cybersecurity field across a range of application domains."
+ },
+ {
+  "doi": "10.1109/access.2022.3204171",
+  "title": "Explainable Artificial Intelligence in CyberSecurity: A Survey",
+  "authors": [
+   "Nicola Capuano",
+   "Giuseppe Fenza",
+   "Vincenzo Loia",
+   "Claudio Stanzione"
+  ],
+  "year": 2022,
+  "abstract": "Nowadays, Artificial Intelligence (AI) is widely applied in every area of human being’s daily life. Despite the AI benefits, its application suffer from the opacity of complex internal mechanisms and doesn’t satisfy by design the principles of Explainable Artificial Intelligence (XAI). The lack of transparency further exacerbates the problem in the field of Cybersecurity because entrusting crucial decisions to a system that cannot explain itself presents obvious dangers. There are several methods in the literature capable of providing explainability of AI results. Anyway, the application of XAI in Cybersecurity can be a double-edged sword. It substantially improves the Cybersecurity practices but simultaneously leaves the system vulnerable to adversary attacks. Therefore, there is a need to analyze the state-of-the-art of XAI methods in Cybersecurity to provide a clear vision for future research. This study presents an in-depth examination of the application of XAI in Cybersecurity. It considers more than 300 papers to comprehensively analyze the main Cybersecurity application fields, like Intrusion Detection Systems,Malware detection, Phishing and Spam detection, BotNets detection, Fraud detection, Zero-Day vulnerabilities, Digital Forensics and Crypto-Jacking. Specifically, this study focuses on the explainability methods adopted or proposed in these fields, pointing out promising works and new challenges."
+ },
+ {
+  "doi": "10.1038/s42256-019-0109-1",
+  "title": "Trusting artificial intelligence in cybersecurity is a double-edged sword",
+  "authors": [
+   "Mariarosaria Taddeo",
+   "Tom McCutcheon",
+   "Luciano Floridi"
+  ],
+  "year": 2019,
+  "abstract": ""
+ },
+ {
+  "doi": "10.1109/access.2020.3013145",
+  "title": "Artificial Intelligence for Cybersecurity: A Systematic Mapping of Literature",
+  "authors": [
+   "Isaac Wiafe",
+   "Felix Nti Koranteng",
+   "Emmanuel Nyarko Obeng",
+   "Nana Assyne",
+   "Abigail Wiafe",
+   "Stephen R. Gulliver"
+  ],
+  "year": 2020,
+  "abstract": "Due to the ever-increasing complexities in cybercrimes, there is the need for cybersecurity methods to be more robust and intelligent. This will make defense mechanisms to be capable of making real-time decisions that can effectively respond to sophisticated attacks. To support this, both researchers and practitioners need to be familiar with current methods of ensuring cybersecurity (CyberSec). In particular, the use of artificial intelligence for combating cybercrimes. However, there is lack of summaries on artificial intelligent methods for combating cybercrimes. To address this knowledge gap, this study sampled 131 articles from two main scholarly databases (ACM digital library and IEEE Xplore). Using a systematic mapping, the articles were analyzed using quantitative and qualitative methods. It was observed that artificial intelligent methods have made remarkable contributions to combating cybercrimes with significant improvement in intrusion detection systems. It was also observed that there is a reduction in computational complexity, model training times and false alarms. However, there is a significant skewness within the domain. Most studies have focused on intrusion detection and prevention systems, and the most dominant technique used was support vector machines. The findings also revealed that majority of the studies were published in two journal outlets. It is therefore suggested that to enhance research in artificial intelligence for CyberSec, researchers need to adopt newer techniques and also publish in other related outlets."
+ },
+ {
+  "doi": "10.5465/amr.2018.0072",
+  "title": "Artificial Intelligence and Management: The Automation-Augmentation Paradox",
+  "authors": [
+   "Sebastian Raisch",
+   "Sebastian Maximillian Krakowski"
+  ],
+  "year": 2020,
+  "abstract": "Taking three recent business books on artificial intelligence (AI) as a starting point, we explore the automation and augmentation concepts in the management domain. Whereas automation implies that machines take over a human task, augmentation means that humans collaborate closely with machines to perform a task. Taking a normative stance, the three books advise organizations to prioritize augmentation, which they relate to superior performance. Using a more comprehensive paradox theory perspective, we argue that, in the management domain, augmentation cannot be neatly separated from automation. These dual AI applications are interdependent across time and space, creating a paradoxical tension. Overemphasizing either augmentation or automation fuels reinforcing cycles with negative organizational and societal outcomes. However, if organizations adopt a broader perspective comprising both automation and augmentation, they could deal with the tension and achieve complementarities that benefit business and society. Drawing on our insights, we conclude that management scholars need to be involved in research on the use of AI in organizations. We also argue that a substantial change is required in how AI research is currently conducted in order to develop meaningful theory and to provide practice with sound advice."
+ },
+ {
+  "doi": "10.1016/j.ssaho.2025.102294",
+  "title": "Educational investment and technology adoption: impact on workforce skills and firm productivity in Vietnam",
+  "authors": [
+   "Hang Thi Trinh"
+  ],
+  "year": 2025,
+  "abstract": "Purpose This study explores how educational investment impacts technology adoption and firm productivity in Vietnam. While higher education is linked to better adaptability to new technologies, its direct effect on business efficiency remains unclear. This research investigates the impact of industry-specific education and skills on wage growth and firm performance, particularly in sectors undergoing technological transformation. Design/methodology/approach This study utilizes the Vietnam Household Living Standards Survey (VHLSS) and Historical Adoption of Technology (HATCH) data to employ instrumental variable analysis, assessing the causal impact of education on technology adoption and wage growth. Sectoral and worker-level data help identify long-term productivity trends. Findings Using linked VHLSS worker records and an industry-year technology exposure index from HATCH, we demonstrate that higher educational attainment is associated with greater absorptive capacity; however, increases in technology exposure are followed by short-term declines in earnings growth for incumbent workers. Differences by education are modest in our estimates and are not systematically smaller for higher-educated workers. These results reconcile the role of education in capability building with the adjustment costs associated with technological transitions. We do not report a separate productivity model, so we refrain from making quantitative claims about province-level productivity effects in this paper. Research limitations/implications The study relies on secondary data, limiting control over unobserved variables affecting technology adoption. Originality/value This study provides new causal evidence on the link between education, technology adoption, and firm productivity in a developing economy."
+ },
+ {
+  "doi": "10.1787/ac1bebf0-en",
+  "title": "Six questions about the demand for artificial intelligence skills in labour markets",
+  "authors": [
+   "Fabio Manca"
+  ],
+  "year": 2023,
+  "abstract": "This study responds to six key questions about the impact that the demand for Artificial Intelligence (AI) skills is having on labour markets. What are the occupations where AI skills are most relevant? How do different AI-relevant skills combine in job requirements? How quickly is the demand for AI-related skills diffusing across labour markets and what is the relationship between AI skill demands and the demand for cognitive skills across jobs? Finally, are AI skills leading to a wage premium and how different are the wage returns associated with AI and routine skills? To shed light on these aspects, this study leverages Natural Language Processing (NLP) algorithms to analyse the information contained in millions of job postings collected from the internet."
+ },
+ {
+  "doi": "10.1109/tts.2025.3567143",
+  "title": "AI Ethics and Governance in the Job Market: Trends, Skills, and Sectoral Demand",
+  "authors": [
+   "Lucas J. Wiese",
+   "Sonali Subbu Rathinam",
+   "Matthias Oschinski",
+   "Bryan DeWitt",
+   "Daniel S. Schiff"
+  ],
+  "year": 2025,
+  "abstract": "Demand for an AI-literate workforce has surged, in large part to counter a growing skills gap. Meanwhile, expertise in ethical and governance dimensions of AI is increasingly deemed crucial to handle various organizational, regulatory, and social concerns. However, the focus of AI literacy efforts to date has been primarily technical. This paper helps close this gap by providing the first large-scale analysis of AI ethics and governance skills sought by employers in the labor market. Drawing on more than four million job postings for AI-related professions over the years 2018-2023, we provide an empirically-grounded characterization of AI ethics and governance competencies and perform associated descriptive analyses. We find that professionals with AI ethics and governance competencies are requested by employers to hold diverse skill sets, covering technical, managerial, and regulatory domains, though the two professions remain distinct. Moreover, the demand for expertise in these domains has grown rapidly, both in absolute terms and as a proportion of AI-related job postings. More than 100,000 professionals with expertise in AI ethics and governance are now requested annually, with the concentration highest in the financial and information sectors. These findings can help individuals, employers, and institutions of higher education better design job requirements, educational programs, and individual learning pathways, closing the career competency gap in AI ethics and governance."
+ },
+ {
+  "doi": "10.21428/e4baedd9.3ad85f1c",
+  "title": "The Productivity Effects of Generative AI: Evidence from a Field Experiment with GitHub Copilot",
+  "authors": [
+   "Kevin Zheyuan Cui",
+   "Mert Demirer",
+   "Sonia Jaffe",
+   "Leon Musolff",
+   "Sida Peng",
+   "Tobias Salz"
+  ],
+  "year": 2024,
+  "abstract": "We are providing a preview of a project that analyzes two field experiments with 1,974 software developers at Microsoft and Accenture to evaluate the productivity impact of Generative AI. As part of our study, a random subset of developers was given access to GitHub Copilot, an AI-based coding assistant that intelligently suggests ‘completions’ for code. Our preliminary results provide suggestive evidence that these developers became more productive, completing 12.92% to 21.83% more pull requests per week at Microsoft and 7.51% to 8.69% at Accenture (depending on specification). Due to low compliance in the Microsoft experiment and internal organizational changes at Accenture, our estimates are not very precise and only reach statistical significance if we weight more heavily periods in which Copilot uptake differs across control and treatment."
+ }
+]

@@ -1,0 +1,3 @@
+figure_file,script,data_source,title_in_paper,meaning_one_line
+hinh-4-1-jobs-top-tags.png,05_code/04_figures.py,07_results/tables/remotive_top_tags.csv (nguồn Arbeitnow),Hình 4.1,15 thẻ xuất hiện nhiều nhất trong snapshot tin tuyển Arbeitnow
+hinh-4-2-onet-it-codifiability-proxy.png,05_code/04_figures.py,07_results/tables/onet_it_proxy.csv,Hình 4.2,"Proxy mã hóa được của nhiệm vụ theo nghề IT trong O*NET (chỉ mô tả, bối cảnh Mỹ)"

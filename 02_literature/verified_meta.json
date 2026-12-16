@@ -1,0 +1,1075 @@
+[
+ {
+  "doi": "10.1162/003355303322552801",
+  "source": "Crossref",
+  "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
+  "authors": [
+   "D. H. Autor",
+   "F. Levy",
+   "R. J. Murnane"
+  ],
+  "year": 2003,
+  "venue": "The Quarterly Journal of Economics",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1126/science.1251868",
+  "source": "Crossref",
+  "title": "Skills, education, and the rise of earnings inequality among the “other 99 percent”",
+  "authors": [
+   "David H. Autor"
+  ],
+  "year": 2014,
+  "venue": "Science",
+  "abstract": "The singular focus of public debate on the “top 1 percent” of households overlooks the component of earnings inequality that is arguably most consequential for the “other 99 percent” of citizens: the dramatic growth in the wage premium associated with higher education and cognitive ability. This Review documents the central role of both the supply and demand for skills in shaping inequality, discusses why skill demands have persistently risen in industrialized countries, and considers the economic value of inequality alongside its potential social costs. I conclude by highlighting the constructive role for public policy in fostering skills formation and preserving economic mobility.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1257/jep.29.3.3",
+  "source": "Crossref",
+  "title": "Why Are There Still So Many Jobs? The History and Future of Workplace Automation",
+  "authors": [
+   "David H. Autor"
+  ],
+  "year": 2015,
+  "venue": "Journal of Economic Perspectives",
+  "abstract": "In this essay, I begin by identifying the reasons that automation has not wiped out a majority of jobs over the decades and centuries. Automation does indeed substitute for labor—as it is typically intended to do. However, automation also complements labor, raises output in ways that leads to higher demand for labor, and interacts with adjustments in labor supply. Journalists and even expert commentators tend to overstate the extent of machine substitution for human labor and ignore the strong complementarities between automation and labor that increase productivity, raise earnings, and augment demand for labor. Changes in technology do alter the types of jobs available and what those jobs pay. In the last few decades, one noticeable change has been a “polarization” of the labor market, in which wage gains went disproportionately to those at the top and at the bottom of the income and skill distribution, not to those in the middle; however, I also argue, this polarization and is unlikely to continue very far into future. The final section of this paper reflects on how recent and future advances in artificial intelligence and robotics should shape our thinking about the likely trajectory of occupational change and employment growth. I argue that the interplay between machine and human comparative advantage allows computers to substitute for workers in performing routine, codifiable tasks while amplifying the comparative advantage of workers in supplying problem-solving skills, adaptability, and creativity.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1257/jep.33.2.3",
+  "source": "Crossref",
+  "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+  "authors": [
+   "Daron Acemoglu",
+   "Pascual Restrepo"
+  ],
+  "year": 2019,
+  "venue": "Journal of Economic Perspectives",
+  "abstract": "We present a framework for understanding the effects of automation and other types of technological changes on labor demand, and use it to interpret changes in US employment over the recent past. At the center of our framework is the allocation of tasks to capital and labor—the task content of production. Automation, which enables capital to replace labor in tasks it was previously engaged in, shifts the task content of production against labor because of a displacement effect. As a result, automation always reduces the labor share in value added and may reduce labor demand even as it raises productivity. The effects of automation are counterbalanced by the creation of new tasks in which labor has a comparative advantage. The introduction of new tasks changes the task content of production in favor of labor because of a reinstatement effect, and always raises the labor share and labor demand. We show how the role of changes in the task content of production—due to automation and new tasks—can be inferred from industry-level data. Our empirical decomposition suggests that the slower growth of employment over the last three decades is accounted for by an acceleration in the displacement effect, especially in manufacturing, a weaker reinstatement effect, and slower growth of productivity than in previous decades.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1016/j.techfore.2016.08.019",
+  "source": "Crossref",
+  "title": "The future of employment: How susceptible are jobs to computerisation?",
+  "authors": [
+   "Carl Benedikt Frey",
+   "Michael A. Osborne"
+  ],
+  "year": 2017,
+  "venue": "Technological Forecasting and Social Change",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1086/718327",
+  "source": "Crossref",
+  "title": "Artificial Intelligence and Jobs: Evidence from Online Vacancies",
+  "authors": [
+   "Daron Acemoglu",
+   "David Autor",
+   "Jonathon Hazell",
+   "Pascual Restrepo"
+  ],
+  "year": 2022,
+  "venue": "Journal of Labor Economics",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1093/epolic/eiae059",
+  "source": "Crossref",
+  "title": "Artificial intelligence and jobs: evidence from US commuting zones",
+  "authors": [
+   "Alessandra Bonfiglioli",
+   "Rosario Crinò",
+   "Gino Gancia",
+   "Ioannis Papadakis"
+  ],
+  "year": 2025,
+  "venue": "Economic Policy",
+  "abstract": "Abstract We study the effect of Artificial Intelligence (AI) on employment across US commuting zones (CZs) over the period 2000–2020. A simple model shows that AI can automate jobs or complement workers, and illustrates how to estimate its effect by exploiting variation in a novel measure of local exposure to AI: job growth in AI-related professions built from detailed occupational data. Using a shift-share instrument that combines industry-level AI adoption with local industry employment, we estimate robust negative effects of AI exposure on employment across CZs and time. We find that AI’s impact is different from other capital and technologies, and that it works through services more than manufacturing. Moreover, the employment effect is especially negative for low-skill and production workers, while it turns positive for workers at the top of the wage distribution and for those in STEM occupations. These results are consistent with the view that AI has contributed to the automation of jobs and to widen inequality.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1126/science.adj0998",
+  "source": "Crossref",
+  "title": "GPTs are GPTs: Labor market impact potential of LLMs",
+  "authors": [
+   "Tyna Eloundou",
+   "Sam Manning",
+   "Pamela Mishkin",
+   "Daniel Rock"
+  ],
+  "year": 2024,
+  "venue": "Science",
+  "abstract": "Research is needed to estimate how jobs may be affected",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1016/j.techfore.2025.124042",
+  "source": "Crossref",
+  "title": "Skills or degree? The rise of skill-based hiring for AI and green jobs",
+  "authors": [
+   "Matthew Bone",
+   "Eugenia González Ehlinger",
+   "Fabian Stephany"
+  ],
+  "year": 2025,
+  "venue": "Technological Forecasting and Social Change",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1787/88684e36-en",
+  "source": "Crossref",
+  "title": "Artificial intelligence and the changing demand for skills in the labour market",
+  "authors": [],
+  "year": 2024,
+  "venue": "OECD Artificial Intelligence Papers",
+  "abstract": "",
+  "type": "report"
+ },
+ {
+  "doi": "10.1002/smj.3286",
+  "source": "Crossref",
+  "title": "Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses",
+  "authors": [
+   "Edward Felten",
+   "Manav Raj",
+   "Robert Seamans"
+  ],
+  "year": 2021,
+  "venue": "Strategic Management Journal",
+  "abstract": "Abstract Research Summary We create and validate a new measure of an occupation's exposure to AI that we call the AI Occupational Exposure (AIOE). We use the AIOE to construct a measure of AI exposure at the industry level, which we call the AI Industry Exposure (AIIE) and a measure of AI exposure at the county level, which we call the AI Geographic Exposure (AIGE). We also describe several ways in which the AIOE can be used to create firm level measures of AI exposure. We validate the measures and describe how they can be used in different applications by management, organization and strategy scholars. Managerial Summary Although artificial intelligence (AI) promises to spur economic growth, there is widespread concern that it could displace workers, alter industry trajectories, and reshape organizations. Despite the interest in this area, we have limited ability to study the effects of AI on occupations, firms, industries, and geographies because of limited availability of data that measures exposure to AI. To address this limitation, we create and validate a new measure of an occupation's exposure to AI that we call the AI Occupational Exposure (AIOE). We use the AIOE to construct a measure of AI exposure at the industry level (AIIE) and county level (AIGE). We describe how our measures can be useful to scholars and policy‐makers interested in identifying the effect of AI on markets.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1093/qje/qjae044",
+  "source": "Crossref",
+  "title": "Generative AI at Work",
+  "authors": [
+   "Erik Brynjolfsson",
+   "Danielle Li",
+   "Lindsey Raymond"
+  ],
+  "year": 2025,
+  "venue": "The Quarterly Journal of Economics",
+  "abstract": "Abstract We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. While AI systems improve with more training data, we find that the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, we provide evidence that AI assistance improves the experience of work along several dimensions: customers are more polite and less likely to ask to speak to a manager.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1126/science.adh2586",
+  "source": "Crossref",
+  "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+  "authors": [
+   "Shakked Noy",
+   "Whitney Zhang"
+  ],
+  "year": 2023,
+  "venue": "Science",
+  "abstract": "We examined the productivity effects of a generative artificial intelligence (AI) technology, the assistive chatbot ChatGPT, in the context of midlevel professional writing tasks. In a preregistered online experiment, we assigned occupation-specific, incentivized writing tasks to 453 college-educated professionals and randomly exposed half of them to ChatGPT. Our results show that ChatGPT substantially raised productivity: The average time taken decreased by 40% and output quality rose by 18%. Inequality between workers decreased, and concern and excitement about AI temporarily rose. Workers exposed to ChatGPT during the experiment were 2 times as likely to report using it in their real job 2 weeks after the experiment and 1.6 times as likely 2 months after the experiment.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1287/orsc.2025.21838",
+  "source": "Crossref",
+  "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+  "authors": [
+   "Fabrizio Dell’Acqua",
+   "Edward McFowland",
+   "Ethan Mollick",
+   "Hila Lifshitz",
+   "Katherine C. Kellogg",
+   "Saran Rajendran",
+   "Lisa Krayer",
+   "François Candelon",
+   "Karim R. Lakhani"
+  ],
+  "year": 2026,
+  "venue": "Organization Science",
+  "abstract": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty. In collaboration with the global management consulting firm Boston Consulting Group, we have developed realistic management consulting tasks and examined the human performance implications of using AI to perform complex and knowledge-intensive work. The preregistered experiment involved 758 knowledge workers. After establishing a performance baseline on similar tasks, subjects were randomly assigned to one of three conditions: no AI access, GPT-4 AI access, or GPT-4 AI access with a prompt engineering overview. For each one of a set of 18 realistic knowledge tasks within the frontier of AI capabilities ranging from creative to analytical tasks, subjects using AI outperformed those not using AI, completing 12.2% more tasks and completing them 25.1% more quickly on average while also delivering solutions of significantly improved quality. However, for a complex managerial task selected to be outside the frontier, subjects using AI were 19% less likely to produce correct solutions compared with those without AI, pointing to potential limitations of AI supporting knowledge workers. We discuss the positive and negative implications of AI-aided human performance in knowledge-intensive tasks. Funding: Financial support of the Harvard Business School Digital Data Design Institute and Division of Research and Faculty Development is acknowledged. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2025.21838 .",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.48550/arXiv.2302.06590",
+  "source": "OpenAlex",
+  "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+  "authors": [
+   "Sida Peng",
+   "Eirini Kalliamvakou",
+   "Peter Cihon",
+   "Mert Demirer"
+  ],
+  "year": 2023,
+  "venue": "arXiv",
+  "abstract": "Generative AI tools hold promise to increase human productivity. This paper presents results from a controlled experiment with GitHub Copilot, an AI pair programmer. Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible. The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group. Observed heterogenous effects show promise for AI pair programmers to help people transition into software development careers.",
+  "type": "preprint"
+ },
+ {
+  "doi": "10.21428/e4baedd9.3ad85f1c",
+  "source": "Crossref",
+  "title": "The Productivity Effects of Generative AI: Evidence from a Field Experiment with GitHub Copilot",
+  "authors": [
+   "Kevin Zheyuan Cui",
+   "Mert Demirer",
+   "Sonia Jaffe",
+   "Leon Musolff",
+   "Sida Peng",
+   "Tobias Salz"
+  ],
+  "year": 2024,
+  "venue": "An MIT Exploration of Generative AI",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.3390/su16031166",
+  "source": "Crossref",
+  "title": "Enhancing Work Productivity through Generative Artificial Intelligence: A Comprehensive Literature Review",
+  "authors": [
+   "Humaid Al Naqbi",
+   "Zied Bahroun",
+   "Vian Ahmed"
+  ],
+  "year": 2024,
+  "venue": "Sustainability",
+  "abstract": "In this review, utilizing the PRISMA methodology, a comprehensive analysis of the use of Generative Artificial Intelligence (GAI) across diverse professional sectors is presented, drawing from 159 selected research publications. This study provides an insightful overview of the impact of GAI on enhancing institutional performance and work productivity, with a specific focus on sectors including academia, research, technology, communications, agriculture, government, and business. It highlights the critical role of GAI in navigating AI challenges, ethical considerations, and the importance of analytical thinking in these domains. The research conducts a detailed content analysis, uncovering significant trends and gaps in current GAI applications and projecting future prospects. A key aspect of this study is the bibliometric analysis, which identifies dominant tools like Chatbots and Conversational Agents, notably ChatGPT, as central to GAI’s evolution. The findings indicate a robust and accelerating trend in GAI research, expected to continue through 2024 and beyond. Additionally, this study points to potential future research directions, emphasizing the need for improved GAI design and strategic long-term planning, particularly in assessing its impact on user experience across various professional fields.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.48550/arXiv.2107.03374",
+  "source": "OpenAlex",
+  "title": "Evaluating Large Language Models Trained on Code",
+  "authors": [
+   "Mark I-Cheng Chen",
+   "Jerry Tworek",
+   "Heewoo Jun",
+   "Qiming Yuan",
+   "Henrique Pondé de Oliveira Pinto",
+   "Jared Kaplan",
+   "Harrison S. Edwards",
+   "Yuri Burda",
+   "Nicholas Joseph",
+   "Greg Brockman",
+   "Alex Ray",
+   "Raul Puri",
+   "Gretchen Marie Krueger",
+   "Michael Petrov",
+   "Heidy Khlaaf",
+   "Girish Sastry",
+   "Pamela Mishkin",
+   "Brooke Chan",
+   "Scott Gray",
+   "Nick Ryder",
+   "Mikhail Pavlov",
+   "Alethea Power",
+   "Łukasz Kaiser",
+   "Mohammad Bavarian",
+   "Clemens Winter",
+   "Philippe Tillet",
+   "Felipe Petroski Such",
+   "Dave Cummings",
+   "Matthias Plappert",
+   "Fotios Chantzis",
+   "Elizabeth A. Barnes",
+   "Ariel Herbert-Voss",
+   "William H. Guss",
+   "Alex Nichol",
+   "Alex Paino",
+   "Nikolas Tezak",
+   "Jie Tang",
+   "I. Babuschkin",
+   "Suchir Balaji",
+   "Shantanu Jain",
+   "William Saunders",
+   "Christopher Hesse",
+   "Andrew N. Carr",
+   "Jan Leike",
+   "Joshua Achiam",
+   "Vedant Misra",
+   "Evan Morikawa",
+   "Alec Radford",
+   "Matthew Knight",
+   "Miles Brundage",
+   "Mira Murati",
+   "Katie Mayer",
+   "Peter Welinder",
+   "Bob McGrew",
+   "Dario Amodei",
+   "Sam McCandlish",
+   "Ilya Sutskever",
+   "Wojciech Zaremba"
+  ],
+  "year": 2021,
+  "venue": "arXiv",
+  "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics.",
+  "type": "preprint"
+ },
+ {
+  "doi": "10.1109/icse-fose59343.2023.00008",
+  "source": "Crossref",
+  "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+  "authors": [
+   "Angela Fan",
+   "Beliz Gokkaya",
+   "Mark Harman",
+   "Mitya Lyubarskiy",
+   "Shubho Sengupta",
+   "Shin Yoo",
+   "Jie M. Zhang"
+  ],
+  "year": 2023,
+  "venue": "2023 IEEE/ACM International Conference on Software Engineering: Future of Software Engineering (ICSE-FoSE)",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1145/3695988",
+  "source": "Crossref",
+  "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+  "authors": [
+   "Xinyi Hou",
+   "Yanjie Zhao",
+   "Yue Liu",
+   "Zhou Yang",
+   "Kailong Wang",
+   "Li Li",
+   "Xiapu Luo",
+   "David Lo",
+   "John Grundy",
+   "Haoyu Wang"
+  ],
+  "year": 2024,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "abstract": "Large Language Models (LLMs) have significantly impacted numerous domains, including Software Engineering (SE). Many recent publications have explored LLMs applied to various SE tasks. Nevertheless, a comprehensive understanding of the application, effects, and possible limitations of LLMs on SE is still in its early stages. To bridge this gap, we conducted a Systematic Literature Review (SLR) on LLM4SE, with a particular focus on understanding how LLMs can be exploited to optimize processes and outcomes. We selected and analyzed 395 research articles from January 2017 to January 2024 to answer four key Research Questions (RQs). In RQ1, we categorize different LLMs that have been employed in SE tasks, characterizing their distinctive features and uses. In RQ2, we analyze the methods used in data collection, pre-processing, and application, highlighting the role of well-curated datasets for successful LLM for SE implementation. RQ3 investigates the strategies employed to optimize and evaluate the performance of LLMs in SE. Finally, RQ4 examines the specific SE tasks where LLMs have shown success to date, illustrating their practical contributions to the field. From the answers to these RQs, we discuss the current state-of-the-art and trends, identifying gaps in existing research, and highlighting promising areas for future study. Our artifacts are publicly available at https://github.com/security-pride/LLM4SE_SLR .",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1145/3747588",
+  "source": "Crossref",
+  "title": "A Survey on Large Language Models for Code Generation",
+  "authors": [
+   "Juyong Jiang",
+   "Fan Wang",
+   "Jiasi Shen",
+   "Sungju Kim",
+   "Sunghun Kim"
+  ],
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "abstract": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot . Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present a historical overview of the evolution of LLMs for code generation and provide a quantitative and qualitative comparative analysis of experimental results of code LLMs, sourced from their original papers to ensure a fair comparison on the HumanEval, MBPP, and BigCodeBench benchmarks, across various levels of difficulty and types of programming tasks, to highlight the progressive enhancements in LLM capabilities for code generation. We identify critical challenges and promising opportunities regarding the gap between academia and practical development. Furthermore, we have established a dedicated resource GitHub page ( https://github.com/juyongjiang/CodeLLMSurvey ) to continuously document and disseminate the most recent advances in the field.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1109/sp46214.2022.00127",
+  "source": null,
+  "title": "",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "abstract": "",
+  "type": ""
+ },
+ {
+  "doi": "10.48550/arXiv.2108.01650",
+  "source": "OpenAlex",
+  "title": "Applications of Hardy inequalities for some singular parabolic equations",
+  "authors": [
+   "Nikolai Kutev",
+   "Tsviatko Rangelov"
+  ],
+  "year": 2022,
+  "venue": "AIP conference proceedings",
+  "abstract": "Boundary value problems for non-linear parabolic equations with singular potentials are considered. Existence and non-existence results as an application of different Hardy inequalities are proved. Blow-up conditions are investigated too.",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1145/3586030",
+  "source": "Crossref",
+  "title": "Grounded Copilot: How Programmers Interact with Code-Generating Models",
+  "authors": [
+   "Shraddha Barke",
+   "Michael B. James",
+   "Nadia Polikarpova"
+  ],
+  "year": 2023,
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "abstract": "Powered by recent advances in code-generating models, AI assistants like Github Copilot promise to change the face of programming forever. But what is this new face of programming? We present the first grounded theory analysis of how programmers interact with Copilot, based on observing 20 participants—with a range of prior experience using the assistant—as they solve diverse programming tasks across four languages. Our main finding is that interactions with programming assistants are bimodal : in acceleration mode , the programmer knows what to do next and uses Copilot to get there faster; in exploration mode , the programmer is unsure how to proceed and uses Copilot to explore their options. Based on our theory, we provide recommendations for improving the usability of future AI programming assistants.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1145/3626278",
+  "source": null,
+  "title": "",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "abstract": "",
+  "type": ""
+ },
+ {
+  "doi": "10.1145/3491101.3519665",
+  "source": "Crossref",
+  "title": "Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models",
+  "authors": [
+   "Priyan Vaithilingam",
+   "Tianyi Zhang",
+   "Elena L. Glassman"
+  ],
+  "year": 2022,
+  "venue": "CHI Conference on Human Factors in Computing Systems Extended Abstracts",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1145/3597503.3639187",
+  "source": "Crossref",
+  "title": "Using an LLM to Help With Code Understanding",
+  "authors": [
+   "Daye Nam",
+   "Andrew Macvean",
+   "Vincent Hellendoorn",
+   "Bogdan Vasilescu",
+   "Brad Myers"
+  ],
+  "year": 2024,
+  "venue": "Proceedings of the IEEE/ACM 46th International Conference on Software Engineering",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1145/3597503.3639219",
+  "source": "Crossref",
+  "title": "Evaluating Large Language Models in Class-Level Code Generation",
+  "authors": [
+   "Xueying Du",
+   "Mingwei Liu",
+   "Kaixin Wang",
+   "Hanlin Wang",
+   "Junwei Liu",
+   "Yixuan Chen",
+   "Jiayi Feng",
+   "Chaofeng Sha",
+   "Xin Peng",
+   "Yiling Lou"
+  ],
+  "year": 2024,
+  "venue": "Proceedings of the IEEE/ACM 46th International Conference on Software Engineering",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1145/3652154",
+  "source": "Crossref",
+  "title": "Navigating the Complexity of Generative AI Adoption in Software Engineering",
+  "authors": [
+   "Daniel Russo"
+  ],
+  "year": 2024,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "abstract": "This article explores the adoption of Generative Artificial Intelligence (AI) tools within the domain of software engineering, focusing on the influencing factors at the individual, technological, and social levels. We applied a convergent mixed-methods approach to offer a comprehensive understanding of AI adoption dynamics. We initially conducted a questionnaire survey with 100 software engineers, drawing upon the Technology Acceptance Model, the Diffusion of Innovation Theory, and the Social Cognitive Theory as guiding theoretical frameworks. Employing the Gioia methodology, we derived a theoretical model of AI adoption in software engineering: the Human-AI Collaboration and Adaptation Framework. This model was then validated using Partial Least Squares–Structural Equation Modeling based on data from 183 software engineers. Findings indicate that at this early stage of AI integration, the compatibility of AI tools within existing development workflows predominantly drives their adoption, challenging conventional technology acceptance theories. The impact of perceived usefulness, social factors, and personal innovativeness seems less pronounced than expected. The study provides crucial insights for future AI tool design and offers a framework for developing effective organizational implementation strategies.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1145/3696630.3730566",
+  "source": "Crossref",
+  "title": "Human-AI Collaboration in Software Development: A Mixed-Methods Study of Developers’ Use of GitHub Copilot and ChatGPT",
+  "authors": [
+   "Viktoria Stray",
+   "Astri Barbala",
+   "Viggo Tellefsen Wivestad"
+  ],
+  "year": 2025,
+  "venue": "Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1109/forge66646.2025.00033",
+  "source": "Crossref",
+  "title": "How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineering",
+  "authors": [
+   "Christoph Treude",
+   "Marco A. Gerosa"
+  ],
+  "year": 2025,
+  "venue": "2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge)",
+  "abstract": "",
+  "type": "proceedings-article"
+ },
+ {
+  "doi": "10.1145/3708523",
+  "source": "Crossref",
+  "title": "The Impact of Generative AI on Creativity in Software Development: A Research Agenda",
+  "authors": [
+   "Victoria Jackson",
+   "Bogdan Vasilescu",
+   "Daniel Russo",
+   "Paul Ralph",
+   "Rafael Prikladnicki",
+   "Maliheh Izadi",
+   "Sarah D’Angelo",
+   "Sarah Inman",
+   "Anielle Andrade",
+   "André van der Hoek"
+  ],
+  "year": 2025,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "abstract": "As GenAI becomes embedded in developer toolchains and practices, and routine code is increasingly generated, human creativity will be increasingly important for generating competitive advantage. This article uses the McLuhan tetrad alongside scenarios of how GenAI may disrupt software development more broadly, to identify potential impacts GenAI may have on creativity within software development. The impacts are discussed along with a future research agenda comprising five connected themes that consider how individual capabilities, team capabilities, the product, unintended consequences, and society can be affected.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1007/s10664-026-10889-1",
+  "source": "Crossref",
+  "title": "Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability",
+  "authors": [
+   "Markus Borg",
+   "Dave Hewett",
+   "Nadim Hagatulah",
+   "Noric Couderc",
+   "Emma Söderberg",
+   "Donald Graham",
+   "Uttam Kini",
+   "Dave Farley"
+  ],
+  "year": 2026,
+  "venue": "Empirical Software Engineering",
+  "abstract": "Abstract Context AI assistants, like GitHub Copilot and Cursor, are transforming software engineering. While several studies highlight productivity improvements, their impact on maintainability requires further investigation. Objective This study investigates whether co-development with AI assistants affects software maintainability, specifically how easily other developers can evolve the resulting source code. Method We conducted a two-phase, preregistered controlled experiment involving 151 participants, 95% of whom were professional developers. In Phase 1, participants added a new feature to a Java web application, with or without AI assistance. In Phase 2, a randomized controlled trial, new participants evolved these solutions without AI assistance. Results Phase 2 revealed no significant differences in subsequent evolution with respect to completion time or code quality. Bayesian analysis suggests that any speed or quality improvements from AI use were at most small and highly uncertain. Observational results from Phase 1 corroborate prior research: using an AI assistant yielded a 30.7% median reduction in completion time, and habitual AI users showed an estimated 55.9% speedup. Conclusions Overall, we did not detect systematic maintainability advantages or disadvantages when other developers evolved code co-developed with AI assistants. Within the scope of our tasks and measures, we observed no consistent warning signs of degraded code-level maintainability. Future work should examine risks such as code bloat from excessive code generation and cognitive debt as developers offload more mental effort to assistants.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1145/3746635",
+  "source": "Crossref",
+  "title": "A Survey of AIOps in the Era of Large Language Models",
+  "authors": [
+   "Lingzhe Zhang",
+   "Tong Jia",
+   "Mengxi Jia",
+   "Yifan Wu",
+   "Aiwei Liu",
+   "Yong Yang",
+   "Zhonghai Wu",
+   "Xuming Hu",
+   "Philip Yu",
+   "Ying Li"
+  ],
+  "year": 2026,
+  "venue": "ACM Computing Surveys",
+  "abstract": "As large language models (LLMs) grow increasingly sophisticated and pervasive, their application to various Artificial Intelligence for IT Operations (AIOps) tasks has garnered significant attention. However, a comprehensive understanding of the impact, potential, and limitations of LLMs in AIOps remains in its infancy. To address this gap, we conducted a detailed survey of LLM4AIOps, focusing on how LLMs can optimize processes and improve outcomes in this domain. We analyzed 183 research articles published between January 2020 and December 2024 to answer four key research questions (RQs). In RQ1, we examine the diverse failure data sources utilized, including advanced LLM-based processing techniques for legacy data and the incorporation of new data sources enabled by LLMs. RQ2 explores the evolution of AIOps tasks, highlighting the emergence of novel tasks and the publication trends across these tasks. RQ3 investigates the various LLM-based methods applied to address AIOps challenges. Finally, RQ4 reviews evaluation methodologies tailored to assess LLM-integrated AIOps approaches. Based on our findings, we discuss the state-of-the-art advancements and trends, identify gaps in existing research, and propose promising directions for future exploration.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1145/3625289",
+  "source": "Crossref",
+  "title": "A Joint Study of the Challenges, Opportunities, and Roadmap of MLOps and AIOps: A Systematic Survey",
+  "authors": [
+   "Josu Diaz-de-Arcaya",
+   "Ana I. Torre-Bastida",
+   "Gorka Zárate",
+   "Raúl Miñón",
+   "Aitor Almeida"
+  ],
+  "year": 2024,
+  "venue": "ACM Computing Surveys",
+  "abstract": "Data science projects represent a greater challenge than software engineering for organizations pursuing their adoption. The diverse stakeholders involved emphasize the need for a collaborative culture in organizations. This article aims to offer joint insights into the role of MLOps and AIOps methodologies for raising the success of data science projects in various fields, ranging from pure research to more traditional industries. We analyze the open issues, opportunities, and future trends organizations face when implementing MLOps and AIOps. Then, the frameworks and architectures that promote these paradigms are presented, as are the different fields in which they are being utilized. This systematic review was conducted using an automated procedure that identified 44,903 records, which were filtered down to 93 studies. These articles are meant to better clarify the problem at hand and highlight the future areas in both research and industry in which MLOPs and AIOps are thriving. Our findings indicate that AIOps flourish in challenging circumstances like those presented by 5G and 6G technologies, whereas MLOps is more prevalent in traditional industrial environments. The use of AIOps in certain stages of the ML lifecycle, such as deployment, remains underrepresented in scientific literature.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.48550/arXiv.2304.04661",
+  "source": "OpenAlex",
+  "title": "AI for IT Operations (AIOps) on Cloud Platforms: Reviews, Opportunities and Challenges",
+  "authors": [
+   "Qian Cheng",
+   "Doyen Sahoo",
+   "Amrita Saha",
+   "Wenzhuo Yang",
+   "Chenghao Liu",
+   "Gerald Woo",
+   "Manpreet Singh",
+   "Silvio Saverese",
+   "Steven C. H. Hoi"
+  ],
+  "year": 2023,
+  "venue": "arXiv",
+  "abstract": "Artificial Intelligence for IT operations (AIOps) aims to combine the power of AI with the big data generated by IT Operations processes, particularly in cloud infrastructures, to provide actionable insights with the primary goal of maximizing availability. There are a wide variety of problems to address, and multiple use-cases, where AI capabilities can be leveraged to enhance operational efficiency. Here we provide a review of the AIOps vision, trends challenges and opportunities, specifically focusing on the underlying AI techniques. We discuss in depth the key types of data emitted by IT Operations activities, the scale and challenges in analyzing them, and where they can be helpful. We categorize the key AIOps tasks as - incident detection, failure prediction, root cause analysis and automated actions. We discuss the problem formulation for each task, and then present a taxonomy of techniques to solve these problems. We also identify relatively under explored topics, especially those that could significantly benefit from advances in AI literature. We also provide insights into the trends in this field, and what are the key investment opportunities.",
+  "type": "preprint"
+ },
+ {
+  "doi": "10.1145/3769676",
+  "source": "Crossref",
+  "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+  "authors": [
+   "Hanxiang Xu",
+   "Shenao Wang",
+   "Ningke Li",
+   "Kailong Wang",
+   "Yanjie Zhao",
+   "Kai Chen",
+   "Ting Yu",
+   "Yang Liu",
+   "Haoyu Wang"
+  ],
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "abstract": "The rapid advancement of Large Language Models (LLMs) has opened up new opportunities for leveraging AI in a variety of application domains, including cybersecurity. As the volume and sophistication of cyber threats continue to grow, there is an increasing need for intelligent systems that can automatically detect vulnerabilities, analyze malware, and respond to attacks. In this survey, we conduct a comprehensive review of the literature on the application of LLMs in cybersecurity (LLM4Security). By comprehensively collecting over 40K relevant papers and systematically analyzing 185 papers from top security and software engineering venues, we aim to provide a holistic view of how LLMs are being used to solve diverse problems across the cybersecurity domain. Through our analysis, we identify several key findings. First, we observe that LLMs are being applied to an expanding range of cybersecurity tasks, including vulnerability detection, malware analysis, and network intrusion detection. Second, we analyze application trends of different LLM architectures (such as encoder-only, encoder–decoder, and decoder-only) across security domains. Third, we identify increasingly sophisticated techniques for adapting LLMs to cybersecurity, such as advanced fine-tuning, prompt engineering, and external augmentation strategies. A significant emerging trend is the use of LLM-based autonomous agents, which represent a paradigm shift from single-task execution to orchestrating complex, multi-step security workflows. Furthermore, we find that the datasets used for training and evaluating LLMs are often limited, highlighting the need for more comprehensive datasets and the use of LLMs for data augmentation. Finally, we discuss the main challenges and opportunities for future research, including the need for more interpretable models, addressing the inherent security risks of LLMs, and their potential for proactive defense. Overall, our survey provides a comprehensive overview of the current state-of-the-art in LLM4Security and identifies several promising directions for future research. We believe that the insights and findings presented in this survey will contribute to the growing body of knowledge on the application of LLMs in cybersecurity and provide valuable guidance for researchers and practitioners working in this field.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1109/access.2020.2968045",
+  "source": "Crossref",
+  "title": "Harnessing Artificial Intelligence Capabilities to Improve Cybersecurity",
+  "authors": [
+   "Sherali Zeadally",
+   "Erwin Adi",
+   "Zubair Baig",
+   "Imran A. Khan"
+  ],
+  "year": 2020,
+  "venue": "IEEE Access",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1109/access.2022.3204171",
+  "source": "Crossref",
+  "title": "Explainable Artificial Intelligence in CyberSecurity: A Survey",
+  "authors": [
+   "Nicola Capuano",
+   "Giuseppe Fenza",
+   "Vincenzo Loia",
+   "Claudio Stanzione"
+  ],
+  "year": 2022,
+  "venue": "IEEE Access",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1038/s42256-019-0109-1",
+  "source": "Crossref",
+  "title": "Trusting artificial intelligence in cybersecurity is a double-edged sword",
+  "authors": [
+   "Mariarosaria Taddeo",
+   "Tom McCutcheon",
+   "Luciano Floridi"
+  ],
+  "year": 2019,
+  "venue": "Nature Machine Intelligence",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1109/access.2020.3013145",
+  "source": "Crossref",
+  "title": "Artificial Intelligence for Cybersecurity: A Systematic Mapping of Literature",
+  "authors": [
+   "Isaac Wiafe",
+   "Felix Nti Koranteng",
+   "Emmanuel Nyarko Obeng",
+   "Nana Assyne",
+   "Abigail Wiafe",
+   "Stephen R. Gulliver"
+  ],
+  "year": 2020,
+  "venue": "IEEE Access",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.48550/arXiv.2108.07258",
+  "source": "OpenAlex",
+  "title": "On the Opportunities and Risks of Foundation Models",
+  "authors": [
+   "Rishi Bommasani",
+   "Drew A. Hudson",
+   "Ehsan Adeli",
+   "Russ Biagio Altman",
+   "Simran Arora",
+   "Sydney von Arx",
+   "Michael S. Bernstein",
+   "Jeannette Bohg",
+   "Antoine Bosselut",
+   "Emma Brunskill",
+   "Erik Brynjolfsson",
+   "Shyamal Buch",
+   "Dallas Card",
+   "Rodrigo Castellon",
+   "Niladri S. Chatterji",
+   "Annie Chen",
+   "Kathleen Creel",
+   "Jared Quincy Davis",
+   "Dorottya Demszky",
+   "Chris Donahue",
+   "Moussa Doumbouya",
+   "Esin Durmus",
+   "Stefano Ermon",
+   "John Etchemendy",
+   "Kawin Ethayarajh",
+   "Li Fei-Fei",
+   "Chelsea Finn",
+   "Trevor Gale",
+   "Lauren Gillespie",
+   "Karan Goel",
+   "Noah D. Goodman",
+   "Shelby Grossman",
+   "Neel Guha",
+   "Tatsunori Hashimoto",
+   "Peter Henderson",
+   "John Hewitt",
+   "Daniel E. Ho",
+   "Jenny Hong",
+   "Kyle Hsu",
+   "Jing Huang",
+   "Thomas Icard",
+   "Saahil Jain",
+   "Dan Jurafsky",
+   "Pratyusha Kalluri",
+   "Siddharth Karamcheti",
+   "Geoff Keeling",
+   "Fereshte Khani",
+   "Omar Khattab",
+   "Pang Wei Koh",
+   "Mark Krass",
+   "Ranjay Krishna",
+   "Rohith Kuditipudi",
+   "Ananya Kumar",
+   "Faisal Ladhak",
+   "Mina Lee",
+   "Tong Lee",
+   "Jure Leskovec",
+   "Isabelle Levent",
+   "Xiang Lisa Li",
+   "Xuechen Li",
+   "Tengyu Ma",
+   "Ali Malik",
+   "Christopher D. Manning",
+   "Suvir Mirchandani",
+   "Eric Mitchell",
+   "Zanele Munyikwa",
+   "Suraj Nair",
+   "Avanika Narayan",
+   "Deepak Narayanan",
+   "Ben Newman",
+   "Allen Nie",
+   "Juan Carlos Niebles",
+   "Hamed Nilforoshan",
+   "Julian Nyarko",
+   "Mehmet Giray Ogut",
+   "Laurel Orr",
+   "Isabel Papadimitriou",
+   "Joon-Sung Park",
+   "Chris Piech",
+   "Eva Portelance",
+   "Christopher E. Potts",
+   "Aditi Raghunathan",
+   "Rob Reich",
+   "Hongyu Ren",
+   "Frieda Rong",
+   "Yusuf Roohani",
+   "Camilo Ruiz",
+   "Jack Ryan",
+   "Christopher Ré",
+   "Dorsa Sadigh",
+   "Shiori Sagawa",
+   "Keshav Santhanam",
+   "Andy Shih",
+   "Krishnan Srinivasan",
+   "Alex Tamkin",
+   "Rohan Taori",
+   "Armin W. Thomas",
+   "Florian Tramèr",
+   "Rose Wang",
+   "Wang, William",
+   "Bo-Han Wu",
+   "Jiajun Wu",
+   "Yuhuai Wu",
+   "Sang Michael Xie",
+   "Michihiro Yasunaga",
+   "Jiaxuan You",
+   "Matei Zaharia",
+   "Michael Zhang",
+   "Zhang, Tianyi",
+   "Xikun Zhang",
+   "Yuhui Zhang",
+   "Lucia Zheng",
+   "Kaitlyn Zhou",
+   "Percy Liang"
+  ],
+  "year": 2021,
+  "venue": "arXiv",
+  "abstract": "AI is undergoing a paradigm shift with the rise of models (e.g., BERT, DALL-E, GPT-3) that are trained on broad data at scale and are adaptable to a wide range of downstream tasks. We call these models foundation models to underscore their critically central yet incomplete character. This report provides a thorough account of the opportunities and risks of foundation models, ranging from their capabilities (e.g., language, vision, robotics, reasoning, human interaction) and technical principles(e.g., model architectures, training procedures, data, systems, security, evaluation, theory) to their applications (e.g., law, healthcare, education) and societal impact (e.g., inequity, misuse, economic and environmental impact, legal and ethical considerations). Though foundation models are based on standard deep learning and transfer learning, their scale results in new emergent capabilities,and their effectiveness across so many tasks incentivizes homogenization. Homogenization provides powerful leverage but demands caution, as the defects of the foundation model are inherited by all the adapted models downstream. Despite the impending widespread deployment of foundation models, we currently lack a clear understanding of how they work, when they fail, and what they are even capable of due to their emergent properties. To tackle these questions, we believe much of the critical research on foundation models will require deep interdisciplinary collaboration commensurate with their fundamentally sociotechnical nature.",
+  "type": "preprint"
+ },
+ {
+  "doi": "10.5465/amr.2018.0072",
+  "source": "Crossref",
+  "title": "Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+  "authors": [
+   "Sebastian Raisch",
+   "Sebastian Krakowski"
+  ],
+  "year": 2021,
+  "venue": "Academy of Management Review",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1177/0019793919872050",
+  "source": null,
+  "title": "",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "abstract": "",
+  "type": ""
+ },
+ {
+  "doi": "10.1007/s12525-023-00680-1",
+  "source": "Crossref",
+  "title": "Generative artificial intelligence",
+  "authors": [
+   "Leonardo Banh",
+   "Gero Strobel"
+  ],
+  "year": 2023,
+  "venue": "Electronic Markets",
+  "abstract": "Abstract Recent developments in the field of artificial intelligence (AI) have enabled new paradigms of machine processing, shifting from data-driven, discriminative AI tasks toward sophisticated, creative tasks through generative AI. Leveraging deep generative models, generative AI is capable of producing novel and realistic content across a broad spectrum (e.g., texts, images, or programming code) for various domains based on basic user prompts. In this article, we offer a comprehensive overview of the fundamentals of generative AI with its underpinning concepts and prospects. We provide a conceptual introduction to relevant terms and techniques, outline the inherent properties that constitute generative AI, and elaborate on the potentials and challenges. We underline the necessity for researchers and practitioners to comprehend the distinctive characteristics of generative artificial intelligence in order to harness its potential while mitigating its risks and to contribute to a principal understanding.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.48550/arXiv.2112.04359",
+  "source": "OpenAlex",
+  "title": "Ethical and social risks of harm from Language Models",
+  "authors": [
+   "Laura Weidinger",
+   "John Mellor",
+   "Maribeth Rauh",
+   "Conor Griffin",
+   "Jonathan Uesato",
+   "Po-Sen Huang",
+   "Myra Cheng",
+   "Mia Glaese",
+   "Borja Balle",
+   "Atoosa Kasirzadeh",
+   "Zac Kenton",
+   "Sasha Brown",
+   "Will Hawkins",
+   "Tom Stepleton",
+   "Courtney Biles",
+   "Abeba Birhane",
+   "Julia Haas",
+   "Laura Rimell",
+   "Lisa Anne Hendricks",
+   "William Samuel Isaac",
+   "Sean Legassick",
+   "Geoffrey Irving",
+   "Iason Gabriel"
+  ],
+  "year": 2021,
+  "venue": "arXiv",
+  "abstract": "This paper aims to help structure the risk landscape associated with large-scale Language Models (LMs). In order to foster advances in responsible innovation, an in-depth understanding of the potential risks posed by these models is needed. A wide range of established and anticipated risks are analysed in detail, drawing on multidisciplinary expertise and literature from computer science, linguistics, and social sciences. We outline six specific risk areas: I. Discrimination, Exclusion and Toxicity, II. Information Hazards, III. Misinformation Harms, V. Malicious Uses, V. Human-Computer Interaction Harms, VI. Automation, Access, and Environmental Harms. The first area concerns the perpetuation of stereotypes, unfair discrimination, exclusionary norms, toxic language, and lower performance by social group for LMs. The second focuses on risks from private data leaks or LMs correctly inferring sensitive information. The third addresses risks arising from poor, false or misleading information including in sensitive domains, and knock-on risks such as the erosion of trust in shared information. The fourth considers risks from actors who try to use LMs to cause harm. The fifth focuses on risks specific to LLMs used to underpin conversational agents that interact with human users, including unsafe use, manipulation or deception. The sixth discusses the risk of environmental harm, job automation, and other challenges that may have a disparate effect on different social groups or communities. In total, we review 21 risks in-depth. We discuss the points of origin of different risks and point to potential mitigation approaches. Lastly, we discuss organisational responsibilities in implementing mitigations, and the role of collaboration and participation. We highlight directions for further research, particularly on expanding the toolkit for assessing and evaluating the outlined risks in LMs.",
+  "type": "preprint"
+ },
+ {
+  "doi": "10.1111/1748-8583.12524",
+  "source": "Crossref",
+  "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+  "authors": [
+   "Pawan Budhwar",
+   "Soumyadeb Chowdhury",
+   "Geoffrey Wood",
+   "Herman Aguinis",
+   "Greg J. Bamber",
+   "Jose R. Beltran",
+   "Paul Boselie",
+   "Fang Lee Cooke",
+   "Stephanie Decker",
+   "Angelo DeNisi",
+   "Prasanta Kumar Dey",
+   "David Guest",
+   "Andrew J. Knoblich",
+   "Ashish Malik",
+   "Jaap Paauwe",
+   "Savvas Papagiannidis",
+   "Charmi Patel",
+   "Vijay Pereira",
+   "Shuang Ren",
+   "Steven Rogelberg",
+   "Mark N. K. Saunders",
+   "Rosalie L. Tung",
+   "Arup Varma"
+  ],
+  "year": 2023,
+  "venue": "Human Resource Management Journal",
+  "abstract": "Abstract ChatGPT and its variants that use generative artificial intelligence (AI) models have rapidly become a focal point in academic and media discussions about their potential benefits and drawbacks across various sectors of the economy, democracy, society, and environment. It remains unclear whether these technologies result in job displacement or creation, or if they merely shift human labour by generating new, potentially trivial or practically irrelevant, information and decisions. According to the CEO of ChatGPT, the potential impact of this new family of AI technology could be as big as “the printing press”, with significant implications for employment, stakeholder relationships, business models, and academic research, and its full consequences are largely undiscovered and uncertain. The introduction of more advanced and potent generative AI tools in the AI market, following the launch of ChatGPT, has ramped up the “AI arms race”, creating continuing uncertainty for workers, expanding their business applications, while heightening risks related to well‐being, bias, misinformation, context insensitivity, privacy issues, ethical dilemmas, and security. Given these developments, this perspectives editorial offers a collection of perspectives and research pathways to extend HRM scholarship in the realm of generative AI. In doing so, the discussion synthesizes the literature on AI and generative AI, connecting it to various aspects of HRM processes, practices, relationships, and outcomes, thereby contributing to shaping the future of HRM research.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.3390/info16020087",
+  "source": "Crossref",
+  "title": "Transitioning from MLOps to LLMOps: Navigating the Unique Challenges of Large Language Models",
+  "authors": [
+   "Saurabh Pahune",
+   "Zahid Akhtar"
+  ],
+  "year": 2025,
+  "venue": "Information",
+  "abstract": "Large Language Models (LLMs), such as the GPT series, LLaMA, and BERT, possess incredible capabilities in human-like text generation and understanding across diverse domains, which have revolutionized artificial intelligence applications. However, their operational complexity necessitates a specialized framework known as LLMOps (Large Language Model Operations), which refers to the practices and tools used to manage lifecycle processes, including model fine-tuning, deployment, and LLMs monitoring. LLMOps is a subcategory of the broader concept of MLOps (Machine Learning Operations), which is the practice of automating and managing the lifecycle of ML models. LLM landscapes are currently composed of platforms (e.g., Vertex AI) to manage end-to-end deployment solutions and frameworks (e.g., LangChain) to customize LLMs integration and application development. This paper attempts to understand the key differences between LLMOps and MLOps, highlighting their unique challenges, infrastructure requirements, and methodologies. The paper explores the distinction between traditional ML workflows and those required for LLMs to emphasize security concerns, scalability, and ethical considerations. Fundamental platforms, tools, and emerging trends in LLMOps are evaluated to offer actionable information for practitioners. Finally, the paper presents future potential trends for LLMOps by focusing on its critical role in optimizing LLMs for production use in fields such as healthcare, finance, and cybersecurity.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1596/1813-9450-9567",
+  "source": "Crossref",
+  "title": "Firm-Level Technology Adoption in Vietnam",
+  "authors": [
+   "Diego Comin",
+   "Xavier Cirera",
+   "Kyung Min Lee",
+   "Marcio Cruz",
+   "Antonio Soares Martins-Neto"
+  ],
+  "year": 2021,
+  "venue": "",
+  "abstract": "",
+  "type": "book"
+ },
+ {
+  "doi": "10.1177/21582440251395698",
+  "source": "Crossref",
+  "title": "Digital Workforce Training, Employee Motivation, Job Satisfaction, Digital Behavior as Determinants of Employee Performance: Empirical Research From Vietnam",
+  "authors": [
+   "Thi Ha Anh Dao",
+   "Chinda Sisavath",
+   "Hien Thi Thao Bui",
+   "Thi Quyen Bui",
+   "Thu Hanh Le"
+  ],
+  "year": 2025,
+  "venue": "Sage Open",
+  "abstract": "In the era of digital transformation, workforce training plays a critical role in enhancing employee performance and organizational competitiveness. This study explores the impact of digital workforce training on employee productivity, motivation, job satisfaction, and digital behavior. By examining small and medium enterprises (SMEs) in Vietnam, the research investigates how digital skills development contributes to individual and organizational effectiveness. Using a quantitative approach with survey data collected from 497 employees, the study applies structural equation modeling (SEM) to analyze relationships between digital workforce training, motivation, job satisfaction, digital behavior, and employee performance. The findings reveal that digital workforce training has a significant positive effect on employee motivation, engagement, and adaptability in digital workplaces. Additionally, motivation and job satisfaction serve as mediating factors that enhance employee productivity. The research demonstrates the value of continuous digital skills development in improving employee competencies and ensuring long-term organizational success. The results offer practical insights for business leaders and policymakers aiming to optimize digital workforce training programs, fostering a more innovative and efficient workforce in the digital economy.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.3390/data4020069",
+  "source": "Crossref",
+  "title": "Exploration of Youth’s Digital Competencies: A Dataset in the Educational Context of Vietnam",
+  "authors": [
+   "Anh-Vinh Le",
+   "Duc-Lan Do",
+   "Duc-Quang Pham",
+   "Phuong-Hanh Hoang",
+   "Thu-Huong Duong",
+   "Hoai-Nam Nguyen",
+   "Thu-Trang Vuong",
+   "Hong-Kong T. Nguyen",
+   "Manh-Toan Ho",
+   "Viet-Phuong La",
+   "Quan-Hoang Vuong"
+  ],
+  "year": 2019,
+  "venue": "Data",
+  "abstract": "The recent surge of the Fourth Industrial Revolution has set forth demands for a new generation of the labor force with a comprehensive set of skills to meet the standards of the global market. Despite widespread concerns about educational reforms and renovations to enhance the workforce capacity in terms of information and communication technology (ICT) skills, research into the digital proficiencies of students has been limited in Vietnam. This dataset contains 1061 observations on the digital competency level of 10th-grade students in 20 surveyed schools from five provinces in Vietnam. The investigation, joining frequentist and Bayesian analyses, aims to provide valuable insights into the current state of children’s attitudes, behaviors, competency levels, and use of ICT within the Vietnamese educational context. The values of the dataset lie in its proposed scientific framework for replication in multiple regions and contexts as well as the feasibility of categorical regression techniques together with Bayesian statistics for hierarchical regression analysis.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1002/ffo2.70000",
+  "source": "Crossref",
+  "title": "Envisioning Future Workforce Adaptability: A Multi‐Layered Analysis of Skills Ecosystems in Vietnam's Emerging Economy",
+  "authors": [
+   "Quoc Dung Ngo",
+   "Quynh Hoa Nguyen",
+   "Cuong Vu"
+  ],
+  "year": 2025,
+  "venue": "FUTURES &amp; FORESIGHT SCIENCE",
+  "abstract": "ABSTRACT This study employs an innovative integration of Causal Layered Analysis and Futures Studies methodologies to examine persistent skills mismatch issues in rapidly developing labor markets. Through a multi‐layered analysis of cultural, systemic, and metaphorical factors, combined with the development of future scenarios, we provide a comprehensive understanding of the complex dynamics underlying skills gaps in fast‐growing economies. Our research reveals that traditional perceptions of education, systemic inefficiencies, and evolving economic demands contribute significantly to the misalignment between workforce skills and market needs. The study develops four alternative future scenarios, with the “Adaptive Innovation Ecosystem” emerging as the preferred vision for addressing skills mismatch challenges. This scenario emphasizes lifelong learning, AI‐driven skills forecasting, and deep industry–education collaboration. Our findings contribute to theoretical understanding and practical policy formulation by bridging deep cultural analysis with forward‐looking scenario planning, offering insights for cultivating adaptive workforces in rapidly transforming economies.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1016/j.ssaho.2025.102294",
+  "source": "Crossref",
+  "title": "Educational investment and technology adoption: impact on workforce skills and firm productivity in Vietnam",
+  "authors": [
+   "Hang Thi Thu Trinh"
+  ],
+  "year": 2025,
+  "venue": "Social Sciences &amp; Humanities Open",
+  "abstract": "",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.18178/ijiet.2022.12.10.1724",
+  "source": "Crossref",
+  "title": "Digital Competence of Lecturers at the Universities of Education: In the Context of Education Digital Transformation Vietnam",
+  "authors": [
+   "the Academy of Cryptography Techniques, Vietnam",
+   "Tuong Sy Hoang",
+   "My Loc Thi Nguyen",
+   "Long Ngoc Pham",
+   "Thanh Huyen Thi Nguyen",
+   "Loan Thi Nguyen"
+  ],
+  "year": 2022,
+  "venue": "International Journal of Information and Education Technology",
+  "abstract": "This study aims to assess the digital proficiency of lecturers as well as the experiences and practices of digital technology in the teaching process in Vietnam Universities of Education. In this study, qualitative and quantitative survey methods were used. The study was conducted with 320 lecturers, 150 managers, training experts, and leaders at the top three Universities of Education in Vietnam. In the study, the digital competency questionnaire was used as a data collection tool. It is built based on the digital competence framework (DigComp 2.1 model), The European Framework for the Digital Competence of Educators (DigCompEdu), DigComp SAT. After the analysis and evaluation processes of the results, it is stated that the digital competence of lecturers at pedagogical schools in Vietnam is about the average and it varies by genders, academic degrees and awareness levels of digital capabilities. The results will help the leaders understand the needs, information about digital capabilities and things to focus on training so that lecturers at Vietnam pedagogical schools can meet these requirements.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.25073/2588-1116/vnupam.4415",
+  "source": "Crossref",
+  "title": "Human Resource Development for Digital Transformation in Vietnam: A Need for Reconceptualizing Digital Skills and Competence",
+  "authors": [
+   "Nguyen Thi Lan Anh",
+   "Pham Le Dieu Linh",
+   "Trinh Ngoc Thach"
+  ],
+  "year": 2022,
+  "venue": "VNU Journal of Science: Policy and Management Studies",
+  "abstract": "Digital transformation (DT) has recently been a key national agenda of many countries, including Vietnam. A significant driver for the change is the government’s digital-ready legislation and sustainable human resource (HR) development. A digitally competent workforce is essential to the transformation as it determines the level of digital adoption and ensures the functioning of digital tools and processes in various fields. However, the extent to which the HR development of digital competence is emphasized in Vietnam’s policy documents remains unanswered. This paper presents findings based on the document analysis of the Prime Minister’s Decision 146 (2022) on enhancing DT awareness and skills of Vietnamese human resources (HRs). Our findings reveal that the Policy was developed based on three core beliefs: raising awareness is a prerequisite, universalizing digital skills is the key to an inclusive digital society, and HR development is imperative to foster DT progress. Despite possessing some strengths, the Policy fails to provide a thorough conceptualization of digital competence, which potentially causes difficulties and inconsistencies during policy implementation. When digital skills are mentioned, they are mostly associated with the basic ability to use digital tools, participate in the digital process, or utilize digital data for decision making. Thus, this paper calls for a reconceptualization of digital skills and competence that are potentially more effective for DT in different contexts. Such a reconceptualization is expected to promote clarity and consistency in DT policymaking and implementation at various levels of governance in Vietnam. Keywords: Digital transformation, digital skills, digital competence, human resource development, human resource management, policy analysis.",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.31389/eco.451",
+  "source": "Crossref",
+  "title": "Exposure to Artificial Intelligence and Occupational Mobility: A Cross-Country Analysis",
+  "authors": [
+   "Mauro Cazzaniga",
+   "Carlo Pizzinelli",
+   "Emma Rockall",
+   "Marina M. Tavares"
+  ],
+  "year": 2025,
+  "venue": "Economía",
+  "abstract": "We document historical patterns of workers' transitions across occupations and over the life-cycle for different levels of exposure and complementarity to Artificial Intelligence (AI) in Brazil and the UK. In both countries, college-educated workers frequently move from high-exposure, low-complementarity occupations (those more likely to be negatively affected by AI) to high-exposure, high-complementarity ones (those more likely to be positively affected by AI). This transition is especially common for young college-educated workers and is associated with an increase in average salaries. Young highly educated workers thus represent the demographic group for which AI-driven structural change could most expand opportunities for career progression but also highly disrupt entry into the labor market by removing stepping-stone jobs. These patterns of “upward” labor market transitions for college-educated workers look broadly alike in the UK and Brazil, suggesting that the impact of AI adoption on the highly educated labor force could be similar across advanced economies and emerging markets. Meanwhile, non-college workers in Brazil face markedly higher chances of moving from better-paid high-exposure and low-complementarity occupations to low-exposure ones, suggesting a higher risk of income loss if AI were to reduce labor demand for the former type of jobs. JEL Classification Codes: J23; J23; O33",
+  "type": "journal-article"
+ },
+ {
+  "doi": "10.1787/ac1bebf0-en",
+  "source": "Crossref",
+  "title": "Six questions about the demand for artificial intelligence skills in labour markets",
+  "authors": [],
+  "year": 2023,
+  "venue": "OECD Social, Employment and Migration Working Papers",
+  "abstract": "",
+  "type": "report"
+ },
+ {
+  "doi": "10.1109/tts.2025.3567143",
+  "source": "Crossref",
+  "title": "AI Ethics and Governance in the Job Market: Trends, Skills, and Sectoral Demand",
+  "authors": [
+   "Lucas Wiese",
+   "Sonali Subbu Rathinam",
+   "Matthias Oschinski",
+   "Bryan DeWitt",
+   "Daniel S. Schiff"
+  ],
+  "year": 2025,
+  "venue": "IEEE Transactions on Technology and Society",
+  "abstract": "",
+  "type": "journal-article"
+ }
+]

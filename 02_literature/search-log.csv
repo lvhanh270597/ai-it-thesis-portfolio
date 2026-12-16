@@ -1,0 +1,34 @@
+ngay,co_so_du_lieu,truy_van,so_ket_qua,ghi_chu
+2026-12-15,OpenAlex,generative AI software development productivity developers experiment [relevance_search],14704,
+2026-12-15,OpenAlex,generative AI software development productivity developers experiment [cited_by_count],14704,
+2026-12-15,OpenAlex,AI coding assistant Copilot developer productivity [relevance_search],5814,
+2026-12-15,OpenAlex,AI coding assistant Copilot developer productivity [cited_by_count],5814,
+2026-12-15,OpenAlex,large language models software engineering systematic review [relevance_search],560087,
+2026-12-15,OpenAlex,large language models software engineering systematic review [cited_by_count],560087,
+2026-12-15,OpenAlex,artificial intelligence future of work automation jobs tasks [relevance_search],148885,
+2026-12-15,OpenAlex,artificial intelligence future of work automation jobs tasks [cited_by_count],148885,
+2026-12-15,OpenAlex,automation and new tasks labor market Acemoglu Restrepo [relevance_search],7727,
+2026-12-15,OpenAlex,automation and new tasks labor market Acemoglu Restrepo [cited_by_count],7727,
+2026-12-15,OpenAlex,skill biased technological change information technology workers [relevance_search],233894,
+2026-12-15,OpenAlex,skill biased technological change information technology workers [cited_by_count],233894,
+2026-12-15,OpenAlex,occupational exposure artificial intelligence employment [relevance_search],27082,
+2026-12-15,OpenAlex,occupational exposure artificial intelligence employment [cited_by_count],27082,
+2026-12-15,OpenAlex,generative AI at work productivity Brynjolfsson [relevance_search],8827,
+2026-12-15,OpenAlex,generative AI at work productivity Brynjolfsson [cited_by_count],8827,
+2026-12-15,OpenAlex,AI AIOps DevOps operations software maintenance [relevance_search],735,
+2026-12-15,OpenAlex,AI AIOps DevOps operations software maintenance [cited_by_count],735,
+2026-12-15,OpenAlex,artificial intelligence cybersecurity software development [relevance_search],144215,
+2026-12-15,OpenAlex,artificial intelligence cybersecurity software development [cited_by_count],144215,
+2026-12-15,OpenAlex,large language models code generation evaluation developers [relevance_search],286904,
+2026-12-15,OpenAlex,large language models code generation evaluation developers [cited_by_count],286904,
+2026-12-15,OpenAlex,AI impact jobs skills demand labour market study [relevance_search],52974,
+2026-12-15,OpenAlex,AI impact jobs skills demand labour market study [cited_by_count],52974,
+2026-12-15,OpenAlex,information technology workforce digital skills Vietnam [relevance_search],24263,
+2026-12-15,OpenAlex,information technology workforce digital skills Vietnam [cited_by_count],24263,
+2026-12-15,OpenAlex,artificial intelligence IT industry jobs programming [relevance_search],274109,
+2026-12-15,OpenAlex,artificial intelligence IT industry jobs programming [cited_by_count],274109,
+2026-12-15,OpenAlex,"title search: Experimental evidence on the productivity effects of generative artificial intelligence (Noy & Zhang)",36995,"Thu hẹp landmark còn thiếu trong vòng harvest đầu; lấy DOI 10.1126/science.adh2586"
+2026-12-15,OpenAlex,"title search: Navigating the Jagged Technological Frontier (Dell'Acqua et al.)",3057,"Thu hẹp landmark còn thiếu; lấy DOI 10.1287/orsc.2025.21838"
+2026-12-15,Crossref,"batch DOI verification: 58 DOI chọn lọc qua api.crossref.org/works/{doi}",58,"verify_dois.py: 55 có metadata; loại 3 DOI đoán sai (Pearce SP 10.1109/sp46214.2022.00127; Ziegler 10.1145/3626278; Tambe 10.1177/0019793919872050) và 1 DOI arXiv đoán sai trỏ bài khác (10.48550/arXiv.2108.01650)"
+2026-12-15,OpenAlex,"abstract fetch theo DOI cho 22 bài Crossref không có abstract",22,"openalex_abstracts.txt; dùng cho data_summary/key_finding"
+2026-12-15,Semantic Scholar,"DOI lookups: Frey & Osborne 2017; Eloundou et al. 2024; Taddeo et al. 2019; Borg et al. 2026",4,"Bổ sung abstract thiếu trong Crossref/OpenAlex (Taddeo: abstract bị publisher elided)"

@@ -1,0 +1,3 @@
+retrieved_at=2026-12-15T19:06:53.393844+07:00
+onet31_occupation_data.csv url=https://www.onetcenter.org/dl_files/database/db_31_1_csv/occupation_data.csv bytes=268030 lines~1017 header=O*NET-SOC Code,Title,Description
+onet31_task_statements.csv url=https://www.onetcenter.org/dl_files/database/db_31_1_csv/task_statements.csv bytes=3461377 lines~18839 header=O*NET-SOC Code,Title,Task ID,Task,Task Type,Incumbents Responding,Date,Domain Source
