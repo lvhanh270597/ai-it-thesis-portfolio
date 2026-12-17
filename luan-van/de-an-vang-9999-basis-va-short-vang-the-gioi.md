@@ -2,7 +2,7 @@
 
 ## Phân tích thành phần premium, chi phí carry và rủi ro thanh khoản của giao dịch basis vàng
 
-**Bản chuyển đổi theo mẫu UEH Master of Finance — hướng Ứng dụng (`ueh_finance_applied_thesis_template.md`, 5 chương)** từ `01-paper-full.md`. Nội dung nghiên cứu và số liệu giữ nguyên; cấu trúc và trình bày theo mẫu applied.
+**Bản chuyển đổi theo mẫu UEH Master of Finance — hướng Ứng dụng (`ueh_finance_applied_thesis_template.md`, 5 chương)** từ `03_manuscript/01-paper-full.md` của repo `vang-9999-viet-nam-basis-research`. Nội dung nghiên cứu và số liệu giữ nguyên; cấu trúc và trình bày theo mẫu applied.
 
 ---
 
