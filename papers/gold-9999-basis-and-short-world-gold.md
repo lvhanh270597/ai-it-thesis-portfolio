@@ -496,11 +496,11 @@ Phân phối premium theo năm biến động mạnh theo chế độ: trung v�
 
 Kiểm định ADF không xu thế (một độ trễ) trên premium % cho thống kê t = −6,29 (ρ = −0,024; N = 4.364); trên premium tiền, t = −3,66. Cả hai đều bác bỏ nghiệm đơn vị ở mức ý nghĩa thông thường: premium hồi phục quanh giá trị trung bình nhưng trung bình đó dịch chuyển theo chế độ năm — đúng dạng H1 hơn là một hằng số toàn mẫu. Hệ quả trực tiếp là thời điểm mở lệnh quan trọng ngang kỳ nắm giữ, vì kỳ vọng biến động premium từ một mức đã cao là âm. Kết quả này xác nhận cơ sở dùng phân phối cửa sổ trượt ở Mục 4.2 thay vì hồi quy xu thế tuyến tính toàn mẫu. Không áp dụng kiểm tra Hausman/F-test vì thiết kế không phải dữ liệu bảng có hiệu ứng cố định/ngẫu nhiên.
 
-![Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi](hinh/vang-9999/hinh-4-1-premium-9999.png)
+![Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi](image/vang-9999/fig-4-1-premium-9999.png)
 
 *Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi (GC=F × USDVND). Nguồn: dữ liệu nghiên cứu.*
 
-![Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng](hinh/vang-9999/hinh-4-4-gia-vn-vs-the-gioi.png)
+![Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng](image/vang-9999/fig-4-4-domestic-vs-world-price.png)
 
 *Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng. Nguồn: dữ liệu nghiên cứu.*
 
@@ -536,7 +536,7 @@ thuyết lưu trữ (Mục 2.3.1.2). Chi phí giao dịch lặp lại ở leg d�
 thường quanh 0,3–0,6 triệu/lượng mỗi đầu kỳ) cộng dồn với lưu giữ, nên ở kỳ ngắn (1–6 tháng) cặp lệnh lỗ
 trung vị ngay cả khi premium không đổi — đó là "thuế" của cấu trúc hai thị trường, không phải rủi ro giá.
 
-![Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí](hinh/vang-9999/hinh-4-2-win-rate-theo-ky.png)
+![Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí](image/vang-9999/fig-4-2-win-rate-by-horizon.png)
 
 *Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí. Nguồn: Bảng 4.3.*
 
@@ -565,7 +565,7 @@ hồi phục của H1, dự báo ngoài mẫu cho các lệnh mở lúc premium 
 | 4 | 3,52 đến 5,34 | 720 | 61,4 | 0,45 |
 | 5 | 5,34 đến 12,71 | 724 | 46,4 | −0,19 |
 
-![Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%)](hinh/vang-9999/hinh-4-3-premium-dau-vao-vs-loi-3y.png)
+![Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%)](image/vang-9999/fig-4-3-entry-premium-vs-3y-profit.png)
 
 *Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%). Nguồn: dữ liệu nghiên cứu.*
 

@@ -97,9 +97,9 @@ Tôi cam đoan rằng nội dung nghiên cứu này do chính tôi thực hiện
 
 | Hình | Nội dung | Tệp |
 |---|---|---|
-| Hình A.1 | Quan hệ giữa UI và SCC (kèm đường hồi quy và khoảng tin cậy 95%) | `hinh/cai-toi/fig-01-scatter-scc-ui.png` |
-| Hình A.2 | Phân phối SCC theo hồ sơ cái tôi | `hinh/cai-toi/fig-02-box-profile.png` |
-| Hình A.3 | Độ bền của hệ số UI qua 11 đặc tả hồi quy | `hinh/cai-toi/fig-03-robustness-forest.png` |
+| Hình A.1 | Quan hệ giữa UI và SCC (kèm đường hồi quy và khoảng tin cậy 95%) | `image/self/fig-01-scatter-scc-ui.png` |
+| Hình A.2 | Phân phối SCC theo hồ sơ cái tôi | `image/self/fig-02-box-profile.png` |
+| Hình A.3 | Độ bền của hệ số UI qua 11 đặc tả hồi quy | `image/self/fig-03-robustness-forest.png` |
 
 ---
 
@@ -567,7 +567,7 @@ Kết quả minh họa cho H2 trên dữ liệu mô phỏng:
 
 *Nguồn: dữ liệu mô phỏng của bài nghiên cứu. Giá trị trong ngoặc là p-value; sai số chuẩn HC3 được dùng khi ước lượng.*
 
-![Hình A.1: Quan hệ giữa UI và SCC (kèm đường hồi quy và khoảng tin cậy 95%)](hinh/cai-toi/fig-01-scatter-scc-ui.png)
+![Hình A.1: Quan hệ giữa UI và SCC (kèm đường hồi quy và khoảng tin cậy 95%)](image/self/fig-01-scatter-scc-ui.png)
 
 *Hình A.1: Quan hệ giữa UI và SCC (kèm đường hồi quy và khoảng tin cậy 95%). Nguồn: dữ liệu mô phỏng của bài nghiên cứu.*
 
@@ -597,7 +597,7 @@ Mô hình khám phá M4 (bổ sung tương tác UI × hồ sơ) có R² = 0,179;
 
 Kiểm định ANOVA một chiều không phát hiện khác biệt SCC giữa ba hồ sơ: F(2, 97) = 0,561; p = 0,572; η² = 0,011 (kích thước hiệu ứng rất nhỏ). Kiểm định phi tham số Kruskal–Wallis cho kết quả tương tự: H = 1,316; p = 0,518. Hình A.2 cho thấy ba hộp phân phối chồng lấn nhiều.
 
-![Hình A.2: Phân phối SCC theo hồ sơ cái tôi](hinh/cai-toi/fig-02-box-profile.png)
+![Hình A.2: Phân phối SCC theo hồ sơ cái tôi](image/self/fig-02-box-profile.png)
 
 *Hình A.2: Phân phối SCC theo hồ sơ cái tôi. Nguồn: dữ liệu mô phỏng của bài nghiên cứu.*
 
@@ -622,6 +622,6 @@ Tương quan theo nhóm cũng không ổn định: ở nhóm "cái tôi rỗng" 
 
 Không có outlier nào vượt ngưỡng |z| > 3,5 nên kịch bản loại outlier trùng với mẫu đầy đủ. Tất cả 11 đặc tả được vẽ trên Hình A.3 (gồm cả M1–M4) đều cho hệ số UI rất nhỏ và khoảng tin cậy 95% chứa 0. Trên dữ liệu mô phỏng, kết luận không ủng hộ H2 không phụ thuộc vào lựa chọn đặc tả.
 
-![Hình A.3: Độ bền của hệ số UI qua 11 đặc tả hồi quy](hinh/cai-toi/fig-03-robustness-forest.png)
+![Hình A.3: Độ bền của hệ số UI qua 11 đặc tả hồi quy](image/self/fig-03-robustness-forest.png)
 
 *Hình A.3: Độ bền của hệ số UI qua 11 đặc tả hồi quy. Nguồn: dữ liệu mô phỏng của bài nghiên cứu.*

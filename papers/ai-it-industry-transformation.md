@@ -559,11 +559,11 @@ tỷ lệ 0% thành "nghề không bị AI phơi nhiễm"; kết quả chỉ bá
 thiết kế hiện tại và chỉ ra rằng các nghiên cứu tiếp theo cần thước đo được kiểm chứng hoặc gán nhãn
 chuyên gia có kiểm tra độ nhất quán giữa người gán.
 
-![Hình 4.1: Thẻ xuất hiện nhiều nhất trong snapshot tin tuyển Arbeitnow](hinh/ai-it/hinh-4-1-jobs-top-tags.png)
+![Hình 4.1: Thẻ xuất hiện nhiều nhất trong snapshot tin tuyển Arbeitnow](image/ai-it/fig-4-1-jobs-top-tags.png)
 
 *Hình 4.1: Thẻ xuất hiện nhiều nhất trong snapshot tin tuyển Arbeitnow. Nguồn: dữ liệu tin tuyển dụng Arbeitnow, tháng 12/2026.*
 
-![Hình 4.2: Proxy mã hóa được của nhiệm vụ theo nghề IT trong O*NET 31.1](hinh/ai-it/hinh-4-2-onet-it-codifiability-proxy.png)
+![Hình 4.2: Proxy mã hóa được của nhiệm vụ theo nghề IT trong O*NET 31.1](image/ai-it/fig-4-2-onet-it-codifiability-proxy.png)
 
 *Hình 4.2: Proxy mã hóa được của nhiệm vụ theo nghề IT trong O*NET 31.1. Nguồn: dữ liệu O*NET 31.1. Proxy khám phá tự chế; đa số nghề bằng 0% là giới hạn của từ điển từ khóa, không phải bằng chứng về phơi nhiễm AI.*
 
