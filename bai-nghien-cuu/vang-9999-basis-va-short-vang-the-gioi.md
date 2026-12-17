@@ -2,41 +2,30 @@
 
 ## Phân tích thành phần premium, chi phí carry và rủi ro thanh khoản của giao dịch basis vàng
 
-**Bản chuyển đổi theo mẫu UEH Master of Finance — hướng Ứng dụng (`ueh_finance_applied_thesis_template.md`, 5 chương)** từ `03_manuscript/01-paper-full.md` của repo `vang-9999-viet-nam-basis-research`. Nội dung nghiên cứu và số liệu giữ nguyên; cấu trúc và trình bày theo mẫu applied.
+**Bài nghiên cứu trình bày theo format luận văn hướng ứng dụng UEH (5 chương).** Nội dung và số liệu được tổng hợp từ các nguồn dữ liệu công khai giai đoạn 2015–2026.
 
 ---
 
-## PHẦN MỞ ĐẦU (FRONT MATTER)
+## PHẦN MỞ ĐẦU
 
 ```text
 BỘ GIÁO DỤC VÀ ĐÀO TẠO
 ĐẠI HỌC KINH TẾ THÀNH PHỐ HỒ CHÍ MINH
 
-[HỌ VÀ TÊN HỌC VIÊN]
-
 MUA GIỮ VÀNG 9999 VIỆT NAM VÀ SHORT VÀNG THẾ GIỚI DÀI HẠN:
 LỢI NHUẬN CÓ LUÔN ĐẠT ĐƯỢC KHÔNG?
 
+Bài nghiên cứu trình bày theo format luận văn hướng ứng dụng UEH
 Chuyên ngành: Tài chính
 Hướng đào tạo: Ứng dụng
 Mã số: 8340201
 
-ĐỀ ÁN TỐT NGHIỆP THẠC SĨ KINH TẾ
-
-NGƯỜI HƯỚNG DẪN KHOA HỌC:
-[Học hàm, Học vị, Họ và tên GVHD 1]
-[Học hàm, Học vị, Họ và tên GVHD 2 (nếu có)]
-
 Thành phố Hồ Chí Minh – Năm 2026
-```
-
-```text
-[Trang bìa phụ: thông tin đề tài, chuyên ngành, mã số, người hướng dẫn và năm thực hiện — lặp lại trang bìa chính theo quy cách đóng cuốn của UEH]
 ```
 
 ### LỜI CAM ĐOAN
 
-Tôi xin cam đoan công trình nghiên cứu này do chính tôi thực hiện dưới sự hướng dẫn của Người hướng dẫn khoa học. Tôi cam kết số liệu trong luận văn là trung thực, được thu thập từ các nguồn đáng tin cậy và xử lý đúng quy trình khoa học; các trích dẫn đều được ghi rõ nguồn và công trình chưa từng được nộp cho bất kỳ học vị hay chương trình đào tạo nào khác.
+Tôi cam đoan công trình nghiên cứu này do chính tôi thực hiện. Tôi cam kết số liệu trong bài nghiên cứu là trung thực, được thu thập từ các nguồn công khai đáng tin cậy và xử lý đúng quy trình khoa học; các trích dẫn đều được ghi rõ nguồn và công trình chưa từng được công bố ở nơi khác.
 
 ### CÁC DANH MỤC ĐẦU BÀI
 
@@ -50,15 +39,21 @@ Tôi xin cam đoan công trình nghiên cứu này do chính tôi thực hiện 
 - 1.5. Giả thuyết nghiên cứu
 - 1.6. Đóng góp nghiên cứu
 - 1.7. Đối tượng và phạm vi nghiên cứu
-- 1.8. Kết cấu của luận văn
+- 1.8. Kết cấu của bài nghiên cứu
 **CHƯƠNG 2: TỔNG QUAN LÝ THUYẾT VÀ NGHIÊN CỨU LIÊN QUAN**
 - 2.1. Các khái niệm cơ bản
-- 2.1.1. Khái niệm và cách lượng hóa biến độc lập (X)
-- 2.1.2. Khái niệm và cách lượng hóa biến phụ thuộc (Y)
+- 2.1.1. Khái niệm và cách lượng hóa premium (biến giải thích chính)
+- 2.1.2. Khái niệm và cách lượng hóa lãi ròng cặp lệnh (biến phụ thuộc)
 - 2.2. Các lý thuyết nền tảng
+  - 2.2.1. Lý thuyết lưu trữ và cost-of-carry
+  - 2.2.2. Lý thuyết giới hạn arbitrage và thanh khoản tài trợ
+  - 2.2.3. Lý thuyết phòng hộ và trú ẩn an toàn của vàng
 - 2.3. Tổng quan các nghiên cứu thực nghiệm
-- 2.3.1. Nghiên cứu quốc tế
-- 2.3.2. Nghiên cứu tại Việt Nam và đối chiếu thị trường mới nổi
+- 2.3.1. Các nghiên cứu ngoài nước
+  - 2.3.1.1. Vàng như tài sản phòng hộ: kết luận phụ thuộc chân trời
+  - 2.3.1.2. Lý thuyết lưu trữ, cost of carry và cấu trúc futures
+  - 2.3.1.3. Giới hạn arbitrage, thanh khoản và vi cấu trúc thị trường
+- 2.3.2. Các nghiên cứu trong nước và đối chiếu thị trường mới nổi
 **CHƯƠNG 3: PHƯƠNG PHÁP NGHIÊN CỨU**
 - 3.1. Dữ liệu và định nghĩa biến
 - 3.1.1. Nguồn dữ liệu và mẫu nghiên cứu
@@ -75,7 +70,7 @@ Tôi xin cam đoan công trình nghiên cứu này do chính tôi thực hiện 
 - 4.2. Kết quả mô hình định lượng 1: lợi nhuận cặp lệnh theo kỳ nắm giữ
 - 4.2.1. Phân tích trên toàn mẫu
 - 4.2.2. Phân tích theo kịch bản chi phí
-- 4.2.3. Tổng hợp phát hiện từ mô hình 1
+- 4.2.3. Tổng hợp các phát hiện thực nghiệm từ mô hình 1
 - 4.3. Kết quả mô hình định lượng 2: premium đầu vào và cách triển khai leg short
 - 4.3.1. Phân tích theo ngũ phân vị premium đầu vào
 - 4.3.2. So sánh futures và CFD
@@ -87,12 +82,11 @@ Tôi xin cam đoan công trình nghiên cứu này do chính tôi thực hiện 
 **CHƯƠNG 5: KẾT LUẬN VÀ HÀM Ý CHÍNH SÁCH**
 - 5.1. Kết luận nghiên cứu và trả lời các giả thuyết
 - 5.2. Hàm ý chính sách và quản trị
-- 5.2.1. Hàm ý đối với cơ quan quản lý và hoạch định chính sách
-- 5.2.2. Hàm ý đối với các định chế tài chính
-- 5.2.3. Hàm ý đối với nhà đầu tư
+- 5.2.1. Đối với cơ quan quản lý nhà nước / hoạch định chính sách
+- 5.2.2. Đối với doanh nghiệp kinh doanh vàng và định chế cung cấp dịch vụ giao dịch
+- 5.2.3. Đối với nhà đầu tư và các chủ thể tham gia thị trường
 - 5.3. Hạn chế của nghiên cứu và hướng phát triển
 - TÀI LIỆU THAM KHẢO
-- PHỤ LỤC
 
 #### Danh mục các kí hiệu và từ viết tắt
 
@@ -126,13 +120,13 @@ Tôi xin cam đoan công trình nghiên cứu này do chính tôi thực hiện 
 
 ### TÓM TẮT
 
-Giá vàng trong nước có xu hướng tăng khá đều trong khi giá vàng thế giới biến động mạnh, làm nảy sinh ý tưởng mua giữ vàng 9999 trong nước đồng thời short vàng thế giới tương đương để “khóa” phần tăng ổn định. Luận văn kiểm định mệnh đề cặp lệnh này luôn có lãi trong dài hạn bằng cách phân rã giá 9999 thành giá thế giới quy đổi, tỉ giá và premium nội địa. Trên dữ liệu ngày 2015–2026, luận văn mô tả phân phối premium, kiểm định tính dừng bằng ADF, mô phỏng lãi lỗ theo cửa sổ trượt ở các kỳ nắm giữ đến 5 năm với nhiều kịch bản chi phí (carry futures, financing CFD, chênh mua–bán và lưu giữ), phân tích theo ngũ phân vị premium đầu vào và mô phỏng gọi ký quỹ của leg short. Premium trung vị là 3,33% so với giá thế giới quy đổi nhưng dao động từ −8,17% đến 22,32% và hồi phục theo chế độ năm. Tỉ lệ cửa sổ có lãi ròng bằng futures tăng từ 22,2% ở kỳ 1 tháng lên 81,8% ở kỳ 5 năm, không bao giờ đạt 100%; với financing CFD 2,5%/năm tỉ lệ thắng ở kỳ 3 năm chỉ còn 17,5%. Mở lệnh khi premium thấp cho tỉ lệ thắng 3 năm 94,5%, so với 46,4% khi premium cao, và 99,4% cửa sổ 3 năm chạm ngưỡng gọi ký quỹ nếu không bổ sung tiền. Kết quả bác bỏ mệnh đề “luôn lãi”: lợi nhuận cặp lệnh là giao dịch kỳ vọng premium sau chi phí và thanh khoản, không phải hệ quả tự nhiên của xu hướng tăng giá vàng trong nước. Hàm ý chính sách tập trung vào minh bạch giá bán lẻ 9999, đánh giá tác động điều tiết cung tới premium và công bố điều kiện ký quỹ/financing cho nhà đầu tư cá nhân.
+Giá vàng trong nước có xu hướng tăng khá đều trong khi giá vàng thế giới biến động mạnh, làm nảy sinh ý tưởng mua giữ vàng 9999 trong nước đồng thời short vàng thế giới tương đương để “khóa” phần tăng ổn định. Bài nghiên cứu kiểm định mệnh đề cặp lệnh này luôn có lãi trong dài hạn bằng cách phân rã giá 9999 thành giá thế giới quy đổi, tỉ giá và premium nội địa. Trên dữ liệu ngày 2015–2026, bài nghiên cứu mô tả phân phối premium, kiểm định tính dừng bằng ADF, mô phỏng lãi lỗ theo cửa sổ trượt ở các kỳ nắm giữ đến 5 năm với nhiều kịch bản chi phí (carry futures, financing CFD, chênh mua–bán và lưu giữ), phân tích theo ngũ phân vị premium đầu vào và mô phỏng gọi ký quỹ của leg short. Premium trung vị là 3,33% so với giá thế giới quy đổi nhưng dao động từ −8,17% đến 22,32% và hồi phục theo chế độ năm. Tỉ lệ cửa sổ có lãi ròng bằng futures tăng từ 22,2% ở kỳ 1 tháng lên 81,8% ở kỳ 5 năm, không bao giờ đạt 100%; với financing CFD 2,5%/năm tỉ lệ thắng ở kỳ 3 năm chỉ còn 17,5%. Mở lệnh khi premium thấp cho tỉ lệ thắng 3 năm 94,5%, so với 46,4% khi premium cao, và 99,4% cửa sổ 3 năm chạm ngưỡng gọi ký quỹ nếu không bổ sung tiền. Kết quả bác bỏ mệnh đề “luôn lãi”: lợi nhuận cặp lệnh là giao dịch kỳ vọng premium sau chi phí và thanh khoản, không phải hệ quả tự nhiên của xu hướng tăng giá vàng trong nước. Hàm ý chính sách tập trung vào minh bạch giá bán lẻ 9999, đánh giá tác động điều tiết cung tới premium và công bố điều kiện ký quỹ/financing cho nhà đầu tư cá nhân.
 
 Từ khóa: vàng 9999; premium vàng Việt Nam; basis trading; cost of carry; roll yield; giới hạn arbitrage; short futures vàng.
 
 ### ABSTRACT
 
-Domestic gold prices in Vietnam have tended to rise fairly steadily while world gold prices fluctuate strongly, giving rise to the idea of holding domestic 9999 gold while maintaining an equivalent short position in world gold to “lock in” the stable domestic increase. This thesis tests whether such a pair trade is always profitable in the long run by decomposing the domestic 9999 price into the converted world price, the USD/VND exchange rate, and a local premium. Using daily data for 2015–2026, the thesis describes the premium distribution, tests stationarity with ADF regressions, simulates pair-trade profits over rolling holding windows up to five years under several cost scenarios (futures carry, CFD financing, bid–ask spreads and storage), analyses results by entry-premium quintiles, and simulates margin calls on the short leg. The median premium is 3.33% of the converted world price, but it ranges from −8.17% to 22.32% and mean-reverts around shifting yearly regimes. Net win rates for the futures pair rise from 22.2% at one month to 81.8% at five years, never reaching 100%; with CFD financing of 2.5% per year the three-year win rate falls to 17.5%. Entering at low-premium quintiles wins in 94.5% of three-year windows versus 46.4% at high-premium quintiles, and 99.4% of simulated three-year windows breach maintenance margin without top-ups. The results reject the “always profitable” claim: pair-trade profit is a post-cost, liquidity-constrained bet on the premium, not a by-product of the domestic gold uptrend. Policy implications concern retail 9999 price transparency, assessment of supply regulation effects on the premium, and clear disclosure of margin and financing terms for individual investors.
+Domestic gold prices in Vietnam have tended to rise fairly steadily while world gold prices fluctuate strongly, giving rise to the idea of holding domestic 9999 gold while maintaining an equivalent short position in world gold to “lock in” the stable domestic increase. This study tests whether such a pair trade is always profitable in the long run by decomposing the domestic 9999 price into the converted world price, the USD/VND exchange rate, and a local premium. Using daily data for 2015–2026, the study describes the premium distribution, tests stationarity with ADF regressions, simulates pair-trade profits over rolling holding windows up to five years under several cost scenarios (futures carry, CFD financing, bid–ask spreads and storage), analyses results by entry-premium quintiles, and simulates margin calls on the short leg. The median premium is 3.33% of the converted world price, but it ranges from −8.17% to 22.32% and mean-reverts around shifting yearly regimes. Net win rates for the futures pair rise from 22.2% at one month to 81.8% at five years, never reaching 100%; with CFD financing of 2.5% per year the three-year win rate falls to 17.5%. Entering at low-premium quintiles wins in 94.5% of three-year windows versus 46.4% at high-premium quintiles, and 99.4% of simulated three-year windows breach maintenance margin without top-ups. The results reject the “always profitable” claim: pair-trade profit is a post-cost, liquidity-constrained bet on the premium, not a by-product of the domestic gold uptrend. Policy implications concern retail 9999 price transparency, assessment of supply regulation effects on the premium, and clear disclosure of margin and financing terms for individual investors.
 
 Keywords: 9999 gold; Vietnam gold premium; basis trade; cost of carry; roll yield; limits of arbitrage; short gold futures.
 
@@ -164,7 +158,7 @@ nắm giữ lỗ, thay vì cảm tính từ một giai đoạn tăng giá.
 
 ### 1.2. Vấn đề nghiên cứu
 
-Ba hạn chế của nghiên cứu hiện có dẫn tới vấn đề được luận văn giải quyết là: (1) phần lớn nghiên cứu vàng tập trung ở cấp tổng thể mà thiếu phân rã theo nhóm/cấp độ biến — đặc biệt chưa tách premium 9999 ngoài chợ khỏi thành phần giá thế giới và tỉ giá; (2) các mô hình tuyến tính ước lượng tác động trung bình nên bỏ sót phản ứng ở các trạng thái cực trị, trong khi quyết định của cặp lệnh phụ thuộc vào phân phối đầy đủ của biến động premium và premium tại ngày mở lệnh; (3) thiếu kết hợp đồng bộ giữa lý thuyết basis/carry, phân phối thực nghiệm theo cửa sổ nắm giữ và mô phỏng thanh khoản ký quỹ trong cùng một thiết kế.
+Ba hạn chế của nghiên cứu hiện có dẫn tới vấn đề được bài nghiên cứu giải quyết là: (1) phần lớn nghiên cứu vàng tập trung ở cấp tổng thể mà thiếu phân rã theo nhóm/cấp độ biến — đặc biệt chưa tách premium 9999 ngoài chợ khỏi thành phần giá thế giới và tỉ giá; (2) các mô hình tuyến tính ước lượng tác động trung bình nên bỏ sót phản ứng ở các trạng thái cực trị, trong khi quyết định của cặp lệnh phụ thuộc vào phân phối đầy đủ của biến động premium và premium tại ngày mở lệnh; (3) thiếu kết hợp đồng bộ giữa lý thuyết basis/carry, phân phối thực nghiệm theo cửa sổ nắm giữ và mô phỏng thanh khoản ký quỹ trong cùng một thiết kế.
 
 ### 1.3. Mục tiêu nghiên cứu
 
@@ -235,7 +229,7 @@ chỉ quỹ/ETF trong nước, trừ khi dùng làm kiểm tra độ nhạy.
 
 Đơn vị phân tích là ngày giao dịch của chuỗi thời gian ghép nối (một chuỗi giá trong nước, một chuỗi giá thế giới, một chuỗi tỉ giá), không phải dữ liệu bảng theo cửa hàng. Giới hạn bắt đầu năm 2015 phản ánh chuỗi lịch sử 9999 liên tục và tin cậy được công khai; điểm kết thúc là ngày thu thập dữ liệu trong giai đoạn thực thi.
 
-### 1.8. Kết cấu của luận văn
+### 1.8. Kết cấu của bài nghiên cứu
 
 Chương 1 trình bày lý do chọn đề tài, vấn đề, mục tiêu, câu hỏi, giả thuyết, đóng góp và phạm vi. Chương 2 trình bày khái niệm, lý thuyết nền tảng và tổng quan nghiên cứu. Chương 3 trình bày dữ liệu, mô hình và phương pháp. Chương 4 trình bày kết quả, phân tích mở rộng, độ vững và thảo luận. Chương 5 kết luận, đối chiếu giả thuyết, hàm ý chính sách/quản trị và hướng phát triển.
 
@@ -245,7 +239,7 @@ Chương 1 trình bày lý do chọn đề tài, vấn đề, mục tiêu, câu 
 
 ### 2.1. Các khái niệm cơ bản
 
-#### 2.1.1. Khái niệm và cách lượng hóa biến độc lập (X)
+#### 2.1.1. Khái niệm và cách lượng hóa premium (biến giải thích chính)
 
 - **Premium (phần phụ trội):** chênh lệch giữa giá vàng trong nước và giá vàng thế giới quy đổi sang VND cho cùng khối lượng, ký hiệu B(t) (VND/lượng) hoặc b(t) (%).
 - **Basis:** trong giao dịch futures, basis là khoảng cách giữa giá giao ngay và giá futures; với cặp lệnh ở đây, premium nội địa đóng vai trò tương tự như một basis không gian (location basis) giữa hai thị trường.
@@ -255,15 +249,17 @@ Chương 1 trình bày lý do chọn đề tài, vấn đề, mục tiêu, câu 
 - **Margin call (gọi ký quỹ bổ sung):** yêu cầu bổ sung tiền vào tài khoản phái sinh khi lỗ lũy kế làm equity xuống dưới ngưỡng duy trì.
 - **Hedge và safe haven:** hedge là công cụ giảm phương sai danh mục trong điều kiện thường; safe haven là công cụ giảm phương sai hoặc lỗ trong các giai đoạn thị trường cực đoan.
 
-Trong luận văn, biến độc lập cốt lõi là **premium nội địa** và biến động của nó: quy mô toàn cầu được đo bằng giá thế giới quy đổi α·GC(t)·E(t), quy mô nội địa được tách thành phần phụ trội B(t) và b(t) ở trên. Phân biệt hai biến thể này là điều kiện để không nhầm xu hướng giá với thay đổi chênh lệch giá.
+Trong bài nghiên cứu, biến độc lập cốt lõi là **premium nội địa** và biến động của nó: quy mô toàn cầu được đo bằng giá thế giới quy đổi α·GC(t)·E(t), quy mô nội địa được tách thành phần phụ trội B(t) và b(t) ở trên. Phân biệt hai biến thể này là điều kiện để không nhầm xu hướng giá với thay đổi chênh lệch giá.
 
-#### 2.1.2. Khái niệm và cách lượng hóa biến phụ thuộc (Y)
+#### 2.1.2. Khái niệm và cách lượng hóa lãi ròng cặp lệnh (biến phụ thuộc)
 
-Biến phụ thuộc là lãi ròng của cặp lệnh Π_net (VND/lượng) và, ở dạng phân phối, tỉ lệ cửa sổ có Π_net > 0 theo kỳ nắm giữ. Luận văn tính Π_net trên mức chênh lệch tiền tệ thực tế (giá mua vào/bán ra tại tiệm và giá đóng cửa futures) thay vì lợi suất logarit thuần túy, vì câu hỏi nghiên cứu là điểm hòa vốn bằng tiền sau chi phí; lợi suất logarit của giá trong nước chỉ được dùng bổ sung ở thống kê mô tả biến động (Mục 4.1.1). Lựa chọn này phù hợp với bản chất biến phụ thuộc là một khoản tiền/lượng sau chi phí, không phải một tỉ suất sinh lợi danh nghĩa độc lập.
+Biến phụ thuộc là lãi ròng của cặp lệnh Π_net (VND/lượng) và, ở dạng phân phối, tỉ lệ cửa sổ có Π_net > 0 theo kỳ nắm giữ. Bài nghiên cứu tính Π_net trên mức chênh lệch tiền tệ thực tế (giá mua vào/bán ra tại tiệm và giá đóng cửa futures) thay vì lợi suất logarit thuần túy, vì câu hỏi nghiên cứu là điểm hòa vốn bằng tiền sau chi phí; lợi suất logarit của giá trong nước chỉ được dùng bổ sung ở thống kê mô tả biến động (Mục 4.1.1). Lựa chọn này phù hợp với bản chất biến phụ thuộc là một khoản tiền/lượng sau chi phí, không phải một tỉ suất sinh lợi danh nghĩa độc lập.
 
 ### 2.2. Các lý thuyết nền tảng
 
-**2.1.2.1. Lý thuyết lưu trữ và cost-of-carry.** Khởi đầu từ lý thuyết cost of carry: với hàng hóa lưu trữ được, giá futures F(t,T) thỏa
+#### 2.2.1. Lý thuyết lưu trữ và cost-of-carry
+
+Khởi đầu từ lý thuyết cost of carry: với hàng hóa lưu trữ được, giá futures F(t,T) thỏa
 F(t,T) = S(t) · exp((r + u − y)·(T−t)), trong đó r là lãi suất tài trợ, u chi phí lưu trữ/bảo hiểm mỗi đơn
 vị thời gian, y là convenience yield (tiện ích nắm giữ hàng thực). Với vàng, u nhỏ và thị trường lease
 sâu làm y thường thấp nhưng biến động mạnh khi thị trường khan hiếm vật chất. Giá trong nước được viết
@@ -273,7 +269,9 @@ VND/lượng. Viết theo tỉ lệ: b(t) = B(t) / [α · S_USD(t) · E(t)] là 
 
 Lý thuyết này dự báo giá futures và chi phí duy trì vị thế short: trong contango, người short chuyển kỳ hạn nhận phần chênh kỳ hạn của đường cong; trong backwardation, người short trả phần chênh đó. Chi phí này vì vậy là một biến kinh tế có dấu thay đổi theo chế độ đường cong, không phải hằng số bằng không (Mục 2.3.1.2).
 
-**2.1.2.2. Lý thuyết giới hạn arbitrage và thanh khoản tài trợ.** Nếu premium 9999 là "lỗi định giá", vì sao arbitrage không san phẳng nó ngay? Văn hiến giới hạn arbitrage
+#### 2.2.2. Lý thuyết giới hạn arbitrage và thanh khoản tài trợ
+
+Nếu premium 9999 là "lỗi định giá", vì sao arbitrage không san phẳng nó ngay? Văn hiến giới hạn arbitrage
 trả lời: Gabaix, Krishnamurthy & Vigneron (chỉ điểm LIT004) cho thấy vốn arbitrage hạn chế làm lệch giá
 kéo dài; Brunnermeier & Pedersen (2009, LIT001) chứng minh vòng xoáy margin–thanh khoản: khi biến động tăng,
 ký quỹ tăng, buộc bán giải chấp, làm biến động tăng tiếp. Bhanot & Guo (2011) kiểm định đa dạng thanh khoản
@@ -291,13 +289,15 @@ giá vàng thế giới tăng.
 
 Lý thuyết này dự báo premium có thể tồn tại dai dẳng khi vốn arbitrage bị giới hạn bởi ký quỹ, kiểm soát vốn và cung vật chất bị quản lý; đồng thời dự báo rủi ro đường đi (margin call) tách biệt khỏi kết quả đầu-cuối (Mục 2.3.1.3, kiểm định H5 ở Chương 4).
 
-**2.1.2.3. Lý thuyết phòng hộ và trú ẩn an toàn của vàng.** Nhóm nghiên cứu phòng hộ cho thấy đặc tính safe haven của vàng suy yếu khi mở rộng chân trời và thay đổi theo trạng thái thị trường (Mục 2.3.1.1). Dự báo rút ra cho luận văn là không giả định giá vàng thế giới đơn điệu tăng; ngược lại, leg short phải được mô hình hóa theo cùng khối lượng vàng và đường đi giá đầy đủ.
+#### 2.2.3. Lý thuyết phòng hộ và trú ẩn an toàn của vàng
+
+Nhóm nghiên cứu phòng hộ cho thấy đặc tính safe haven của vàng suy yếu khi mở rộng chân trời và thay đổi theo trạng thái thị trường (Mục 2.3.1.1). Dự báo rút ra cho bài nghiên cứu là không giả định giá vàng thế giới đơn điệu tăng; ngược lại, leg short phải được mô hình hóa theo cùng khối lượng vàng và đường đi giá đầy đủ.
 
 **Tiểu kết Mục 2.2.** Ba lý thuyết trên bổ trợ nhau: cost-of-carry giải thích chi phí duy trì leg short và dấu của carry; giới hạn arbitrage giải thích vì sao premium không bị san phẳng như lý thuyết cash-and-carry; cách tiếp cận hedge/safe haven giải thích vì sao không thể giả định giá thế giới đơn điệu. Tổ hợp này biện minh cho mô hình ở Chương 3: phân rã premium, phân phối cửa sổ thay vì hệ số trung bình tuyến tính, và mô phỏng ký quỹ đường đi.
 
 ### 2.3. Tổng quan các nghiên cứu thực nghiệm
 
-Chương này tổng hợp 55 nghiên cứu đã kiểm chứng trong bảng chỉ điểm kèm theo (`02_literature/literature-50.csv`) theo bốn mạch tranh luận, mỗi mạch rút ra ý nghĩa trực tiếp cho thiết kế của luận văn.
+Chương này tổng hợp 55 nghiên cứu đã kiểm chứng theo các mạch tranh luận chính, mỗi mạch rút ra ý nghĩa trực tiếp cho thiết kế của bài nghiên cứu.
 
 #### 2.3.1. Các nghiên cứu ngoài nước
 
@@ -350,7 +350,7 @@ Dewally, Ederington & Fernando (2013) cho thấy lợi nhuận của trader futu
 lời nhắc rằng "giữ lệnh short" không phải thao tác trung tính vô chi phí.
 
 Ý nghĩa cho đề tài: leg short futures không miễn phí. Người short nhận/gi trả phần carry tùy hình dạng
-đường cong tại mỗi lần roll; cộng với ký quỹ biến động (variation margin) hằng ngày. Mô phỏng trong luận văn phải dùng đường cong GC thật theo thời gian, không giả định "short = âm của long spot".
+đường cong tại mỗi lần roll; cộng với ký quỹ biến động (variation margin) hằng ngày. Mô phỏng trong bài nghiên cứu phải dùng đường cong GC thật theo thời gian, không giả định "short = âm của long spot".
 
 ##### 2.3.1.3. Giới hạn arbitrage, thanh khoản và vi cấu trúc thị trường
 
@@ -367,7 +367,7 @@ Trong số 55 nghiên cứu đã kiểm chứng, Le Long và cộng sự (2013) 
 
 #### Tiểu kết Chương 2: khoảng trống nghiên cứu
 
-Ba khoảng trống được luận văn tập trung giải quyết là: (1) Hầu hết nghiên cứu vàng Việt Nam hỏi "giá vàng VN có phòng hộ lạm
+Ba khoảng trống được bài nghiên cứu tập trung giải quyết là: (1) Hầu hết nghiên cứu vàng Việt Nam hỏi "giá vàng VN có phòng hộ lạm
 phát không" (đại diện LIT017) chứ không tách premium 9999 ngoài chợ — vốn khác premium SJC — thành đối
 tượng phân phối riêng và không tính P&L của cặp lệnh hai chiều. (2) Văn hiến futures/carry gần như hoàn
 toàn dùng dữ liệu Mỹ/châu Âu; chưa có kiểm định chi phí roll GC gắn với premium nội địa của một thị trường
@@ -378,33 +378,26 @@ trước, phân phối premium sau, chi phí và thanh khoản cuối cùng.
 
 ---
 
----
-
----
-
 ## CHƯƠNG 3: PHƯƠNG PHÁP NGHIÊN CỨU
 
 ### 3.1. Dữ liệu và định nghĩa biến
 
 #### 3.1.1. Nguồn dữ liệu và mẫu nghiên cứu
 
-Luận văn sử dụng thiết kế định lượng thuần túy trên dữ liệu chuỗi thời gian thứ cấp, gồm bốn khối nối tiếp: (i) phân rã giá trong nước thành giá thế giới quy đổi, tỉ giá và premium; (ii) mô tả và kiểm định tính dừng của premium; (iii) mô phỏng lãi lỗ của cặp lệnh theo cửa sổ trượt với các kịch bản chi phí; (iv) mô phỏng đường đi ký quỹ của leg short. Không có thành phần khảo sát trong thiết kế kiểm định; bối cảnh đời thường và tâm linh được dùng ở Chương 1 làm bối cảnh diễn giải, không đưa vào kiểm định. Thu thập chỉ sử dụng dữ liệu công khai và được phép, không thu dữ liệu cá nhân (chi tiết ở Chương 4).
+Bài nghiên cứu sử dụng thiết kế định lượng thuần túy trên dữ liệu chuỗi thời gian thứ cấp, gồm bốn khối nối tiếp: (i) phân rã giá trong nước thành giá thế giới quy đổi, tỉ giá và premium; (ii) mô tả và kiểm định tính dừng của premium; (iii) mô phỏng lãi lỗ của cặp lệnh theo cửa sổ trượt với các kịch bản chi phí; (iv) mô phỏng đường đi ký quỹ của leg short. Thu thập chỉ sử dụng dữ liệu công khai, không thu dữ liệu cá nhân.
 
-Luận văn thu thập ba chuỗi ngày 2015–2026: (i) giá mua vào/bán ra vàng nhẫn PNJ
+Bài nghiên cứu thu thập ba chuỗi ngày 2015–2026: (i) giá mua vào/bán ra vàng nhẫn PNJ
 9999/24K từ các trang lịch sử theo ngày của giavang.org (đại diện cho vàng 9999 ngoài chợ, không phải
 vàng miếng SJC; giai đoạn sau 30/07/2024 trang đổi tên sản phẩm thành "Nhẫn Trơn PNJ 999.9", parser đã
 cập nhật và bổ sung đủ 869 ngày); (ii) giá đóng cửa futures vàng COMEX GC=F và (iii) tỉ giá USDVND=X từ
 Yahoo Finance (Stooq chặn truy cập bot bằng kiểm tra JavaScript nên được thay bằng nguồn công khai tương
 đương, ghi trong sổ nguồn). Chuỗi VN thu được đủ 4.367/4.367 ngày lịch sử; sau ghép nối với ngày giao
 dịch GC/FX còn 4.366 quan sát, 02/01/2015–15/12/2026. Giá thế giới quy đổi dùng GC front liên tục (hạn chế
-được nêu ở Mục 5.3). Toàn bộ raw, dữ liệu đã ghép, code và bảng kết quả lưu trong thư mục đề tài
-(`04_data/`, `05_code/01_collect.py`, `01b_fill_missing.py`, `02_analysis.py`,
-`07_results/tables/`).
+được nêu ở Mục 5.3). Dữ liệu thô và dữ liệu đã ghép được lưu lại để bảo đảm khả năng tái lập.
 
 Tiêu chí đưa vào mẫu: ngày có đồng thời giá nhẫn 9999 và giá GC/FX tại ngày giao dịch gần nhất không muộn hơn; không loại bỏ quan sát cực đoan vì các ngày đó chính là nơi rủi ro của cặp lệnh tập trung. Hai thay đổi nguồn được ghi minh bạch trong sổ nguồn: Stooq chặn truy cập bot bằng kiểm tra JavaScript nên giá thế giới và tỉ giá được thu từ Yahoo Finance chart API (GC=F, USDVND=X); từ 30/07/2024 trang nguồn trong nước đổi tên sản phẩm thành “Nhẫn Trơn PNJ 999.9” nên parser được cập nhật và bổ sung đủ 869 ngày thiếu, không để mẫu kết thúc giả tạo vào tháng 7/2024.
 
 Dữ liệu thô được trích xuất và lưu nguyên trạng, sau đó ghép nối theo ngày, tính giá thế giới quy đổi và premium, rồi mới tính lãi lỗ. Thứ tự xử lý gồm: (1) chuẩn hóa giá nhẫn về VND/lượng từ đơn vị gốc triệu VND/lượng; (2) đồng bộ GC và USDVND theo ngày giao dịch gần nhất; (3) tính B(t), b(t) theo giá mid và lãi cặp lệnh theo giá mua/bán thực tế; (4) xuất toàn bộ bảng trung gian để kiểm chứng, thay vì chỉ xuất kết quả cuối.
-
 
 ---
 
@@ -453,7 +446,7 @@ Dữ liệu được làm sạch bằng cách ghép nối theo ngày giao dịch
 
 #### 3.3.2. Mô phỏng cặp lệnh và phân tích theo premium đầu vào
 
-Ước lượng chính là phân phối thực nghiệm không tham số: với mỗi ngày mở lệnh lịch sử và mỗi kỳ nắm giữ h ∈ {21; 126; 252; 756; 1.260 ngày giao dịch}, Π_net được tính theo công thức Mục 3.2.1 và tổng hợp thành tỉ lệ có lãi, trung vị, phân vị 10/90 và cực trị. Cách tiếp cận này chọn thay vì hồi quy tham số vì đối tượng kiểm định là một mệnh đề phân phối ("luôn lãi" ⇔ tỉ lệ thắng bằng 100%), và vì premium có trung bình dịch chuyển theo chế độ nên một hệ số trung bình toàn mẫu sẽ che giấu điều kiện đầu vào. Phân tích mở rộng gồm ngũ phân vị premium đầu vào và mô phỏng đường đi ký quỹ hằng ngày của leg short (ký quỹ ban đầu 8% danh nghĩa, duy trì 6%, không bổ sung tiền trong mô phỏng nền).
+Ước lượng chính là phân phối thực nghiệm không tham số: với mỗi ngày mở lệnh lịch sử và mỗi kỳ nắm giữ h ∈ {21; 126; 252; 756; 1.260 ngày giao dịch}, Π_net được tính theo công thức Mục 3.2 và tổng hợp thành tỉ lệ có lãi, trung vị, phân vị 10/90 và cực trị. Cách tiếp cận này chọn thay vì hồi quy tham số vì đối tượng kiểm định là một mệnh đề phân phối ("luôn lãi" ⇔ tỉ lệ thắng bằng 100%), và vì premium có trung bình dịch chuyển theo chế độ nên một hệ số trung bình toàn mẫu sẽ che giấu điều kiện đầu vào. Phân tích mở rộng gồm ngũ phân vị premium đầu vào và mô phỏng đường đi ký quỹ hằng ngày của leg short (ký quỹ ban đầu 8% danh nghĩa, duy trì 6%, không bổ sung tiền trong mô phỏng nền).
 
 #### 3.3.3. Phương pháp kiểm định bổ trợ: mô phỏng ký quỹ
 
@@ -477,7 +470,7 @@ Quan trọng hơn cho câu hỏi gốc: ngay cả trong mẫu mà xu hướng 5 
 phần lớn cửa sổ ngắn và một phần đáng kể cửa sổ dài (Mục 4.2). Xu hướng của giá VN không truyền sang lãi của
 cặp lệnh.
 
-Phân phối premium theo năm biến động mạnh theo chế độ: trung vị năm là 0,49% (2019), −0,09% (2020), 5,17% (2021), 5,46% (2022), 1,12% (2023), 4,02% (2024), 8,94% (2025) và 10,67% (2026) (chi tiết tại `07_results/tables/premium_by_year.csv`).
+Phân phối premium theo năm biến động mạnh theo chế độ: trung vị năm là 0,49% (2019), −0,09% (2020), 5,17% (2021), 5,46% (2022), 1,12% (2023), 4,02% (2024), 8,94% (2025) và 10,67% (2026).
 
 **Bảng 4.1. Thống kê mô tả premium nhẫn 9999 (02/01/2015–15/12/2026, N = 4.366)**
 
@@ -501,27 +494,21 @@ Phân phối premium theo năm biến động mạnh theo chế độ: trung v�
 
 #### 4.1.2. Kiểm định tính dừng và đặc tính phân phối
 
-Kiểm định ADF không xu thế (một độ trễ) trên premium % cho thống kê t = −6,29 (ρ = −0,024; N = 4.364); trên premium tiền, t = −3,66. Cả hai đều bác bỏ nghiệm đơn vị ở mức ý nghĩa thông thường: premium hồi phục quanh giá trị trung bình nhưng trung bình đó dịch chuyển theo chế độ năm — đúng dạng H1 hơn là một hằng số toàn mẫu. Hệ quả trực tiếp là thời điểm mở lệnh quan trọng ngang kỳ nắm giữ, vì kỳ vọng biến động premium từ một mức đã cao là âm. Kết quả này xác nhận cơ sở dùng phân phối cửa sổ trượt ở Mục 5.3 thay vì hồi quy xu thế tuyến tính toàn mẫu. Không áp dụng kiểm tra Hausman/F-test vì thiết kế không phải dữ liệu bảng có hiệu ứng cố định/ngẫu nhiên.
+Kiểm định ADF không xu thế (một độ trễ) trên premium % cho thống kê t = −6,29 (ρ = −0,024; N = 4.364); trên premium tiền, t = −3,66. Cả hai đều bác bỏ nghiệm đơn vị ở mức ý nghĩa thông thường: premium hồi phục quanh giá trị trung bình nhưng trung bình đó dịch chuyển theo chế độ năm — đúng dạng H1 hơn là một hằng số toàn mẫu. Hệ quả trực tiếp là thời điểm mở lệnh quan trọng ngang kỳ nắm giữ, vì kỳ vọng biến động premium từ một mức đã cao là âm. Kết quả này xác nhận cơ sở dùng phân phối cửa sổ trượt ở Mục 4.2 thay vì hồi quy xu thế tuyến tính toàn mẫu. Không áp dụng kiểm tra Hausman/F-test vì thiết kế không phải dữ liệu bảng có hiệu ứng cố định/ngẫu nhiên.
 
+![Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi](hinh/vang-9999/hinh-4-1-premium-9999.png)
 
+*Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi (GC=F × USDVND). Nguồn: dữ liệu nghiên cứu.*
 
+![Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng](hinh/vang-9999/hinh-4-4-gia-vn-vs-the-gioi.png)
 
-
-![Hình 4.1](../06_figures/hinh-4-1-premium-9999.png)
-
-Hình 4.1: Premium của vàng nhẫn 9999 PNJ so với giá thế giới quy đổi (GC=F × USDVND). Nguồn: dữ liệu nghiên cứu.
-
-![Hình 4.2](../06_figures/hinh-4-4-gia-vn-vs-the-gioi.png)
-
-Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng. Nguồn: dữ liệu nghiên cứu.
-
-
+*Hình 4.2: Giá nhẫn 9999 trong nước (mid) và giá thế giới quy đổi VND/lượng. Nguồn: dữ liệu nghiên cứu.*
 
 ### 4.2. Kết quả mô hình định lượng 1: lợi nhuận cặp lệnh theo kỳ nắm giữ
 
 #### 4.2.1. Phân tích trên toàn mẫu
 
-Bảng 4.3 (toàn văn tại `07_results/tables/pair_trade_by_horizon.csv`) cho tỉ lệ cửa sổ có lãi ròng trên
+Bảng 4.3 cho tỉ lệ cửa sổ có lãi ròng trên
 mỗi lượng. Với triển khai futures, carry 0%/năm (và lưu giữ vật lý 0,1%/năm, chênh mua–bán tại tiệm đã nằm
 trong giá mua/bán thực tế): 22,2% ở 1 tháng, 40,1% ở 6 tháng, 45,3% ở 1 năm, 67,2% ở 3 năm, 81,8% ở 5 năm.
 Trung vị lãi ròng tương ứng −0,60; −0,32; −0,23; +0,95; +1,63 triệu VND/lượng. Ở mọi kỳ hữu hạn đều tồn tại
@@ -549,19 +536,9 @@ thuyết lưu trữ (Mục 2.3.1.2). Chi phí giao dịch lặp lại ở leg d�
 thường quanh 0,3–0,6 triệu/lượng mỗi đầu kỳ) cộng dồn với lưu giữ, nên ở kỳ ngắn (1–6 tháng) cặp lệnh lỗ
 trung vị ngay cả khi premium không đổi — đó là "thuế" của cấu trúc hai thị trường, không phải rủi ro giá.
 
-**Bảng 4.3. Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí (%)**
+![Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí](hinh/vang-9999/hinh-4-2-win-rate-theo-ky.png)
 
-| Kỳ nắm giữ | Futures carry 0% | Futures được hưởng carry 1%/năm | Futures tốn carry 1%/năm | CFD financing 2,5%/năm |
-|---|---:|---:|---:|---:|
-| 1M | 22,2 | 23,4 | 20,6 | 19,3 |
-| 6M | 40,1 | 46,9 | 34,4 | 27,7 |
-| 1Y | 45,3 | 55,3 | 37,5 | 27,8 |
-| 3Y | 67,2 | 90,9 | 41,9 | 17,5 |
-| 5Y | 81,8 | 98,6 | 37,7 | 8,6 |
-
-![Hình 4.3](../06_figures/hinh-4-2-win-rate-theo-ky.png)
-
-Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí. Nguồn: Bảng 4.3.
+*Hình 4.3: Tỉ lệ cửa sổ có lãi ròng theo kỳ nắm giữ và kịch bản chi phí. Nguồn: Bảng 4.3.*
 
 #### 4.2.3. Tổng hợp các phát hiện thực nghiệm từ mô hình 1
 
@@ -582,15 +559,15 @@ hồi phục của H1, dự báo ngoài mẫu cho các lệnh mở lúc premium 
 
 | Ngũ phân vị | Khoảng premium (%) | Số cửa sổ | Tỉ lệ có lãi (%) | Trung vị lãi ròng (triệu VND/lượng) |
 |---|---|---:|---:|---:|
-| 1 | -8,17,,0,81 | 721 | 94,5 | 2,11 |
-| 2 | 0,81,,2,27 | 723 | 74,6 | 1,11 |
-| 3 | 2,27,,3,52 | 722 | 59,4 | 0,37 |
-| 4 | 3,52,,5,34 | 720 | 61,4 | 0,45 |
-| 5 | 5,34,,12,71 | 724 | 46,4 | -0,19 |
+| 1 | −8,17 đến 0,81 | 721 | 94,5 | 2,11 |
+| 2 | 0,81 đến 2,27 | 723 | 74,6 | 1,11 |
+| 3 | 2,27 đến 3,52 | 722 | 59,4 | 0,37 |
+| 4 | 3,52 đến 5,34 | 720 | 61,4 | 0,45 |
+| 5 | 5,34 đến 12,71 | 724 | 46,4 | −0,19 |
 
-![Hình 4.4](../06_figures/hinh-4-3-premium-dau-vao-vs-loi-3y.png)
+![Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%)](hinh/vang-9999/hinh-4-3-premium-dau-vao-vs-loi-3y.png)
 
-Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%). Nguồn: `entry_premium_quintiles_3y.csv`.
+*Hình 4.4: Premium tại ngày mở lệnh với lãi ròng 3 năm (futures, carry 0%). Nguồn: dữ liệu nghiên cứu.*
 
 #### 4.3.2. So sánh futures và CFD
 
@@ -629,7 +606,7 @@ Premium được đo đồng thời theo % và theo tiền; cả hai đều dừ
 
 #### 4.5.2. Thay đổi kịch bản chi phí và khung thời gian
 
-Độ vững được đánh giá qua bốn trục ở Mục 3.3.3 và cho kết luận nhất quán về dấu của mệnh đề chính. Thứ nhất, thay đổi carry từ hưởng lợi 1%/năm sang tốn phí 1%/năm làm tỉ lệ thắng 3 năm dao động 90,9% → 67,2% → 41,9%: kết quả nhạy với đường cong futures nhưng không kịch bản nào cho tỉ lệ thắng 100%. Thứ hai, thay triển khai bằng CFD financing 2,5%/năm làm tỉ lệ thắng sụt xuống 17,5% (3 năm) và 8,6% (5 năm). Thứ ba, mở rộng kỳ nắm giữ làm tỉ lệ thắng tăng (nhờ thời gian để premium hồi phục) nhưng vẫn để lại cửa sổ lỗ lớn ở 5 năm (thấp nhất −4,26 triệu VND/lượng với carry 0%). Thứ tư, phân nhóm theo premium đầu vào cho gradient đơn điệu tương đối: tỉ lệ thắng giảm khi premium đầu vào tăng. Mẫu kết quả đầy đủ ở `07_results/tables/pair_trade_by_horizon.csv` và `entry_premium_quintiles_3y.csv`.
+Độ vững được đánh giá qua bốn trục sau và cho kết luận nhất quán về dấu của mệnh đề chính. Thứ nhất, thay đổi carry từ hưởng lợi 1%/năm sang tốn phí 1%/năm làm tỉ lệ thắng 3 năm dao động 90,9% → 67,2% → 41,9%: kết quả nhạy với đường cong futures nhưng không kịch bản nào cho tỉ lệ thắng 100%. Thứ hai, thay triển khai bằng CFD financing 2,5%/năm làm tỉ lệ thắng sụt xuống 17,5% (3 năm) và 8,6% (5 năm). Thứ ba, mở rộng kỳ nắm giữ làm tỉ lệ thắng tăng (nhờ thời gian để premium hồi phục) nhưng vẫn để lại cửa sổ lỗ lớn ở 5 năm (thấp nhất −4,26 triệu VND/lượng với carry 0%). Thứ tư, phân nhóm theo premium đầu vào cho gradient đơn điệu tương đối: tỉ lệ thắng giảm khi premium đầu vào tăng. Các bảng kết quả tương ứng được trình bày ở Bảng 4.3 và Bảng 4.4.
 
 ### 4.6. Thảo luận kết quả nghiên cứu
 
@@ -643,8 +620,6 @@ thị trường có kiểm soát cung vàng nguyên liệu và hai hạ tầng g
 Nam của Le Long và cộng sự (2013) về phòng hộ lạm phát cần được đọc lại sau tách premium: phần "phòng hộ"
 quan sát được trên giá trong nước một phần là phần premium/chế độ, không phải thuộc tính thuần của kim
 loại.
-
----
 
 ---
 
@@ -740,13 +715,10 @@ cung vàng; và lượng hóa tiện ích phi tài chính (an tâm, giá trị v
 
 ---
 
----
-
 ## TÀI LIỆU THAM KHẢO
 
-Toàn bộ 55 nghiên cứu đã kiểm chứng nằm trong bảng chỉ điểm kèm theo (`02_literature/literature-50.csv`,
-đối chiếu OpenAlex ngày 15/12/2026). Dưới đây liệt kê các nghiên cứu được trích dẫn trực tiếp trong bài
-(theo thứ tự xuất hiện); định dạng APA rút gọn, sẽ chuẩn hóa theo văn bản UEH khi đối chiếu.
+Các nghiên cứu dưới đây được trích dẫn trực tiếp trong bài, đã kiểm chứng qua OpenAlex ngày 15/12/2026
+(thứ tự xuất hiện; định dạng APA rút gọn).
 
 Adrangi, B., Chatrath, A., & Raffiee, K. (2003). Economic activity, inflation, and hedging: The case of gold and silver investments. Journal of Wealth Management. https://doi.org/10.3905/jwm.2003.320482
 
@@ -829,14 +801,3 @@ Valadkhani, A., Nguyen, J., & Chiah, M. (2022). When is gold an effective hedge 
 van Huellen, S. (2018). Too much of a good thing? Speculative effects on commodity futures curves. Journal of Financial Markets. 47, 100480. https://doi.org/10.1016/j.finmar.2018.12.001
 
 van Huellen, S. (2019). Price discovery in commodity futures and cash markets with heterogeneous agents. Journal of International Money and Finance. https://doi.org/10.1016/j.jimonfin.2019.03.003
-
-## PHỤ LỤC
-
-**Phụ lục A.** Bảng chỉ điểm đầy đủ 55 nghiên cứu (`02_literature/literature-50.csv`).
-
-**Phụ lục B.** Từ điển biến và sổ nguồn dữ liệu (`04_data/data-dictionary.md`, `04_data/sources.csv`).
-
-**Phụ lục C.** Nhật ký gate và phê duyệt của đề tài (`00_admin/approvals.md`, `STATE.json`).
-
-**Phụ lục D.** Bảng kết quả máy đọc được: `07_results/tables/premium_by_year.csv`, `pair_trade_by_horizon.csv`, `entry_premium_quintiles_3y.csv`.
-
