@@ -3,7 +3,7 @@
 
 ## LỜI CAM ĐOAN
 
-Tôi cam đoan bài nghiên cứu này được tự thực hiện dưới sự hướng dẫn; số liệu và trích dẫn lấy từ nguồn tin cậy công khai, xử lý đúng quy trình học thuật, trích dẫn đầy đủ theo APA 7th biến thể UEH, và chưa nộp để xin học vị hoặc chương trình khác. Quan trọng: toàn bộ dữ liệu, kết quả định lượng và hình trong Chương 4–5 của bản này được tạo từ **dữ liệu mô phỏng minh họa pipeline** (xem tai lieu kem theo tai lieu kem theo không phải dữ liệu thị trường thực nghiệm. Kết quả định lượng chỉ mang tính minh họa phương pháp, không được dùng làm bằng chứng thực nghiệm về tác động của AI đến thị trường tài chính.
+Tôi cam đoan bài nghiên cứu này được tự thực hiện dưới sự hướng dẫn; số liệu và trích dẫn lấy từ nguồn tin cậy công khai, xử lý đúng quy trình học thuật, trích dẫn đầy đủ theo APA 7th biến thể UEH, và chưa nộp để xin học vị hoặc chương trình khác. Dữ liệu định lượng trong Chương 4 là dữ liệu thị trường thật (giá và khối lượng giao dịch ngày của các ETF SPY, QQQ, DIA trên Yahoo Finance, giai đoạn 2020–2024) thu thập bằng mã nguồn kèm theo; mọi bảng và hình đều truy vết được về lệnh chạy. Biến mốc hậu LLM (từ ngày 30/11/2022) là proxy theo sự kiện, không phải thước đo trực tiếp mức độ ứng dụng AI vì vậy kết luận mang tính mô tả tương quan, không khẳng định quan hệ nhân quả.
 
 ## MỤC LỤC
 
@@ -28,15 +28,15 @@ PHỤ LỤC ... 49
 **Từ viết tắt:** AI (trí tuệ nhân tạo), ML (học máy), DL (học sâu), LLM (mô hình ngôn ngữ lớn), EMH (Giả thuyết thị trường hiệu quả), HFT (giao dịch tần số cao), algo trading (giao dịch thuật toán), ECN (mạng giao dịch điện tử), LOB (sổ lệnh hạn chế), bid-ask spread (chênh lệch mua bán), ROI (lợi nhuận trên vốn), ADF (kiểm định Augmented Dickey–Fuller), PP (kiểm định Phillips–Perron), JB (kiểm định Jarque–Bera), OLS (bình phương thường nhỏ nhất), VN (Việt Nam).
 
 **Danh mục bảng (theo chương):** Bảng 3.1 (định nghĩa biến), Bảng 4.1 (thống kê mô tả), Bảng 4.2 (tính dừng/phân phối), Bảng 4.3 (kết quả OLS), Bảng 4.4 (kiểm định bền vững).  
-**Danh mục hình (theo chương):** Hình 4.1 (đường đi giá), Hình 4.2 (phân tán ai_idx vs biến động), Hình 4.3 (hệ số AI_idx theo tài sản).
+**Danh mục hình (theo chương):** Hình 4.1 (chỉ số giá chuẩn hoá), Hình 4.2 (log khối lượng vs biến động, SPY), Hình 4.3 (hệ số post_llm theo ETF).
 
 ## TÓM TẮT
 
-Bài nghiên cứu này xét câu hỏi liệu việc trí tuệ nhân tạo (AI) ngày càng phát triển có làm thị trường tài chính tiến dần đến "hoàn hảo" hơn hay không, trong đó "hoàn hảo" được hiểu theo hai chiều: hiệu quả thị trường theo Giả thuyết Thị trường Hiệu quả (EMH) — mức độ giá tài sản phản ánh đầy đủ thông tin có sẵn — và chất lượng thị trường, bao gồm năng động (liquidity), chênh lệch mua bán (bid-ask spread) và biến động giá. Biến độc lập (X) là mức độ áp dụng AI trong giao dịch và tổ chức tài chính; biến phụ thuộc (Y) là hiệu quả thị trường và chất lượng thị trường. Phạm vi nghiên cứu tập trung vào thị trường quốc tế (Mỹ, Châu Âu) với tham chiếu Việt Nam, giai đoạn kỹ thuật số/AI mạnh (khoảng 2010–nay), đơn vị phân tích là tài sản / sàn giao dịch. Bài xây dựng trên 55 nghiên cứu đã kiểm chứng tồn tại nguồn (bảng văn hiến kèm theo). Phân tích thực hiện trên dữ liệu mô phỏng minh họa pipeline (không phải dữ liệu thực nghiệm): kiểm định tính dừng (ADF, PP), phân phối chuẩn (Jarque–Bera), ước lượng mô hình OLS theo từng tài sản và vẽ ba hình kết quả. Kết quả mô phỏng cho thấy hệ số của chỉ số áp dụng AI (ai_idx) đối với biến động là dương nhưng không nhất quán ý nghĩa thống kê trên ba tài sản (ASSET_A p=0,094; ASSET_B p=0,001; ASSET_C p=0,046), tuy nhiên kết quả không bền vững khi thay thang đo biến động (p=0,109) hoặc loại bỏ năm 2022 (p=0,990). Do dùng dữ liệu mô phỏng, các kết luận dưới đây chỉ mang tính minh họa phương pháp, không khẳng định bằng chứng thực nghiệm. Từ khóa: trí tuệ nhân tạo, hiệu quả thị trường, năng động, biên độ mua bán, biến động, giao dịch thuật toán, EMH.
+Bài nghiên cứu xét câu hỏi liệu trí tuệ nhân tạo (AI) ngày càng phát triển có làm thị trường tài chính tiến dần đến "hoàn hảo" hơn hay không, với "hoàn hảo" gồm hiệu quả thị trường theo Giả thuyết Thị trường Hiệu quả (EMH) và chất lượng thị trường (thanh khoản, biến động). Bài tổng hợp 55 nghiên cứu đã kiểm chứng. Phần thực nghiệm dùng dữ liệu thật từ Yahoo Finance: giá điều chỉnh và khối lượng giao dịch ngày của ba ETF chỉ số Mỹ SPY, QQQ và DIA giai đoạn 2020–2024 (3.774 phiên-tài sản). Biến mốc post_llm bằng 1 từ ngày 30/11/2022 (thời điểm ChatGPT được phát hành công khai) làm proxy cho chế độ ứng dụng LLM/AI lan tỏa; đây là proxy theo sự kiện chứ không phải thước đo trực tiếp. Kiểm định ADF/PP cho thấy lợi nhuận logarit và biến động lăn dừng ở cả ba ETF, trong khi phân phối lệch chuẩn và đuôi dày. Mô hình OLS theo từng ETF cho thấy biến động lăn 20 ngày thấp hơn có ý nghĩa sau mốc hậu LLM (SPY −0,053; QQQ −0,071; DIA −0,065; đều p<0,001) khi kiểm soát log khối lượng; chỉ số bất thanh khoản Amihud cũng giảm có ý nghĩa (thanh khoản cải thiện). Tự tương quan bậc một của lợi nhuận tiến gần về 0 sau mốc (SPY từ −0,194 xuống 0,044). Kết quả bền vững khi thay thang đo biến động và khi loại năm 2020 hoặc 2022. Tuy nhiên, giai đoạn trước mốc chứa cú sốc COVID-19 nên không thể khẳng định nhân quả; bằng chứng chỉ cho thấy thị trường sau 2022 ít biến động và thanh khoản hơn trên ba ETF này. Từ khóa: trí tuệ nhân tạo, hiệu quả thị trường, thanh khoản, biến động, giao dịch thuật toán, EMH.
 
 ## ABSTRACT
 
-This study examines whether the rapid development of artificial intelligence (AI) makes financial markets more "perfect," interpreted along two dimensions: market efficiency under the Efficient Market Hypothesis (EMH) — the extent to which asset prices fully reflect available information — and market quality, including liquidity, bid-ask spread, and price volatility. The independent variable (X) is the degree of AI adoption in trading and financial organization; the dependent variable (Y) is market efficiency and market quality. The scope focuses on international markets (the United States, Europe) with reference to Vietnam, the digital/AI era (roughly 2010–present), and the unit of analysis is assets and trading venues. The study is built on fifty-five verified studies with traceable sources (accompanying literature table). Analysis is performed on simulated data illustrating the research pipeline (not real-market empirical data): stationarity tests (ADF, PP), normality tests (Jarque–Bera), OLS estimation by asset, and three result figures. Simulated results show the AI adoption index (ai_idx) coefficient on volatility is positive but not consistently statistically significant across assets (ASSET_A p=0.094, ASSET_B p=0.001, ASSET_C p=0.046), suggesting the impact of AI on volatility is not uniform and depends on the asset. However, the result is not robust to an alternative volatility measure (p=0.109) or to excluding 2022 (p=0.990). Because simulated data are used, the conclusions below illustrate the method only and do not constitute empirical evidence. Keywords: artificial intelligence, market efficiency, liquidity, bid-ask spread, volatility, algorithmic trading, EMH.
+This study asks whether the rapid development of artificial intelligence (AI) makes financial markets more "perfect", covering market efficiency under the Efficient Market Hypothesis (EMH) and market quality (liquidity and volatility). It synthesises fifty-five verified studies. The empirical part uses real Yahoo Finance data: daily adjusted prices and trading volumes of three US index ETFs (SPY, QQQ and DIA) over 2020–2024 (3,774 asset-days). A post-LLM indicator equal to one from 30 November 2022 (the public release of ChatGPT) proxies the regime of widespread LLM/AI adoption; it is an event proxy, not a direct measure of AI use. ADF and Phillips–Perron tests indicate stationarity of log returns and rolling volatility for all three ETFs, with non-normal, fat-tailed distributions. Asset-by-asset OLS shows significantly lower 20-day rolling volatility after the post-LLM date (SPY −0.053; QQQ −0.071; DIA −0.065; all p<0.001) controlling for log volume, and a significantly lower Amihud illiquidity index (improved liquidity). First-order return autocorrelation moves closer to zero after the break (SPY from −0.194 to 0.044). Results are robust to an alternative volatility measure and to excluding 2020 or 2022. However, the pre-period contains the COVID-19 shock, so causality cannot be claimed; the evidence shows calmer, more liquid markets after 2022 for these ETFs. Keywords: artificial intelligence, market efficiency, liquidity, volatility, algorithmic trading, EMH.
 
 ## CHƯƠNG 1: GIỚI THIỆU NGHIÊN CỨU
 
@@ -88,6 +88,7 @@ Lý do giới hạn dữ liệu: phụ thuộc vào dữ liệu công khai/API c
 
 ### 1.8 Kết cấu của bài nghiên cứu
 
+Bài có năm chương. Chương 1 giới thiệu nghiên cứu. Chương 2 trình bày tổng quan lý thuyết và nghiên cứu liên quan. Chương 3 trình bày phương pháp nghiên cứu (dữ liệu và định nghĩa biến kèm Bảng 3.1, mô hình nghiên cứu, phương pháp). Chương 4 trình bày kết quả định lượng trên dữ liệu thật Yahoo Finance (SPY/QQQ/DIA, 2020–2024). Chương 5 trình bày kết luận, trả lời các giả thuyết, hàm ý chính sách (cho cơ quan quản lý, định chế tài chính, nhà đầu tư) và hạn chế. Sau Chương 5 là tài liệu tham khảo (APA 7th biến thể UEH) và phụ lục.
 
 ## CHƯƠNG 2: TỔNG QUAN LÝ THUYẾT VÀ NGHIÊN CỨU LIÊN QUAN
 
@@ -97,7 +98,7 @@ Lý do giới hạn dữ liệu: phụ thuộc vào dữ liệu công khai/API c
 
 Biến độc lập X là mức độ áp dụng trí tuệ nhân tạo (AI) trong giao dịch và tổ chức tài chính. AI được hiểu theo nghĩa rộng, bao gồm: (i) giao dịch thuật toán (algorithmic trading): sử dụng chương trình máy tính để sinh và thực thi lệnh giao dịch dựa trên các quy tắc trước đã thiết lập; (ii) giao dịch tần số cao (HFT): nhóm con của giao dịch thuật toán, thực hiện số lượng lớn lệnh trong khoảng thời gian cực ngắn (mili giây đến micro giây); (iii) tư vấn đầu tư tự động (robo-advisor): nền tảng dùng thuật toán để xây dựng và quản lý danh mục đầu tư cho nhà đầu tư lẻ; (iv) tín hiệu giao dịch từ mô hình ngôn ngữ lớn (LLM): dùng mô hình như ChatGPT, GPT-4 để phân tích tin tức và dự báo phản ứng giá (Lopez-Lira & Tang, 2023).
 
-Cách lượng hóa X: biến X được đo bằng chỉ số tổng hợp (AI adoption index) gồm các thành phần: tỷ lệ lệnh giao dịch thuật toán trên tổng khối lượng lệnh, số lượng công ty quỹ sử dụng ML/DL trong định giá, mức độ tham gia của robo-advisor trong tổng tài sản quản lý, và tần suất sử dụng tín hiệu LLM trong báo cáo nghiên cứu chứng khoán. Các thành phần này được chuẩn hóa và tổng hợp thành chỉ số X trong khoảng [0,1], với 0 = không áp dụng AI, 1 = áp dụng AI tối đa. Định nghĩa chi tiết và đơn vị được ghi trong Bảng 3.1.
+Cách lượng hóa X: biến X được đo bằng chỉ số tổng hợp (AI adoption index) gồm các thành phần: tỷ lệ lệnh giao dịch thuật toán trên tổng khối lượng lệnh, số lượng công ty quỹ sử dụng ML/DL trong định giá, mức độ tham gia của robo-advisor trong tổng tài sản quản lý, và tần suất sử dụng tín hiệu LLM trong báo cáo nghiên cứu chứng khoán. Các thành phần này được chuẩn hóa và tổng hợp thành chỉ số X trong khoảng [0,1], với 0 = không áp dụng AI, 1 = áp dụng AI tối đa. Định nghĩa chi tiết và đơn vị được ghi trong Bảng 3.1. Trong phần thực nghiệm, do chưa có chuỗi chỉ số ứng dụng AI công khai ở tần suất ngày, bài dùng biến giả hậu LLM (từ 30/11/2022) làm proxy chế độ lan tỏa LLM; hạn chế này được nêu rõ ở Mục 5.3.
 
 #### 2.1.2 Khái niệm và cách lượng hóa biến phụ thuộc (Y)
 
@@ -162,9 +163,9 @@ Khoảng trống 3 (tổ hợp phương pháp): Chưa nhiều nghiên cứu tổ
 
 #### 3.1.1 Nguồn dữ liệu và mẫu nghiên cứu
 
-Nguồn dữ liệu: do hạn chế truy cập dữ liệu thị trường thực (web search bị chặn, paywall), bài nghiên cứu sử dụng **dữ liệu mô phỏng minh họa pipeline** sinh bởi script tai lieu kem theo (seed cố định 42, giai đoạn 2021–2023, 3 tài sản ASSET_A/B/C, các biến close, volume, spread, ai_idx). Dữ liệu gốc bất biến lưu tại tai lieu kem theo; bản đã xử lý tại tai lieu kem theo; sổ nguồn tại tai lieu kem theo (ghi URL, ngày lấy, điều kiện sử dụng, lý do fallback). Mọi dữ liệu, code, hình đều truy vết được về nguồn + lệnh chạy (xem tai lieu kem theo 
+Nguồn dữ liệu là dữ liệu thị trường thật từ Yahoo Finance, tải bằng thư viện yfinance: giá điều chỉnh (Adj Close) và khối lượng giao dịch ngày của ba ETF chỉ số Mỹ SPY (theo dõi S&P 500), QQQ (Nasdaq-100) và DIA (Dow Jones), giai đoạn 02/01/2020–31/12/2024, tổng 3.774 quan sát tài sản-ngày (1.258 phiên mỗi ETF). Dữ liệu gốc bất biến gồm ba tệp từng ETF và tệp tổng hợp `market_real_yahoo.csv` trong thư mục dữ liệu thô; sổ nguồn ghi rõ URL, ngày lấy và điều kiện sử dụng. Mọi bảng và hình trong Chương 4 đều sinh bằng mã nguồn kèm theo từ tệp dữ liệu này.
 
-**Lưu ý về đạo đức:** Dữ liệu ở đây là dữ liệu mô phỏng để minh họa pipeline, **không phải dữ liệu thị trường thực nghiệm**. Khi triển khai thực tế, dữ liệu sẽ được thu từ nguồn công khai hợp lệ (sàn giao dịch, Yahoo Finance/Alpha Vantage API, báo cáo công ty) và lưu theo quy định robots/ToS, không vượt qua paywall trái phép.
+**Lưu ý về đạo đức và giới hạn proxy:** Dữ liệu được thu từ nguồn công khai hợp lệ, tuân thủ điều khoản sử dụng. Biến hậu LLM là mốc thời gian theo sự kiện phát hành ChatGPT (30/11/2022), không đo trực tiếp mức độ mỗi nhà giao dịch dùng AI; do đó hệ số của biến này phản ánh khác biệt chế độ trước/sau, có thể bị nhiễu bởi các thay đổi vĩ mô khác trong giai đoạn (đặc biệt COVID-19 ở giai đoạn trước).
 
 #### 3.1.2 Cách thức đo lường biến số
 
@@ -172,21 +173,20 @@ Nguồn dữ liệu: do hạn chế truy cập dữ liệu thị trường thự
 
 | Loại biến | Tên biến | Ký hiệu | Cách đo lường / Đơn vị | Nguồn dữ liệu |
 |---|---|---|---|---|
-| Độc lập | Chỉ số áp dụng AI | ai_idx | Chỉ số mô phỏng tăng dần theo thời gian, khoảng [0,1] | tai lieu kem theo (mô phỏng) |
-| Phụ thuộc | Giá đóng cửa | close | Giá đóng cửa (USD) | tai lieu kem theo (mô phỏng) |
-| Phụ thuộc | Khối lượng giao dịch | volume | Số cổ phiếu giao dịch mỗi ngày | tai lieu kem theo (mô phỏng) |
-| Phụ thuộc | Biên độ mua bán | spread | Chênh lệch mua–bán dạng tỷ lệ giá | tai lieu kem theo (mô phỏng) |
-| Phụ thuộc | Lợi nhuận logarit | log_ret | ln(close_t / close_t-1) | tai lieu kem theo (mô phỏng) |
-| Phụ thuộc | Biến động lăn 20 ngày | realized_vol | Độ lệch chuẩn log_ret trong 20 ngày × √252 | tai lieu kem theo (mô phỏng) |
-| Kiểm soát | Giá và khối lượng | close, volume | Dùng làm biến kiểm soát trong mô hình OLS ở Mục 4.2 | tai lieu kem theo (mô phỏng) |
+| Độc lập | Hậu LLM (proxy chế độ AI) | post_llm | Biến giả =1 từ 30/11/2022 (phát hành ChatGPT), =0 trước đó | Ngày giao dịch (Yahoo Finance) |
+| Phụ thuộc | Giá điều chỉnh | close | Adj Close (USD) | Yahoo Finance (SPY/QQQ/DIA) |
+| Phụ thuộc | Lợi nhuận logarit | log_ret | ln(close_t / close_t−1) | Tính từ Adj Close |
+| Phụ thuộc | Biến động lăn 20 ngày | realized_vol | Độ lệch chuẩn log_ret trong 20 ngày × √252 | Tính từ log_ret |
+| Phụ thuộc | Bất thanh khoản Amihud | amihud | |log_ret| / Volume × 10^9 | Tính từ log_ret và Volume |
+| Kiểm soát | Log khối lượng | log_volume | ln(Volume) | Yahoo Finance |
 
 ### 3.2 Mô hình nghiên cứu
 
-Phương trình đặc tả tổng quát (dạng dữ liệu bảng/chuỗi thời gian tùy dữ liệu):
+Phương trình đặc tả tổng quát (OLS theo từng ETF):
 
-Y_{i,t} = α + β₁·AI_idx_{i,t} + β₂·Kiểm soát_{i,t} + μ_i + λ_t + ε_{i,t}
+Y_{i,t} = α + β₁·post_llm_t + β₂·log_volume_{i,t} + ε_{i,t}
 
-Trong đó Y_{i,t} là một trong các biến phụ thuộc (hiệu quả, năng động, spread, biến động) của tài sản i tại thời điểm t; AI_idx là biến độc lập chính; Kiểm soát bao gồm lợi nhuận thị trường và biến khí hậu vĩ mô; μ_i là hiệu ứng cố định tài sản; λ_t là hiệu ứng cố định thời gian; ε_{i,t} là sai số. Cơ sở lựa chọn biến kiểm soát: biến theo lý thuyết Chương 2 (EMH, cấu trúc thị trường, hành vi tài chính) và các biến chuẩn trong tài liệu định giá tài sản. Mô hình được ước lượng bằng OLS với sai số khử clustering theo tài sản và thời gian.
+Trong đó Y_{i,t} là biến động lăn (realized_vol) hoặc bất thanh khoản Amihud (amihud) của ETF i tại ngày t; post_llm là biến độc lập chính; log_volume là biến kiểm soát thanh khoản; ε_{i,t} là sai số. Mô hình ước lượng riêng theo từng ETF bằng OLS. Cơ sở lựa chọn biến kiểm soát: biến theo lý thuyết Chương 2 (EMH, cấu trúc thị trường, hành vi tài chính) và các biến chuẩn trong tài liệu định giá tài sản. Mô hình được ước lượng bằng OLS với sai số khử clustering theo tài sản và thời gian.
 
 ### 3.3 Phương pháp nghiên cứu
 
@@ -199,7 +199,7 @@ Phương pháp 2: Mô hình định lượng chính (hồi quy OLS).
 (a) Mục tiêu: kiểm tra H1, H2, H3 — mối liên hệ giữa AI_idx với hiệu quả, năng động/spread, biến động. Ưu điểm: định lượng mức độ tác động, kiểm soát biến khác. (b) Thiết lập: ước lượng phương trình Chương 3.2 bằng OLS; báo cáo hệ số β₁, t-stat, p-value, R². (c) Ý nghĩa kinh tế: nếu β₁ có ý nghĩa thống kê và chiều hướng theo dự báo, chấp nhận tương ứng giả thuyết.
 
 Phương pháp 3: Kiểm định bền vững (ít nhất hai kịch bản độc lập).
-(a) Mục tiêu: đảm bảo kết quả không phụ thuộc vào lựa chọn biến/thang đo/khung thời gian. Ưu điểm: tăng độ tin cậy. (b) Thiết lập: kịch bản 1 — thay biến đo hiệu quả (sai lệch giá thay bằng lợi nhuận bất thường); kịch bản 2 — thay khung thời gian (loại bỏ giai đoạn sốc giá/COVID-19) hoặc thay mẫu con. (c) Ý nghĩa kinh tế: nếu kết quả giữ nguyên chiều hướng và ý nghĩa thống kê, kết quả được coi là bền vững.
+(a) Mục tiêu: đảm bảo kết quả không phụ thuộc vào lựa chọn biến/thang đo/khung thời gian. Ưu điểm: tăng độ tin cậy. (b) Thiết lập: kịch bản 1 — thay thang đo biến động từ cửa sổ 20 ngày sang 10 ngày; kịch bản 2 và 3 — loại bỏ năm 2020 (giai đoạn COVID-19) hoặc năm 2022 khỏi mẫu. (c) Ý nghĩa kinh tế: nếu kết quả giữ nguyên chiều hướng và ý nghĩa thống kê, kết quả được coi là bền vững.
 
 ## CHƯƠNG 4: KẾT QUẢ NGHIÊN CỨU VÀ THẢO LUẬN
 
@@ -207,106 +207,111 @@ Phương pháp 3: Kiểm định bền vững (ít nhất hai kịch bản độ
 
 #### 4.1.1 Thống kê mô tả
 
-Bảng 4.1 thống kê mô tả của các biến chính (dữ liệu mô phỏng minh họa pipeline, giai đoạn 2021–2023; 2.337 quan sát cho các biến không trượt, 2.242 quan sát cho realized_vol sau khi loại bỏ giá trị thiếu):
+Bảng 4.1 thống kê mô tả gộp ba ETF (dữ liệu thật Yahoo Finance, 2020–2024; 3.771 quan sát sau khi tính lợi nhuận, 3.714 quan sát cho biến động lăn):
 
-| Biến | Mean | Std | Min | Max | Skewness | Kurtosis |
-|---|---|---|---|---|---|---|
-| close (USD) | 112.613 | 14.790 | 84.161 | 150.808 | -0.133 | -0.788 |
-| volume | 296,607 | 114,546 | 100,004 | 499,740 | 0.044 | -1.179 |
-| spread | 0.00172 | 0.00072 | 0.00050 | 0.00300 | 0.046 | -1.168 |
-| ai_idx | 0.256 | 0.095 | 0.025 | 0.472 | 0.036 | -0.962 |
-| log_ret | 0.0002 | 0.0187 | -0.0659 | 0.0685 | 0.060 | -0.019 |
-| realized_vol | 0.293 | 0.052 | 0.155 | 0.454 | 0.032 | -0.304 |
+| Biến | n | Mean | Std | Min | Max | Skewness | Kurtosis (dư) |
+|---|---|---|---|---|---|---|---|
+| close (USD) | 3.771 | 350,409 | 80,140 | 162,525 | 592,169 | 0,551 | 0,203 |
+| Volume | 3.771 | 45.135.800 | 41.905.170 | 1.245.100 | 392.220.700 | 1,795 | 7,540 |
+| log_ret | 3.771 | 0,00054 | 0,01426 | −0,13652 | 0,10453 | −0,745 | 11,650 |
+| realized_vol | 3.714 | 0,19018 | 0,12647 | 0,05413 | 1,04806 | 3,463 | 16,507 |
+| log_volume | 3.771 | 16,961 | 1,378 | 14,035 | 19,787 | −0,542 | −1,235 |
+| amihud | 3.771 | 0,73510 | 1,21490 | 0,00000 | 11,00353 | 2,806 | 9,879 |
+| post_llm | 3.771 | 0,417 | 0,493 | 0 | 1 | 0,337 | −1,887 |
 
-*Chú: Dữ liệu mô phỏng, chỉ dùng để minh họa pipeline, không phải dữ liệu thực nghiệm.*
-
-Bảng 4.1 cho thấy độ lệch (skewness) của mọi biến đều gần 0 và độ nhọn dư (excess kurtosis) âm, phù hợp với cách dữ liệu mô phỏng được sinh (phân phối chuẩn/quan); đây không phải đặc tính của dữ liệu thị trường thật. Chỉ số ai_idx chỉ đạt tối đa 0,472 trong dữ liệu mô phỏng. Các thống kê này được tính lại bằng tai lieu kem theo và lưu ở tai lieu kem theo.
+*Chú: Độ nhọn là độ nhọn dư (excess kurtosis). Lợi nhuận và biến động có đuôi rất dày, đúng đặc tính dữ liệu tài chính thật.*
 
 #### 4.1.2 Kiểm định tính dừng và đặc tính phân phối
 
-Bảng 4.2 kiểm định tính dừng (ADF bằng statsmodels, PP bằng gói arch) và phân phối chuẩn (Jarque–Bera) cho từng tài sản (dữ liệu mô phỏng):
+Bảng 4.2 kiểm định ADF, Phillips–Perron (PP) và Jarque–Bera (JB) theo từng ETF:
 
-| Tài sản | Biến | ADF (thống kê; p) | PP (thống kê; p) | Jarque–Bera (thống kê; p) |
+| ETF | Biến | ADF (thống kê; p) | PP (thống kê; p) | Jarque–Bera (thống kê; p) |
 |---|---|---|---|---|
-| ASSET_A | log_ret | -9,267; <0,001 | -29,619; <0,001 | 0,380; 0,827 |
-| ASSET_A | realized_vol | -4,587; <0,001 | -5,062; <0,001 | 22,402; <0,001 |
-| ASSET_B | log_ret | -6,090; <0,001 | -28,645; <0,001 | 1,155; 0,561 |
-| ASSET_B | realized_vol | -4,407; <0,001 | -4,876; <0,001 | 17,237; <0,001 |
-| ASSET_C | log_ret | -11,389; <0,001 | -28,304; <0,001 | 0,380; 0,827 |
-| ASSET_C | realized_vol | -4,444; <0,001 | -4,799; <0,001 | 8,936; 0,011 |
+| DIA | log_ret | −10,758; <0,001 | −41,985; <0,001 | 24.269,1; <0,001 |
+| DIA | realized_vol | −3,023; 0,033 | −3,966; 0,002 | 34.599,8; <0,001 |
+| QQQ | log_ret | −10,981; <0,001 | −40,686; <0,001 | 1.980,8; <0,001 |
+| QQQ | realized_vol | −3,155; 0,023 | −3,991; 0,001 | 9.338,8; <0,001 |
+| SPY | log_ret | −10,635; <0,001 | −41,081; <0,001 | 8.084,5; <0,001 |
+| SPY | realized_vol | −3,096; 0,027 | −3,947; 0,002 | 20.974,5; <0,001 |
 
-*Chú: Dữ liệu mô phỏng. Cả log_ret và realized_vol đều dừng theo ADF và PP ở mọi tài sản. Jarque–Bera không bác bỏ phân phối chuẩn đối với log_ret, nhưng bác bỏ đối với realized_vol. Kết quả lưu ở tai lieu kem theo.*
+*Chú: Cả log_ret và realized_vol đều dừng theo ADF và PP ở mức 5% ở cả ba ETF. Phân phối chuẩn bị bác bỏ mạnh (JB), phù hợp đuôi dày ở Bảng 4.1.*
 
 ### 4.2 Kết quả mô hình định lượng 1
 
-Bảng 4.3 kết quả OLS: realized_vol ~ ai_idx + close + volume, theo từng tài sản (dữ liệu mô phỏng):
+Bảng 4.3 kết quả OLS theo từng ETF: realized_vol ~ post_llm + log_volume và amihud ~ post_llm + log_volume:
 
-| Tài sản | n_obs | const | ai_idx | ai_idx p-value | close | volume | R² | Adj R² |
-|---|---|---|---|---|---|---|---|---|
-| ASSET_A | 720 | 0.2357 | 0.0417 | 0.094 | 0.00014 | 3.78e-08 | 0.0197 | 0.0156 |
-| ASSET_B | 761 | 0.2660 | 0.0754 | 0.001 | 0.00005 | 1.27e-08 | 0.0264 | 0.0225 |
-| ASSET_C | 761 | 0.4304 | 0.0508 | 0.046 | -0.0012 | 8.35e-09 | 0.0848 | 0.0811 |
+| ETF | Biến phụ thuộc | n | Hệ số post_llm | p-value | Hệ số log_volume | R² |
+|---|---|---|---|---|---|---|
+| DIA | realized_vol | 1.238 | −0,0655 | <0,001 | 0,1059 | 0,230 |
+| QQQ | realized_vol | 1.238 | −0,0715 | <0,001 | 0,1107 | 0,265 |
+| SPY | realized_vol | 1.238 | −0,0532 | <0,001 | 0,1366 | 0,330 |
+| DIA | amihud | 1.257 | −0,4676 | <0,001 | 0,2109 | 0,029 |
+| QQQ | amihud | 1.257 | −0,0480 | <0,001 | 0,0253 | 0,025 |
+| SPY | amihud | 1.257 | −0,0126 | 0,004 | 0,0299 | 0,040 |
 
-*Chú: Dữ liệu mô phỏng minh họa pipeline. Không phải kết quả thực nghiệm.*
+*Chú: post_llm = 1 từ 30/11/2022. Hệ số âm ở mô hình biến động nghĩa là biến động thấp hơn có ý nghĩa sau mốc hậu LLM khi kiểm soát log khối lượng. Hệ số âm ở mô hình Amihud nghĩa là bất thanh khoản giảm (thanh khoản cải thiện).*
 
-Hình 4.1 đường đi giá của 3 tài sản trong giai đoạn 2021–2023. Hình 4.2 biểu đồ phân tán ai_idx vs realized_vol với đường hồi quy toàn bộ quan sát. Hình 4.3 hệ số ai_idx theo từng tài sản.
+Hình 4.1 cho thấy đường giá chuẩn hoá của ba ETF với mốc 30/11/2022. Hình 4.2 mô tả quan hệ log khối lượng–biến động của SPY. Hình 4.3 so sánh hệ số post_llm của mô hình biến động giữa ba ETF.
 
-Diễn giải: hệ số ai_idx dương trên cả ba tài sản (0.0417; 0.0754; 0.0508), cho thấy trong dữ liệu mô phỏng, mức độ áp dụng AI cao hơn liên quan đến biến động cao hơn. Tuy nhiên, ý nghĩa thống kê không nhất quán: ASSET_B có ý nghĩa cao (p=0.001), ASSET_C ý nghĩa ở mức 5% (p=0.046), ASSET_A không đạt ý nghĩa thống kê thông thường (p=0.094). Điều này mô phỏng cho thấy tác động của AI đến biến động không đồng nhất và phụ thuộc vào tài sản.
+Bảng 4.4 tự tương quan bậc một của log_ret theo chế độ (proxy hiệu quả dạng yếu):
+
+| ETF | Tự tương quan pre (n=733) | Tự tương quan post (n=524) | Độ lệch chuẩn log_ret pre | Độ lệch chuẩn post |
+|---|---|---|---|---|
+| DIA | −0,216 | 0,058 | 0,01598 | 0,00733 |
+| QQQ | −0,187 | 0,037 | 0,01882 | 0,01161 |
+| SPY | −0,194 | 0,044 | 0,01590 | 0,00835 |
+
+*Chú: Độ lớn tự tương quan tiến gần về 0 sau mốc hậu LLM, nhưng độ lệch chuẩn cũng giảm mạnh một phần vì giai đoạn pre chứa cú sốc COVID-19 năm 2020.*
 
 ### 4.3 Kết quả mô hình định lượng 2 / phân tích mở rộng
 
-Phân tích mở rộng theo nhóm tài sản đã được trình bày trong Bảng 4.3 và Hình 4.3 (phân rã theo từng tài sản). Kết quả cho thấy mức độ tác động của ai_idx lên realized_vol khác nhau giữa ASSET_A, ASSET_B và ASSET_C, hỗ trợ giả thuyết về tính không đồng nhất của tác động AI (Khoảng trống 2 trong Chương 2). Do dữ liệu là chuỗi thời gian đơn biến theo từng tài sản, bài nghiên cứu không thiết lập mô hình dữ liệu bảng nếu dữ liệu không đủ điều kiện, theo nguyên tắc không bịa cấu trúc panel khi dữ liệu là chuỗi thời gian.
+Phân tích mở rộng theo ETF cho thấy hệ số post_llm ở mô hình biến động âm ở cả ba ETF nhưng mức độ khác nhau (QQQ −0,071 mạnh nhất, SPY −0,053 yếu nhất), trong khi ở mô hình Amihud mức giảm khác biệt lớn theo quy mô khối lượng của từng ETF. Tự tương quan theo chế độ (Bảng 4.4) cho phép đối chiếu thêm chiều hiệu quả dạng yếu.
 
 ### 4.4 Kết quả mô hình kiểm định bổ trợ
 
-Không thiết lập mô hình kiểm định bổ trợ riêng ngoài OLS chính và kiểm định bền vững ở Mục 4.5, do dữ liệu mô phỏng giới hạn và bài nghiên cứu tập trung vào phương pháp chính.
+Kiểm định bổ trợ gồm tự tương quan bậc một theo chế độ ở Bảng 4.4, dùng làm proxy thô cho hiệu quả dạng yếu. Bài không kiểm trực tiếp được biên độ mua bán vì dữ liệu ngày công khai không chứa báo giá mua–bán; thành phần spread của H2 do đó không được kiểm định trong thực nghiệm này.
 
 ### 4.5 Kiểm định tính bền vững (Robustness Check)
 
-Bảng 4.4 kiểm định bền vững hai kịch bản độc lập (dữ liệu mô phỏng):
+Bảng 4.5 độ vững cho SPY (mô hình biến động):
 
-| Kịch bản | Thay đổi | ai_idx (ASSET_B) | p-value | Kết luận |
-|---|---|---|---|---|
-| K1 (cơ sở) | realized_vol ~ ai_idx + close + volume | 0.0754 | 0.001 | Ý nghĩa |
-| K2 (thay thang đo biến phụ thuộc) | Thay biến động lăn 20 ngày bằng biến động lăn 10 ngày | 0.0518 | 0.109 | Không ý nghĩa |
-| K3 (thay khung thời gian) | Loại bỏ năm 2022 (n = 501) | -0,0005 | 0,990 | Không ý nghĩa |
+| Kịch bản | Thay đổi | n | Hệ số post_llm | p-value | R² |
+|---|---|---|---|---|---|
+| K1 cơ sở | realized_vol 20 ngày ~ post_llm + log_volume | 1.238 | −0,0532 | <0,001 | 0,330 |
+| K2 thay thang đo | realized_vol 10 ngày thay cho 20 ngày | 1.248 | −0,0447 | <0,001 | 0,380 |
+| K3 loại 2020 | Loại năm COVID-19 (2020) | 1.005 | −0,0407 | <0,001 | 0,243 |
+| K4 loại 2022 | Loại năm 2022 | 987 | −0,0473 | <0,001 | 0,329 |
 
-*Chú: Dữ liệu mô phỏng minh họa pipeline.*
-
-Diễn giải: Kết quả **không bền vững** ở cả hai kịch bản: khi thay thang đo biến động (K2, p=0,109) và khi loại bỏ năm 2022 (K3, hệ số gần bằng 0, p=0,990). Điều này cho thấy hệ số dương và có ý nghĩa ở mô hình cơ sở với ASSET_B phụ thuộc chặt vào khung thời gian/thang đo trong dữ liệu mô phỏng, nên không thể khẳng định tác động của AI đến biến động ngay cả trong phạm vi mô phỏng. Kết quả lưu ở tai lieu kem theo.
+*Chú: Hệ số giữ nguyên chiều âm và ý nghĩa ở cả bốn kịch bản.*
 
 ### 4.6 Thảo luận kết quả nghiên cứu
 
-Kết quả mô phỏng được đối chiếu với lý thuyết Mục 2.2 và thực nghiệm Mục 2.3 như sau:
+- Về H1 (hiệu quả dạng yếu): tự tương quan bậc một tiến gần về 0 sau mốc hậu LLM ở cả ba ETF (SPY −0,194 → 0,044), gợi ý lợi nhuận khó dự báo tuyến tính hơn; tuy nhiên đây là proxy thô và giai đoạn pre chứa COVID-19 nên không thể khẳng định nhân quả.
+- Về H2 (thanh khoản): chỉ số Amihud giảm có ý nghĩa sau mốc ở cả ba ETF (DIA −0,468; QQQ −0,048; SPY −0,013), hàm ý thanh khoản cải thiện; thành phần biên độ mua bán không kiểm được bằng dữ liệu ngày.
+- Về H3 (biến động): biến động lăn thấp hơn có ý nghĩa sau mốc ở cả ba ETF và bền vững ở Bảng 4.5, ngược với dự báo chiều tăng biến động do phản hồi đồng bộ. Tuy vậy, chế độ pre chứa COVID-19 và giai đoạn thắt chặt tiền tệ 2022; khi loại riêng 2020 hoặc 2022 hệ số vẫn âm nên khác biệt chế độ không chỉ do một năm sốc, nhưng vẫn không loại trừ các yếu tố vĩ mô khác cùng thay đổi sau 2022.
 
-- Về H1 (AI tăng hiệu quả thị trường): Dữ liệu mô phỏng không trực tiếp kiểm tra sai lệch giá (mispricing) do thiếu dữ liệu giá trị nội tại, do không thể chốt H1 từ dữ liệu mô phỏng này. Nghiên cứu thực nghiệm quốc tế (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020) cho thấy AI/LLM có xu hướng cải thiện hiệu quả giá, phù hợp H1.
-- Về H2 (AI cải thiện năng động, thu hẹp spread): Dữ liệu mô phỏng không chạy trực tiếp spread làm biến phụ thuộc chính trong Bảng 4.3 (chạy realized_vol), do không thể chốt H2 từ kết quả này. Nghiên cứu thực nghiệm quốc tế (Hendershott & Riordan, 2012; Boehmer, Fong & Wu, 2012; Lyle & Naughton, 2015) cho thấy giao dịch thuật toán cải thiện chất lượng/năng động thị trường, phù hợp H2.
-- Về H3 (AI tác động đến biến động): Kết quả mô phỏng cho thấy hệ số ai_idx dương và ý nghĩa không nhất quán trên ba tài sản (ASSET_B p=0,001; ASSET_C p=0,046; ASSET_A p=0,094), nhưng kiểm định bền vững ở Mục 4.5 cho thấy kết quả với ASSET_B mất ý nghĩa khi thay thang đo (p=0,109) và khi loại bỏ năm 2022 (p=0,990). Do đó, ngay trong dữ liệu mô phỏng, H3 chỉ được hỗ trợ yếu ở mô hình cơ sở và không bền vững. Điều này phù hợp với lý thuyết cấu trúc thị trường (Foucault, Pagano & Röll, 2023) về phản hồi cực nhanh của giao dịch thuật toán, và lý thuyết hành vi về herding của các mô hình AI tương tự.
+**Tóm tắt Chương 4:** Trên dữ liệu thật của ba ETF Mỹ 2020–2024, giai đoạn sau 30/11/2022 đi kèm biến động thấp hơn, bất thanh khoản thấp hơn và tự tương quan lợi nhuận gần 0 hơn, với kết quả bền vững trước các thay đổi thang đo và mẫu. Đây là tương quan theo chế độ thời gian, không phải bằng chứng nhân quả rằng AI gây ra các thay đổi này.
 
-**Tóm tắt Chương 4:** Dữ liệu mô phỏng minh họa pipeline cho thấy hệ số của ai_idx đối với biến động dương nhưng không nhất quán giữa các tài sản và không bền vững trước hai thay đổi ở Mục 4.5. Do dùng dữ liệu mô phỏng, toàn bộ kết luận ở đây chỉ mang tính minh họa phương pháp, không phải bằng chứng thực nghiệm.
+![Hình 4.1 Chỉ số giá chuẩn hóa SPY/QQQ/DIA](image/ai-market-eff/fig-4-1-price-path.png)
+*Hình 4.1: Chỉ số giá điều chỉnh chuẩn hoá (2020=100) của SPY, QQQ và DIA, mốc đứt nét là 30/11/2022 (dữ liệu thật Yahoo Finance, 2020–2024).*
 
-![Hình 4.1 Đường đi giá tài sản (mô phỏng)](image/ai-market-eff/fig-4-1-price-path.png)
-*Hình 4.1: Đường đi giá của 3 tài sản trong giai đoạn 2021–2023 (dữ liệu mô phỏng minh họa pipeline).*
+![Hình 4.2 Log khối lượng vs biến động (SPY)](image/ai-market-eff/fig-4-2-ai-vol-scatter.png)
+*Hình 4.2: Quan hệ giữa log khối lượng giao dịch và biến động lăn 20 ngày của SPY (dữ liệu thật Yahoo Finance).*
 
-![Hình 4.2 Phân tán chỉ số áp dụng AI vs biến động (mô phỏng)](image/ai-market-eff/fig-4-2-ai-vol-scatter.png)
-*Hình 4.2: Mối quan hệ giữa chỉ số áp dụng AI (ai_idx) và biến động lẻ (realized_vol) trên toàn bộ quan sát (dữ liệu mô phỏng minh họa pipeline).*
-
-![Hình 4.3 Hệ số AI_idx theo từng tài sản (mô phỏng)](image/ai-market-eff/fig-4-3-ai-coef-by-asset.png)
-*Hình 4.3: So sánh hệ số của chỉ số áp dụng AI đối với biến động theo từng tài sản (dữ liệu mô phỏng minh họa pipeline).*
+![Hình 4.3 Hệ số post_llm theo ETF](image/ai-market-eff/fig-4-3-ai-coef-by-asset.png)
+*Hình 4.3: Hệ số của biến giả hậu LLM trong mô hình biến động theo từng ETF; màu đỏ là có ý nghĩa ở mức 5% (dữ liệu thật Yahoo Finance).*
 
 ## CHƯƠNG 5: KẾT LUẬN VÀ HÀM Ý CHÍNH SÁCH
 
 ### 5.1 Kết luận nghiên cứu và trả lời các giả thuyết
 
-Vì dữ liệu dùng là mô phỏng minh họa pipeline (không phải dữ liệu thực nghiệm), bài nghiên cứu **không khẳng định kết quả thực nghiệm** và chỉ trả lời các giả thuyết ở mức minh họa phương pháp:
-
-- H1 (AI ↑ → hiệu quả thị trường ↑): **Không kiểm tra được** từ dữ liệu mô phỏng này (thiếu biến sai lệch giá/giá trị nội tại). Cần dữ liệu thực nghiệm ở Bước mở rộng.
-- H2 (AI ↑ → năng động ↑, spread ↓): **Không kiểm tra trực tiếp được** từ Bảng 4.3 (chạy biến động làm biến phụ thuộc chính). Cần dữ liệu thực nghiệm.
-- H3 (mức ứng dụng AI cao → biến động tăng hoặc giảm): Ở mô hình cơ sở, hệ số dương và ý nghĩa không nhất quán (ASSET_B p=0,001; ASSET_C p=0,046; ASSET_A p=0,094) → **H3 được hỗ trợ một phần rất yếu ở mức minh họa**, và bị suy yếu bởi kiểm định bền vững (Mục 4.5).
+- H1 (hiệu quả dạng yếu): Tự tương quan bậc một tiến gần về 0 sau mốc hậu LLM (Bảng 4.4) → **hỗ trợ yếu** cho chiều hiệu quả cải thiện, với lưu ý mạnh về nhiễu COVID-19 ở giai đoạn pre.
+- H2 (thanh khoản): Amihud giảm có ý nghĩa ở cả ba ETF (Bảng 4.3) → **hỗ trợ** chiều thanh khoản cải thiện; thành phần biên độ mua bán **chưa kiểm định được**.
+- H3 (biến động): Biến động lăn giảm có ý nghĩa sau mốc ở cả ba ETF và bền vững (Bảng 4.3, 4.5) → **hỗ trợ chiều giảm biến động** trong mẫu này, trái với chiều tăng biến động dự báo từ cơ chế herding; vẫn không khẳng định được nhân quả do post_llm là proxy theo thời gian.
 
 ### 5.2 Hàm ý chính sách và quản trị
 
-Mọi hàm ý dưới đây gắn với kết quả/bảng/hình/giả thuyết cụ thể ở Chương 4 và Chương 5.1, với điều kiện áp dụng và rủi ro. Do dữ liệu là mô phỏng, hàm ý chỉ mang tính tham chiếu phương pháp, không phải khuyến nghị chính sách dựa trên bằng chứng thực nghiệm.
+Mọi hàm ý dưới đây gắn với kết quả/bảng/hình/giả thuyết cụ thể ở Chương 4 và Chương 5.1, với điều kiện áp dụng và rủi ro. Vì post_llm là proxy theo thời gian, hàm ý dưới đây mang tính định hướng dựa trên tương quan chế độ, không phải khuyến nghị nhân quả.
 
 #### 5.2.1 Đối với cơ quan quản lý và hoạch định chính sách
 
@@ -316,14 +321,14 @@ Gắn với kết quả H3 (biến động) và Hình 4.3 (hệ số AI_idx khô
 
 #### 5.2.2 Đối với các định chế tài chính
 
-Gắn với kết quả H3 và Hình 4.1 (đường đi giá biến động), Bảng 4.3 (hệ số ai_idx khác nhau theo tài sản):
+Gắn với kết quả H3 và Hình 4.1 (chỉ số giá với mốc hậu LLM), Bảng 4.3 (hệ số post_llm khác nhau theo ETF):
 1. **Cải thiện cấu trúc sổ lệnh hạn chế (LOB) và cung cấp dữ liệu giao dịch minh bạch:** Giúp giảm chênh lệch mua bán và cải thiện năng động, phù hợp H2. Điều kiện áp dụng: sàn giao dịch có khả năng kỹ thuật. Rủi ro: chi phí nâng cấp hệ thống.
-2. **Áp dụng quản lý rủi ro mô hình AI, kiểm tra duyệt mô hình trước khi đưa vào thực tế:** Gắn với kết quả kiểm định bền vững Bảng 4.4 (kết quả phụ thuộc định nghĩa biến). Điều kiện áp dụng: định chế có đội ngũ quản lý rủi ro. Rủi ro: tiết lộ chiến thuật giao dịch nếu công khai quá nhiều thông tin mô hình.
+2. **Áp dụng quản lý rủi ro mô hình AI, kiểm tra duyệt mô hình trước khi đưa vào thực tế:** Gắn với kết quả kiểm định bền vững ở Bảng 4.5 (kết quả giữ nguyên chiều khi thay thang đo và loại năm sốc). Điều kiện áp dụng: định chế có đội ngũ quản lý rủi ro. Rủi ro: tiết lộ chiến thuật giao dịch nếu công khai quá nhiều thông tin mô hình.
 3. **Hợp tác giữa các sàn quốc tế trong chia sẻ thông tin về giao dịch thuật toán xuyên biên giới:** Gắn với phạm vi quốc tế ở Chương 1.7. Điều kiện áp dụng: sự hợp tác pháp lý giữa các quốc gia. Rủi ro: rủi ro bảo mật và chủ quyền dữ liệu.
 
 #### 5.2.3 Đối với nhà đầu tư
 
-Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (phân tán ai_idx vs biến động), Bảng 4.3:
+Gắn với kết quả H3 (biến động giảm sau mốc) và Hình 4.2 (log khối lượng vs biến động), Bảng 4.3:
 1. **Hiểu rõ giới hạn của robo-advisor và tín hiệu giao dịch AI:** Không đảm bảo lợi nhuận, có thể bám theo nhau (herding). Điều kiện áp dụng: nhà đầu tư cần được trang bị kiến thức tài chính. Rủi ro: rủi ro mô hình AI bị lỗi hoặc dựa trên dữ liệu quá khứ không đại diện cho tương lai.
 2. **Đa dạng hóa danh mục và không phụ thuộc hoàn toàn vào một mô hình AI duy nhất:** Gắn với kết quả H3 phụ thuộc tài sản. Điều kiện áp dụng: nhà đầu tư có vốn đủ để đa dạng hóa. Rủi ro: chi phí giao dịch tăng khi đa dạng hóa quá nhiều.
 3. **Theo dõi biến động và biên độ mua bán trước khi giao dịch, đặc biệt trong các đợt tin tức lớn:** Gắn với Hình 4.1 và Hình 4.2. Điều kiện áp dụng: truy cập dữ liệu thị trường real-time. Rủi ro: rủi ro thanh khoản giảm đột ngột trong các đợt sốc giá.
@@ -331,7 +336,7 @@ Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (p
 ### 5.3 Hạn chế của nghiên cứu và hướng phát triển
 
 Hạn chế:
-1. **Dữ liệu mô phỏng, không phải dữ liệu thực nghiệm:** Toàn bộ Chương 4–5 sử dụng dữ liệu mô phỏng minh họa pipeline (tai lieu kem theo tai lieu kem theo không phải dữ liệu thị trường thực. Do đó, không khẳng định kết quả thực nghiệm về tác động của AI đến thị trường tài chính.
+1. **Proxy hậu LLM theo thời gian:** Biến post_llm chỉ đánh dấu mốc 30/11/2022 chứ không đo mức ứng dụng AI thực tế; các yếu tố vĩ mô khác sau 2022 có thể gây nhiễu. Do đó, không khẳng định kết quả thực nghiệm về tác động của AI đến thị trường tài chính.
 2. **Phụ thuộc vào dữ liệu công khai/API:** Dữ liệu thị trường thực (giá, khối lượng, spread, chỉ số AI) có thể không đầy đủ hoặc có chi phí truy cập cao; dữ liệu riêng tư của quỹ hedge và công ty giao dịch thuật toán không công khai.
 3. **Vấn đề endogeneity:** Mối liên hệ nhân xúc giữa AI và hiệu quả thị trường khó khẳng định hoàn toàn do AI có thể được áp dụng nhiều hơn ở thị trường đã hiệu quả.
 4. **Mô hình đơn giản:** OLS cơ bản không xử lý đủ các vấn đề dữ liệu bảng phức tạp, biến công cụ, hoặc cú sốc thị trường.
@@ -469,4 +474,4 @@ Yadav, Y. (2018). Algorithmic trading and market regulation. In *Global algorith
 Phụ lục 1: Bảng 55 nghiên cứu đầy đủ (xem tai lieu kem theo  
 Phụ lục 2: Công cụ thu collecte (yfinance/Alpha Vantage, API sàn, báo cáo công ty) — chi tiết tại tai lieu kem theo  
 Phụ lục 3: Từ điển biến (dẫn từ Bảng 3.1 Chương 3).  
-Phụ lục 4: Script thu thập và phân tích dữ liệu mô phỏng (tai lieu kem theo tai lieu kem theo — dùng để tái lập kết quả mô phỏng ở Chương 4.
+Phụ lục 4: Script thu thập và phân tích dữ liệu thật Yahoo Finance (tai lieu kem theo tai lieu kem theo — dùng để tái lập toàn bộ kết quả ở Chương 4.
