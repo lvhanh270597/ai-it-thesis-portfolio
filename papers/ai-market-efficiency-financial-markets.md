@@ -1,4 +1,4 @@
-# [TIÊU ĐỀ BÀI NGHIÊN CỨU — AI VÀ HIEU QUÁ THỊ TRƯỜNG TÀI CHÍNH]
+# Trí tuệ nhân tạo có làm thị trường tài chính “hoàn hảo” hơn? Biến động, thanh khoản và hiệu quả dạng yếu của SPY, QQQ và DIA giai đoạn 2020–2024
 
 
 ## LỜI CAM ĐOAN
