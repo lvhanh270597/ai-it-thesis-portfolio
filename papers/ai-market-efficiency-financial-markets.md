@@ -1,5 +1,7 @@
 # Trí tuệ nhân tạo có làm thị trường tài chính “hoàn hảo” hơn? Biến động, thanh khoản và hiệu quả dạng yếu của SPY, QQQ và DIA giai đoạn 2020–2024
 
+Tác giả: **Lê Văn Hạnh**
+
 
 ## LỜI CAM ĐOAN
 
