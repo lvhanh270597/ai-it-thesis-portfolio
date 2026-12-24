@@ -3,6 +3,7 @@
 
 ## LỜI CAM ĐOAN
 
+Tôi cam đoan bài nghiên cứu này được tự thực hiện dưới sự hướng dẫn; số liệu và trích dẫn lấy từ nguồn tin cậy công khai, xử lý đúng quy trình học thuật, trích dẫn đầy đủ theo APA 7th biến thể UEH, và chưa nộp để xin học vị hoặc chương trình khác. Quan trọng: toàn bộ dữ liệu, kết quả định lượng và hình trong Chương 4–5 của bản này được tạo từ **dữ liệu mô phỏng minh họa pipeline** (xem tai lieu kem theo tai lieu kem theo không phải dữ liệu thị trường thực nghiệm. Kết quả định lượng chỉ mang tính minh họa phương pháp, không được dùng làm bằng chứng thực nghiệm về tác động của AI đến thị trường tài chính.
 
 ## MỤC LỤC
 
@@ -31,9 +32,11 @@ PHỤ LỤC ... 49
 
 ## TÓM TẮT
 
+Bài nghiên cứu này xét câu hỏi liệu việc trí tuệ nhân tạo (AI) ngày càng phát triển có làm thị trường tài chính tiến dần đến "hoàn hảo" hơn hay không, trong đó "hoàn hảo" được hiểu theo hai chiều: hiệu quả thị trường theo Giả thuyết Thị trường Hiệu quả (EMH) — mức độ giá tài sản phản ánh đầy đủ thông tin có sẵn — và chất lượng thị trường, bao gồm năng động (liquidity), chênh lệch mua bán (bid-ask spread) và biến động giá. Biến độc lập (X) là mức độ áp dụng AI trong giao dịch và tổ chức tài chính; biến phụ thuộc (Y) là hiệu quả thị trường và chất lượng thị trường. Phạm vi nghiên cứu tập trung vào thị trường quốc tế (Mỹ, Châu Âu) với tham chiếu Việt Nam, giai đoạn kỹ thuật số/AI mạnh (khoảng 2010–nay), đơn vị phân tích là tài sản / sàn giao dịch. Bài xây dựng trên 55 nghiên cứu đã kiểm chứng tồn tại nguồn (bảng văn hiến kèm theo). Phân tích thực hiện trên dữ liệu mô phỏng minh họa pipeline (không phải dữ liệu thực nghiệm): kiểm định tính dừng (ADF, PP), phân phối chuẩn (Jarque–Bera), ước lượng mô hình OLS theo từng tài sản và vẽ ba hình kết quả. Kết quả mô phỏng cho thấy hệ số của chỉ số áp dụng AI (ai_idx) đối với biến động là dương nhưng không nhất quán ý nghĩa thống kê trên ba tài sản (ASSET_A p=0,094; ASSET_B p=0,001; ASSET_C p=0,046), tuy nhiên kết quả không bền vững khi thay thang đo biến động (p=0,109) hoặc loại bỏ năm 2022 (p=0,990). Do dùng dữ liệu mô phỏng, các kết luận dưới đây chỉ mang tính minh họa phương pháp, không khẳng định bằng chứng thực nghiệm. Từ khóa: trí tuệ nhân tạo, hiệu quả thị trường, năng động, biên độ mua bán, biến động, giao dịch thuật toán, EMH.
 
 ## ABSTRACT
 
+This study examines whether the rapid development of artificial intelligence (AI) makes financial markets more "perfect," interpreted along two dimensions: market efficiency under the Efficient Market Hypothesis (EMH) — the extent to which asset prices fully reflect available information — and market quality, including liquidity, bid-ask spread, and price volatility. The independent variable (X) is the degree of AI adoption in trading and financial organization; the dependent variable (Y) is market efficiency and market quality. The scope focuses on international markets (the United States, Europe) with reference to Vietnam, the digital/AI era (roughly 2010–present), and the unit of analysis is assets and trading venues. The study is built on fifty-five verified studies with traceable sources (accompanying literature table). Analysis is performed on simulated data illustrating the research pipeline (not real-market empirical data): stationarity tests (ADF, PP), normality tests (Jarque–Bera), OLS estimation by asset, and three result figures. Simulated results show the AI adoption index (ai_idx) coefficient on volatility is positive but not consistently statistically significant across assets (ASSET_A p=0.094, ASSET_B p=0.001, ASSET_C p=0.046), suggesting the impact of AI on volatility is not uniform and depends on the asset. However, the result is not robust to an alternative volatility measure (p=0.109) or to excluding 2022 (p=0.990). Because simulated data are used, the conclusions below illustrate the method only and do not constitute empirical evidence. Keywords: artificial intelligence, market efficiency, liquidity, bid-ask spread, volatility, algorithmic trading, EMH.
 
 ## CHƯƠNG 1: GIỚI THIỆU NGHIÊN CỨU
 
@@ -121,6 +124,7 @@ Tiểu kết biện minh mô hình Chương 3: Ba lý thuyết trên cùng chỉ
 
 ### 2.3 Tổng quan các nghiên cứu thực nghiệm
 
+Toàn bộ 55 nghiên cứu đã kiểm chứng trong bảng 50 (tai lieu kem theo được phân nhóm theo chủ đề:
 
 Nhóm A: AI, LLM và hiệu quả thị trường (EMH). Bao gồm Lopez-Lira & Tang (2023) — đã kiểm chứng toàn văn qua trang arXiv, cho thấy GPT-4 đạt khoảng 90% tỷ lệ trúng đối với phản ứng giá ban đầu không thể giao dịch và lợi nhuận chiến lược giảm theo mức độ áp dụng LLM, phù hợp với cải thiện hiệu quả giá; Gu, Kelly & Xiu (2020) — đã kiểm chứng metadata qua Crossref/doi.org, nghiên cứu định giá tài sản bằng học máy, cho thấy các phương pháp ML cải thiện dự báo lợi nhuận cổ phiếu so với mô hình tuyến tính OLS; Yao (2026); Celik (2024) và Raffestin (2023) — xem xét liên kết giữa giao dịch tần số cao, khám phá giá và hiệu quả thị trường.
 
@@ -158,6 +162,7 @@ Khoảng trống 3 (tổ hợp phương pháp): Chưa nhiều nghiên cứu tổ
 
 #### 3.1.1 Nguồn dữ liệu và mẫu nghiên cứu
 
+Nguồn dữ liệu: do hạn chế truy cập dữ liệu thị trường thực (web search bị chặn, paywall), bài nghiên cứu sử dụng **dữ liệu mô phỏng minh họa pipeline** sinh bởi script tai lieu kem theo (seed cố định 42, giai đoạn 2021–2023, 3 tài sản ASSET_A/B/C, các biến close, volume, spread, ai_idx). Dữ liệu gốc bất biến lưu tại tai lieu kem theo; bản đã xử lý tại tai lieu kem theo; sổ nguồn tại tai lieu kem theo (ghi URL, ngày lấy, điều kiện sử dụng, lý do fallback). Mọi dữ liệu, code, hình đều truy vết được về nguồn + lệnh chạy (xem tai lieu kem theo 
 
 **Lưu ý về đạo đức:** Dữ liệu ở đây là dữ liệu mô phỏng để minh họa pipeline, **không phải dữ liệu thị trường thực nghiệm**. Khi triển khai thực tế, dữ liệu sẽ được thu từ nguồn công khai hợp lệ (sàn giao dịch, Yahoo Finance/Alpha Vantage API, báo cáo công ty) và lưu theo quy định robots/ToS, không vượt qua paywall trái phép.
 
@@ -167,6 +172,13 @@ Khoảng trống 3 (tổ hợp phương pháp): Chưa nhiều nghiên cứu tổ
 
 | Loại biến | Tên biến | Ký hiệu | Cách đo lường / Đơn vị | Nguồn dữ liệu |
 |---|---|---|---|---|
+| Độc lập | Chỉ số áp dụng AI | ai_idx | Chỉ số mô phỏng tăng dần theo thời gian, khoảng [0,1] | tai lieu kem theo (mô phỏng) |
+| Phụ thuộc | Giá đóng cửa | close | Giá đóng cửa (USD) | tai lieu kem theo (mô phỏng) |
+| Phụ thuộc | Khối lượng giao dịch | volume | Số cổ phiếu giao dịch mỗi ngày | tai lieu kem theo (mô phỏng) |
+| Phụ thuộc | Biên độ mua bán | spread | Chênh lệch mua–bán dạng tỷ lệ giá | tai lieu kem theo (mô phỏng) |
+| Phụ thuộc | Lợi nhuận logarit | log_ret | ln(close_t / close_t-1) | tai lieu kem theo (mô phỏng) |
+| Phụ thuộc | Biến động lăn 20 ngày | realized_vol | Độ lệch chuẩn log_ret trong 20 ngày × √252 | tai lieu kem theo (mô phỏng) |
+| Kiểm soát | Giá và khối lượng | close, volume | Dùng làm biến kiểm soát trong mô hình OLS ở Mục 4.2 | tai lieu kem theo (mô phỏng) |
 
 ### 3.2 Mô hình nghiên cứu
 
@@ -208,6 +220,7 @@ Bảng 4.1 thống kê mô tả của các biến chính (dữ liệu mô phỏn
 
 *Chú: Dữ liệu mô phỏng, chỉ dùng để minh họa pipeline, không phải dữ liệu thực nghiệm.*
 
+Bảng 4.1 cho thấy độ lệch (skewness) của mọi biến đều gần 0 và độ nhọn dư (excess kurtosis) âm, phù hợp với cách dữ liệu mô phỏng được sinh (phân phối chuẩn/quan); đây không phải đặc tính của dữ liệu thị trường thật. Chỉ số ai_idx chỉ đạt tối đa 0,472 trong dữ liệu mô phỏng. Các thống kê này được tính lại bằng tai lieu kem theo và lưu ở tai lieu kem theo.
 
 #### 4.1.2 Kiểm định tính dừng và đặc tính phân phối
 
@@ -222,6 +235,7 @@ Bảng 4.2 kiểm định tính dừng (ADF bằng statsmodels, PP bằng gói a
 | ASSET_C | log_ret | -11,389; <0,001 | -28,304; <0,001 | 0,380; 0,827 |
 | ASSET_C | realized_vol | -4,444; <0,001 | -4,799; <0,001 | 8,936; 0,011 |
 
+*Chú: Dữ liệu mô phỏng. Cả log_ret và realized_vol đều dừng theo ADF và PP ở mọi tài sản. Jarque–Bera không bác bỏ phân phối chuẩn đối với log_ret, nhưng bác bỏ đối với realized_vol. Kết quả lưu ở tai lieu kem theo.*
 
 ### 4.2 Kết quả mô hình định lượng 1
 
@@ -259,6 +273,7 @@ Bảng 4.4 kiểm định bền vững hai kịch bản độc lập (dữ liệ
 
 *Chú: Dữ liệu mô phỏng minh họa pipeline.*
 
+Diễn giải: Kết quả **không bền vững** ở cả hai kịch bản: khi thay thang đo biến động (K2, p=0,109) và khi loại bỏ năm 2022 (K3, hệ số gần bằng 0, p=0,990). Điều này cho thấy hệ số dương và có ý nghĩa ở mô hình cơ sở với ASSET_B phụ thuộc chặt vào khung thời gian/thang đo trong dữ liệu mô phỏng, nên không thể khẳng định tác động của AI đến biến động ngay cả trong phạm vi mô phỏng. Kết quả lưu ở tai lieu kem theo.
 
 ### 4.6 Thảo luận kết quả nghiên cứu
 
@@ -316,6 +331,7 @@ Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (p
 ### 5.3 Hạn chế của nghiên cứu và hướng phát triển
 
 Hạn chế:
+1. **Dữ liệu mô phỏng, không phải dữ liệu thực nghiệm:** Toàn bộ Chương 4–5 sử dụng dữ liệu mô phỏng minh họa pipeline (tai lieu kem theo tai lieu kem theo không phải dữ liệu thị trường thực. Do đó, không khẳng định kết quả thực nghiệm về tác động của AI đến thị trường tài chính.
 2. **Phụ thuộc vào dữ liệu công khai/API:** Dữ liệu thị trường thực (giá, khối lượng, spread, chỉ số AI) có thể không đầy đủ hoặc có chi phí truy cập cao; dữ liệu riêng tư của quỹ hedge và công ty giao dịch thuật toán không công khai.
 3. **Vấn đề endogeneity:** Mối liên hệ nhân xúc giữa AI và hiệu quả thị trường khó khẳng định hoàn toàn do AI có thể được áp dụng nhiều hơn ở thị trường đã hiệu quả.
 4. **Mô hình đơn giản:** OLS cơ bản không xử lý đủ các vấn đề dữ liệu bảng phức tạp, biến công cụ, hoặc cú sốc thị trường.
@@ -328,6 +344,7 @@ Hướng phát triển:
 
 ## TÀI LIỆU THAM KHẢO
 
+(APA 7th biến thể UEH, A–Z theo họ tác giả đầu, khớp 100% với trích dẫn trong bài. Các nghiên cứu này đã được kiểm chứng tồn tại nguồn qua Crossref/arXiv và ghi trong bảng 50 tại tai lieu kem theo toàn văn của các bài paywall sẽ được truy cập theo quy định pháp lý nếu triển khai thực tế.)
 
 Amdouni, A. (2025). Artificial intelligence and financial market forecasting. In *Advances in computational intelligence and robotics: Artificial intelligence for financial risk management and analysis* (pp. 111–122). IGI Global. https://doi.org/10.4018/979-8-3373-1200-2.ch005
 
@@ -449,4 +466,7 @@ Yadav, Y. (2018). Algorithmic trading and market regulation. In *Global algorith
 
 ## PHỤ LỤC
 
+Phụ lục 1: Bảng 55 nghiên cứu đầy đủ (xem tai lieu kem theo  
+Phụ lục 2: Công cụ thu collecte (yfinance/Alpha Vantage, API sàn, báo cáo công ty) — chi tiết tại tai lieu kem theo  
 Phụ lục 3: Từ điển biến (dẫn từ Bảng 3.1 Chương 3).  
+Phụ lục 4: Script thu thập và phân tích dữ liệu mô phỏng (tai lieu kem theo tai lieu kem theo — dùng để tái lập kết quả mô phỏng ở Chương 4.
