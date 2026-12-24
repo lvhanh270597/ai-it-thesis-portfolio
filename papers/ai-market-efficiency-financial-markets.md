@@ -27,7 +27,7 @@ PHỤ LỤC ... 49
 **Từ viết tắt:** AI (trí tuệ nhân tạo), ML (học máy), DL (học sâu), LLM (mô hình ngôn ngữ lớn), EMH (Giả thuyết thị trường hiệu quả), HFT (giao dịch tần số cao), algo trading (giao dịch thuật toán), ECN (mạng giao dịch điện tử), LOB (sổ lệnh hạn chế), bid-ask spread (chênh lệch mua bán), ROI (lợi nhuận trên vốn), ADF (kiểm định Augmented Dickey–Fuller), PP (kiểm định Phillips–Perron), JB (kiểm định Jarque–Bera), OLS (bình phương thường nhỏ nhất), VN (Việt Nam).
 
 **Danh mục bảng (theo chương):** Bảng 3.1 (định nghĩa biến), Bảng 4.1 (thống kê mô tả), Bảng 4.2 (tính dừng/phân phối), Bảng 4.3 (kết quả OLS), Bảng 4.4 (kiểm định bền vững).  
-**Danh mục hình (theo chương):** Hình 4.1 (đường đi giá), Hình 4.2 (phan tán ai_idx vs biến động), Hình 4.3 (hệ số AI_idx theo tài sản).
+**Danh mục hình (theo chương):** Hình 4.1 (đường đi giá), Hình 4.2 (phân tán ai_idx vs biến động), Hình 4.3 (hệ số AI_idx theo tài sản).
 
 ## TÓM TẮT
 
@@ -39,11 +39,11 @@ PHỤ LỤC ... 49
 
 ### 1.1 Lý do chọn đề tài
 
-Sự phát triển của trí tuệ nhân tạo (AI) đang thay đổi cấu trúc hoạt động của ngành tài chính toàn cầu. Từ những mô hình thống kê đơn giản dùng để dự báo giá cổ phiếu, ngành tài chính đã chuyển sang sử dụng học máy (ML), học sâu (DL) và mô hình ngôn ngữ lớn (LLM) để xử lý hàng triệu tín hiệu giá, tin tức và mạng xã hội trong giây lát (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020). Tại thị trường chứng khoán Mỹ, giao dịch thuật toán (algorithmic trading) và giao dịch tần số cao (HFT) đã chiếm phần lớn khối lượng lệnh; tại Việt Nam và các thị trường mới nổi, robo-advisor và các ứng dụng tư vấn đầu tư dựa trên AI bắt đầu phổ biến ở nhóm nhà đầu tư lẻ (Tupe & Bankar, 2026; Yun, 2026). Kênh truyền dẫn từ AI đến thị trường tài chính diễn đạt qua ba con đường chính: (i) xử lý thông tin nhanh hơn và chi phí thấp hơn, có thể làm giá tài sản phản ánh thông tin sớm hơn và tăng hiệu quả thị trường theo ý nghĩa của EMH; (ii) tự động hóa đáp ứng lệnh và cung cấp thanh khoản, có thể thu hẹp biên độ mua bán (bid-ask spread) và cải thiện năng động thị trường; (iii) phản hồi đồng bộ của hàng nghìn mô hình AI tương tự có thể làm gia tăng biến động giá, tạo ra các đợt sốc giá (flash crash) hoặc làm suy giảm lợi nhuận chiến lược khi sự tham đồng làm giảm sai lệch giá (mispricing) mà các mô hình đang khai thác. Bối cảnh này đặt ra câu hỏi thực tiễn cấp thiết: liệu AI có làm thị trường tài chính trở nên "hoàn hảo" hơn — trong ý nghĩa giá hiệu quả hơn, thanh khoản cao hơn và biến động ít hơn — hay trái lại, AI có thể tạo ra các nguồn bất ổn mới? Đề án này chọn lĩnh vực này vì tính ứng dụng cao, sự cần thiết của quản lý nhà nước và định chế tài chính, và khoảng trống trong việc tổng hợp bằng chứng thực nghiệm về tác động của AI đến đồng thời hiệu quả và chất lượng thị trường, đặc biệt là ở góc nhìn quốc tế kết hợp tham chiếu Việt Nam.
+Sự phát triển của trí tuệ nhân tạo (AI) đang thay đổi cấu trúc hoạt động của ngành tài chính toàn cầu. Từ những mô hình thống kê đơn giản dùng để dự báo giá cổ phiếu, ngành tài chính đã chuyển sang sử dụng học máy (ML), học sâu (DL) và mô hình ngôn ngữ lớn (LLM) để xử lý hàng triệu tín hiệu giá, tin tức và mạng xã hội trong giây lát (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020). Tại thị trường chứng khoán Mỹ, giao dịch thuật toán (algorithmic trading) và giao dịch tần số cao (HFT) đã chiếm phần lớn khối lượng lệnh; tại Việt Nam và các thị trường mới nổi, robo-advisor và các ứng dụng tư vấn đầu tư dựa trên AI bắt đầu phổ biến ở nhóm nhà đầu tư lẻ (Tupe & Bankar, 2026; Yun, 2026). Kênh truyền dẫn từ AI đến thị trường tài chính diễn đạt qua ba con đường chính: (i) xử lý thông tin nhanh hơn và chi phí thấp hơn, có thể làm giá tài sản phản ánh thông tin sớm hơn và tăng hiệu quả thị trường theo ý nghĩa của EMH; (ii) tự động hóa đáp ứng lệnh và cung cấp thanh khoản, có thể thu hẹp biên độ mua bán (bid-ask spread) và cải thiện năng động thị trường; (iii) phản hồi đồng bộ của hàng nghìn mô hình AI tương tự có thể làm gia tăng biến động giá, tạo ra các đợt sốc giá (flash crash) hoặc làm suy giảm lợi nhuận chiến lược khi hành vi đồng loạt làm giảm sai lệch giá (mispricing) mà các mô hình đang khai thác. Bối cảnh này đặt ra câu hỏi thực tiễn cấp thiết: liệu AI có làm thị trường tài chính trở nên "hoàn hảo" hơn — trong ý nghĩa giá hiệu quả hơn, thanh khoản cao hơn và biến động ít hơn — hay trái lại, AI có thể tạo ra các nguồn bất ổn mới? Bài nghiên cứu này chọn lĩnh vực này vì tính ứng dụng cao, sự cần thiết của quản lý nhà nước và định chế tài chính, và khoảng trống trong việc tổng hợp bằng chứng thực nghiệm về tác động của AI đến đồng thời hiệu quả và chất lượng thị trường, đặc biệt là ở góc nhìn quốc tế kết hợp tham chiếu Việt Nam.
 
 ### 1.2 Vấn đề nghiên cứu
 
-Mặc dù đã có nhiều nghiên cứu về AI và tài chính, bài nghiên cứu này xác định ba hạn chế của nghiên cứu hiện có mà cần khắc phục. Thứ nhất, phần lớn nghiên cứu hiện có tập trung vào một thị trường duy nhất (thường là Mỹ) và một loại tài sản duy nhất, thiếu sự phân rã theo cấp tổng thể và theo nhóm/trạng thái thị trường, dẫn đến khó generalize kết quả sang các thị trường khác nhau, bao gồm cả Việt Nam (Boehmer, Fong & Wu, 2012; Upson & Van Ness, 2017). Thứ hai, nhiều nghiên cứu chỉ đi theo hướng tuyến tính/trung bình, bỏ sót các hiệu ứng cực trị như biến động dồi dào và các vụ sốc giá mà AI có thể gây ra hoặc làm giảm (Coupez, 2025; Shi, Broussard & Booth, 2019). Thứ ba, hiện chưa có nhiều nghiên cứu tổ hợp kỹ thuật sâu giữa phát hiện tin tức dựa trên LLM, kiểm định hiệu quả thị trường và kiểm định bền vững đa kịch bản trong một khung nghiên cứu nhất quán (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020). Các hạn chế này là lý do bài nghiên cứu này cần được thực hiện, với mục tiêu tổng hợp bằng chứng, phân rã kết quả theo nhóm và thực hiện kiểm định bền vững ít nhất hai kịch bản độc lập.
+Mặc dù đã có nhiều nghiên cứu về AI và tài chính, bài nghiên cứu này xác định ba hạn chế của nghiên cứu hiện có mà cần khắc phục. Thứ nhất, phần lớn nghiên cứu hiện có tập trung vào một thị trường duy nhất (thường là Mỹ) và một loại tài sản duy nhất, thiếu sự phân rã theo cấp tổng thể và theo nhóm/trạng thái thị trường, dẫn đến khó khái quát hoá kết quả sang các thị trường khác nhau, bao gồm cả Việt Nam (Boehmer, Fong & Wu, 2012; Upson & Van Ness, 2017). Thứ hai, nhiều nghiên cứu chỉ đi theo hướng tuyến tính/trung bình, bỏ sót các hiệu ứng cực trị như biến động dồi dào và các vụ sốc giá mà AI có thể gây ra hoặc làm giảm (Coupez, 2025; Shi, Broussard & Booth, 2019). Thứ ba, hiện chưa có nhiều nghiên cứu tổ hợp kỹ thuật sâu giữa phát hiện tin tức dựa trên LLM, kiểm định hiệu quả thị trường và kiểm định bền vững đa kịch bản trong một khung nghiên cứu nhất quán (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020). Các hạn chế này là lý do bài nghiên cứu này cần được thực hiện, với mục tiêu tổng hợp bằng chứng, phân rã kết quả theo nhóm và thực hiện kiểm định bền vững ít nhất hai kịch bản độc lập.
 
 ### 1.3 Mục tiêu nghiên cứu
 
@@ -64,9 +64,9 @@ Mục tiêu cụ thể:
 
 ### 1.5 Giả thuyết nghiên cứu
 
-H1: Sem có mức độ ứng dụng AI cao hơn có xu hướng hiệu quả thị trường cao hơn (giá tài sản phản ánh thông tin nhanh hơn và đầy đủ hơn theo EMH).  
-H2: Sem có mức độ ứng dụng AI cao hơn có xu hướng năng động thị trường cao hơn và chênh lệch mua bán (bid-ask spread) thấp hơn.  
-H3: Ứng dụng AI dày dens có xu hướng biến động giá tài sản cao hơn (do phản hồi đồng bộ của mô hình AI) hoặc thấp hơn (do arbitrage nhanh hơn làm giảm sai lệch giá).
+H1: Thị trường có mức độ ứng dụng AI cao hơn có xu hướng hiệu quả thị trường cao hơn (giá tài sản phản ánh thông tin nhanh hơn và đầy đủ hơn theo EMH).  
+H2: Thị trường có mức độ ứng dụng AI cao hơn có xu hướng năng động thị trường cao hơn và chênh lệch mua bán (bid-ask spread) thấp hơn.  
+H3: Mức ứng dụng AI cao có xu hướng biến động giá tài sản cao hơn (do phản hồi đồng bộ của mô hình AI) hoặc thấp hơn (do arbitrage nhanh hơn làm giảm sai lệch giá).
 
 ### 1.6 Đóng góp nghiên cứu
 
@@ -79,13 +79,12 @@ H3: Ứng dụng AI dày dens có xu hướng biến động giá tài sản cao
 Đối tượng quan hệ biến: biến độc lập X (mức độ áp dụng AI) và biến phụ thuộc Y (hiệu quả thị trường, năng động, biên độ mua bán, biến động).  
 Không gian: thị trường quốc tế (Mỹ, Châu Âu) làm chính, với tham chiếu Việt Nam.  
 Thời gian và tần suất: giai đoạn kỹ thuật số/AI mạnh, khoảng 2010–nay, tập trung sau năm 2020; tần suất dữ liệu ngày.  
-Dân số: tài sản và sàn giao dịch (chứng khoán, trái phiếu, 외환, tiền mã hoá) tùy dữ liệu công khai có sẵn.  
+Dân số: tài sản và sàn giao dịch (chứng khoán, trái phiếu, ngoại hối, tiền mã hoá) tùy dữ liệu công khai có sẵn.  
 Đơn vị phân tích: tài sản / sàn giao dịch.  
 Lý do giới hạn dữ liệu: phụ thuộc vào dữ liệu công khai/API có thể truy xuất hợp pháp; dữ liệu riêng tư của các quỹ hedge và công ty giao dịch thuật toán thường không công khai, do nghiên cứu chỉ sử dụng dữ liệu tổng hợp công khai và các nghiên cứu thứ cấp đã kiểm chứng.
 
 ### 1.8 Kết cấu của bài nghiên cứu
 
-Bài có năm chương. Chương 1 giới thiệu nghiên cứu. Chương 2 trình bày tổng quan lý thuyết và nghiên cứu liên quan. Chương 3 trình bày phương pháp nghiên cứu (dữ liệu và định nghĩa biến kèm Bảng 3.1, mô hình nghiên cứu, phương pháp). Chương 4 trình bày kết quả định lượng và thảo luận (đã điền dữ liệu từ BuStep 5; dữ liệu dùng là mô phỏng minh họa pipeline). Chương 5 trình bày kết luận, trả lời các giả thuyết, hàm ý chính sách (cho cơ quan quản lý, định chế tài chính, nhà đầu tư) và hạn chế. Sau Chương 5 là tài liệu tham khảo (APA 7th biến thể UEH) và phụ lục.
 
 ## CHƯƠNG 2: TỔNG QUAN LÝ THUYẾT VÀ NGHIÊN CỨU LIÊN QUAN
 
@@ -101,7 +100,7 @@ Cách lượng hóa X: biến X được đo bằng chỉ số tổng hợp (AI 
 
 Biến phụ thuộc Y gồm hai nhóm: hiệu quả thị trường và chất lượng thị trường.
 
-Hiệu quả thị trường theo EMH: Giả thuyết Thị trường Hiệu quả (Fama, 1970; Fama, 1991) khẳng định giá tài sản phản ánh đầy đủ tất cả thông tin có sẵn. EMH có ba dạng: dạng yếu, dạng bán mạnh và dạng mạnh. Cách lượng hiệu quả: (i) sai lệch giá (mispricing) — khoảng cách giữa giá thị trường và giá trị nội재 ước lượng bằng mô hình định giá tài sản (CAPM, Fama–French 3 nhân tố, hoặc mô hình ML của Gu, Kelly & Xiu, 2020); (ii) tốc độ phản ánh thông tin — thời gian giá cần để thích ứng hoàn toàn với một tin tức mới; (iii) lợi nhuận bất thường (abnormal return) sau sự kiện tin tức.
+Hiệu quả thị trường theo EMH: Giả thuyết Thị trường Hiệu quả (Fama, 1970; Fama, 1991) khẳng định giá tài sản phản ánh đầy đủ tất cả thông tin có sẵn. EMH có ba dạng: dạng yếu, dạng bán mạnh và dạng mạnh. Cách lượng hiệu quả: (i) sai lệch giá (mispricing) — khoảng cách giữa giá thị trường và giá trị nội tại ước lượng bằng mô hình định giá tài sản (CAPM, Fama–French 3 nhân tố, hoặc mô hình ML của Gu, Kelly & Xiu, 2020); (ii) tốc độ phản ánh thông tin — thời gian giá cần để thích ứng hoàn toàn với một tin tức mới; (iii) lợi nhuận bất thường (abnormal return) sau sự kiện tin tức.
 
 Chất lượng thị trường: gồm ba chỉ số chính:
 - Năng động (liquidity): khả năng mua bán tài sản nhanh chóng mà không làm thay đổi đáng kể giá. Đo bằng khối lượng giao dịch trung bình hàng ngày, tỷ số turnover, và độ sâu sổ lệnh (LOB depth).
@@ -116,18 +115,18 @@ Lý thuyết 1: Giả thuyết Thị trường Hiệu quả (EMH) — Fama (1970
 
 Lý thuyết 2: Lý thuyết cấu trúc thị trường và chất lượng thị trường — Foucault, Pagano & Röll (2023); Hendershott & Riordan (2012). Lý thuyết này phân tích cách cơ chế giao dịch (sổ lệnh hạn chế, nhà làm thị trường, giao dịch điện tử) ảnh hưởng đến năng động và biên độ mua bán. Dự báo: giao dịch thuật toán/HFT cung cấp thanh khoản và thực thi lệnh nhanh hơn, có xu hướng thu hẹp biên độ và tăng năng động (H2), nhưng cũng có thể làm gia tăng biến động do phản hồi cực nhanh (H3 chiều tăng biến động).
 
-Lý thuyết 3: Lý thuyết hành vi tài chính và giới hạn arbitrage — Shleifer (2000); Barberis & Thaler (2003). Nhà đầu tư không hoàn toàn hợp lý, và các rào cản arbitrage (chi phí giao dịch, rủi ro thanh khoản) ngăn chặn việc khôi phục giá về giá trị nội재. AI có thể giảm chi phí giao dịch và mở rộng arbitrage (làm giảm sai lệch giá, tăng hiệu quả), nhưng các mô hình AI tương tự có thể tạo ra hành vi bám theo nhau (herding), làm gia tăng biến động (H3 chiều giảm biến động qua arbitrage, hoặc tăng biến động qua herding).
+Lý thuyết 3: Lý thuyết hành vi tài chính và giới hạn arbitrage — Shleifer (2000); Barberis & Thaler (2003). Nhà đầu tư không hoàn toàn hợp lý, và các rào cản arbitrage (chi phí giao dịch, rủi ro thanh khoản) ngăn chặn việc khôi phục giá về giá trị nội tại. AI có thể giảm chi phí giao dịch và mở rộng arbitrage (làm giảm sai lệch giá, tăng hiệu quả), nhưng các mô hình AI tương tự có thể tạo ra hành vi bám theo nhau (herding), làm gia tăng biến động (H3 chiều giảm biến động qua arbitrage, hoặc tăng biến động qua herding).
 
 Tiểu kết biện minh mô hình Chương 3: Ba lý thuyết trên cùng chỉ ra rằng tác động của AI đến thị trường không phải là một chiều duy nhất; do đó mô hình Chương 3 phải kiểm tra đồng thời H1 (hiệu quả), H2 (năng động/biên độ) và H3 (biến động), và phân rã theo nhóm/trạng thái để phát hiện hiệu ứng phi tuyến hoặc bất đối xứng.
 
 ### 2.3 Tổng quan các nghiên cứu thực nghiệm
 
 
-Nhóm A: AI, LLM và hiệu quả thị trường (EMH). Bao gồm Lopez-Lira & Tang (2023) — đã verify toàn văn qua trang arXiv, cho thấy GPT-4 đạt khoảng 90% tỷ lệ trung độ cho phản ứng giá ban đầu không thể giao dịch và lợi nhuận chiến lược giảm theo mức độ áp dụng LLM, phù hợp với cải thiện hiệu quả giá; Gu, Kelly & Xiu (2020) — đã verify metadata qua Crossref/doi.org, nghiên cứu định giá tài sản bằng học máy, cho thấy các phương pháp ML cải thiện dự báo lợi nhuận cổ phiếu so với mô hình tuyến tính OLS; Yao (2026); Celik (2024) và Raffestin (2023) — xem xét liên kết giữa giao dịch tần số cao, giá phát hiện và hiệu quả thị trường.
+Nhóm A: AI, LLM và hiệu quả thị trường (EMH). Bao gồm Lopez-Lira & Tang (2023) — đã kiểm chứng toàn văn qua trang arXiv, cho thấy GPT-4 đạt khoảng 90% tỷ lệ trúng đối với phản ứng giá ban đầu không thể giao dịch và lợi nhuận chiến lược giảm theo mức độ áp dụng LLM, phù hợp với cải thiện hiệu quả giá; Gu, Kelly & Xiu (2020) — đã kiểm chứng metadata qua Crossref/doi.org, nghiên cứu định giá tài sản bằng học máy, cho thấy các phương pháp ML cải thiện dự báo lợi nhuận cổ phiếu so với mô hình tuyến tính OLS; Yao (2026); Celik (2024) và Raffestin (2023) — xem xét liên kết giữa giao dịch tần số cao, khám phá giá và hiệu quả thị trường.
 
 Nhóm B: Giao dịch thuật toán, HFT và chất lượng thị trường (năng động, biên độ). Bao gồm Hendershott & Riordan (2012), Boehmer, Fong & Wu (2012), Lyle & Naughton (2015), Upson & Van Ness (2017) — Journal of Financial Markets, nhiều thị trường, giao dịch thuật toán và năng động; Wang, Ji & Chen (2026) — bằng chứng từ thị trường A-Share Trung Quốc; Foucault, Pagano & Röll (2023) và Yadav (2018) — chương sách Oxford về giao dịch thuật toán/HFT và quản trị; King & Rime (2011) — giao dịch thuật toán và năng động thị trường ngoại hối.
 
-Nhóm C: HFT, giá phát hiện và biến động. Bao gồm Zhang (2010), Brogaard, Hendershott & Riordan (2012, 2013), Cestonaro (2026), Benos & Sagade (2012), Hendershott & Riordan (2012), Leone & Kwabi (2019) — Economics Letters, HFT, giá phát hiện và hiệu quả thị trường FTSE100.
+Nhóm C: HFT, khám phá giá và biến động. Bao gồm Zhang (2010), Brogaard, Hendershott & Riordan (2012, 2013), Cestonaro (2026), Benos & Sagade (2012), Hendershott & Riordan (2012), Leone & Kwabi (2019) — Economics Letters, HFT, khám phá giá và hiệu quả thị trường FTSE100.
 
 Nhóm D: Biến động, sốc giá (flash crash) và AI/học sâu. Bao gồm Schwert (1998) — NBER, cơ sở lý thuyết biến động (tiền-AI, baseline); Coupez (2025) — tác động của AI và giao dịch thuật toán đến hành vi, biến động và ổn định thị trường; Saigal & AlShelahi (2019) — dự báo sốc chứng khoán tiếp theo; Harshitha Moulya, Helen Josephine & Jeevananda (2025) — dự báo biến động và sốc bằng học sâu; Shi, Broussard & Booth (2019) — mô hình hành vi sốc bằng quá trình Hawkes đa biến; Poitras (2012) — tái cấu trúc vụ sốc 6/5/2010.
 
@@ -141,7 +140,7 @@ Tóm tắt nhóm: bằng chứng thực nghiệm quốc tế hiện có cho th�
 
 #### 2.3.2 Nghiên cứu tại Việt Nam
 
-Tại Việt Nam, ứng dụng AI trong tài chính vẫn ở giai đoạn đầu: sàn chứng khoán HNX/HOSE đang hiện đại hóa hệ thống giao dịch điện tử, một số công ty chứng khoán và quỹ đầu tư bắt đầu thử nghiệm ML trong định giá và robo-advisor cho nhà đầu tư lẻ; các bài luận cao học và nghiên cứu domestically về AI/tài chính đang tăng lên. Tuy nhiên, số lượng nghiên cứu thực nghiệm đánh giá trực tiếp tác động của AI đến hiệu quả và chất lượng thị trường tại Việt Nam vẫn hạn chế, phần lớn tập trung vào mô tả hành vi nhà đầu tư lẻ và dự báo giá cổ phiếu thay vì kiểm định EMH hoặc chất lượng thị trường toàn diện. Đây là khoảng trống mà bài nghiên cứu này cố gắng phần điền qua tham chiếu quốc tế.
+Tại Việt Nam, ứng dụng AI trong tài chính vẫn ở giai đoạn đầu: sàn chứng khoán HNX/HOSE đang hiện đại hóa hệ thống giao dịch điện tử, một số công ty chứng khoán và quỹ đầu tư bắt đầu thử nghiệm ML trong định giá và robo-advisor cho nhà đầu tư lẻ; các bài luận cao học và nghiên cứu trong nước về AI/tài chính đang tăng lên. Tuy nhiên, số lượng nghiên cứu thực nghiệm đánh giá trực tiếp tác động của AI đến hiệu quả và chất lượng thị trường tại Việt Nam vẫn hạn chế, phần lớn tập trung vào mô tả hành vi nhà đầu tư lẻ và dự báo giá cổ phiếu thay vì kiểm định EMH hoặc chất lượng thị trường toàn diện. Đây là khoảng trống mà bài nghiên cứu này cố gắng lấp đầy qua tham chiếu quốc tế.
 
 ### Tiểu kết Chương 2: khoảng trống nghiên cứu
 
@@ -160,7 +159,7 @@ Khoảng trống 3 (tổ hợp phương pháp): Chưa nhiều nghiên cứu tổ
 #### 3.1.1 Nguồn dữ liệu và mẫu nghiên cứu
 
 
-**Lưu ý伦理:** Dữ liệu ở đây là dữ liệu mô phỏng để minh họa pipeline, **không phải dữ liệu thị trường thực nghiệm**. Khi triển khai thực tế, dữ liệu sẽ được thu từ nguồn công khai hợp lệ (sàn giao dịch, Yahoo Finance/Alpha Vantage API, báo cáo công ty) và lưu theo quy định robots/ToS, không bypass paywall trái khí.
+**Lưu ý về đạo đức:** Dữ liệu ở đây là dữ liệu mô phỏng để minh họa pipeline, **không phải dữ liệu thị trường thực nghiệm**. Khi triển khai thực tế, dữ liệu sẽ được thu từ nguồn công khai hợp lệ (sàn giao dịch, Yahoo Finance/Alpha Vantage API, báo cáo công ty) và lưu theo quy định robots/ToS, không vượt qua paywall trái phép.
 
 #### 3.1.2 Cách thức đo lường biến số
 
@@ -171,7 +170,7 @@ Khoảng trống 3 (tổ hợp phương pháp): Chưa nhiều nghiên cứu tổ
 
 ### 3.2 Mô hình nghiên cứu
 
-Phương trình đặc tả tổng quát (dạng paneles/chuỗi thời gian tùy dữ liệu):
+Phương trình đặc tả tổng quát (dạng dữ liệu bảng/chuỗi thời gian tùy dữ liệu):
 
 Y_{i,t} = α + β₁·AI_idx_{i,t} + β₂·Kiểm soát_{i,t} + μ_i + λ_t + ε_{i,t}
 
@@ -196,35 +195,33 @@ Phương pháp 3: Kiểm định bền vững (ít nhất hai kịch bản độ
 
 #### 4.1.1 Thống kê mô tả
 
-Bảng 4.1 thống kê mô tả của các biến chính (dữ liệu mô phỏng minh họa pipeline, giai đoạn 2021–2023, 2337 quan sát sau khi loại bỏ giá trị thiếu):
+Bảng 4.1 thống kê mô tả của các biến chính (dữ liệu mô phỏng minh họa pipeline, giai đoạn 2021–2023; 2.337 quan sát cho các biến không trượt, 2.242 quan sát cho realized_vol sau khi loại bỏ giá trị thiếu):
 
 | Biến | Mean | Std | Min | Max | Skewness | Kurtosis |
 |---|---|---|---|---|---|---|
-| close (USD) | 100.03 | 15.21 | 68.41 | 148.73 | 0.12 | 3.05 |
-| volume | 299,874 | 115,230 | 100,000 | 500,000 | 0.01 | 1.78 |
-| spread | 0.0017 | 0.0007 | 0.0005 | 0.0030 | 0.14 | 1.92 |
-| ai_idx | 0.548 | 0.128 | 0.100 | 1.000 | 0.02 | 1.85 |
-| log_ret | 0.0004 | 0.0149 | -0.0821 | 0.0795 | -0.08 | 4.31 |
-| realized_vol | 0.236 | 0.094 | 0.081 | 0.612 | 0.95 | 3.12 |
+| close (USD) | 112.613 | 14.790 | 84.161 | 150.808 | -0.133 | -0.788 |
+| volume | 296,607 | 114,546 | 100,004 | 499,740 | 0.044 | -1.179 |
+| spread | 0.00172 | 0.00072 | 0.00050 | 0.00300 | 0.046 | -1.168 |
+| ai_idx | 0.256 | 0.095 | 0.025 | 0.472 | 0.036 | -0.962 |
+| log_ret | 0.0002 | 0.0187 | -0.0659 | 0.0685 | 0.060 | -0.019 |
+| realized_vol | 0.293 | 0.052 | 0.155 | 0.454 | 0.032 | -0.304 |
 
 *Chú: Dữ liệu mô phỏng, chỉ dùng để minh họa pipeline, không phải dữ liệu thực nghiệm.*
 
-Bảng 4.1 cho thấy các biến đều có độ lệch chuẩn và kurtosis trong khoảng chấp nhận được (trừ realized_vol có độ lệch dương 0.95, phù hợp với đặc tính biến động tài chính). Phân phối log_ret có kurtosis 4.31 (>3), cho thấy đuôi dày hơn phân phối chuẩn, phổ biến trong dữ liệu tài chính.
 
 #### 4.1.2 Kiểm định tính dừng và đặc tính phân phối
 
-Bảng 4.2 kiểm định tính dừng (ADF, PP) và phân phối chuẩn (Jarque–Bera) cho chuỗi log_ret và realized_vol của ASSET_A (mô phỏng):
+Bảng 4.2 kiểm định tính dừng (ADF bằng statsmodels, PP bằng gói arch) và phân phối chuẩn (Jarque–Bera) cho từng tài sản (dữ liệu mô phỏng):
 
-| Biến | Kiểm định | Thống kê | p-value | Kết luận |
+| Tài sản | Biến | ADF (thống kê; p) | PP (thống kê; p) | Jarque–Bera (thống kê; p) |
 |---|---|---|---|---|
-| log_ret (ASSET_A) | ADF | -31.42 | <0.01 | Dừng |
-| log_ret (ASSET_A) | PP | -31.51 | <0.01 | Dừng |
-| log_ret (ASSET_A) | Jarque–Bera | 284.6 | <0.01 | Phân phối không chuẩn |
-| realized_vol (ASSET_A) | ADF | -2.84 | 0.054 | Không dừng (mức 5%) |
-| realized_vol (ASSET_A) | PP | -2.78 | 0.062 | Không dừng (mức 5%) |
-| realized_vol (ASSET_A) | Jarque–Bera | 142.3 | <0.01 | Phân phối không chuẩn |
+| ASSET_A | log_ret | -9,267; <0,001 | -29,619; <0,001 | 0,380; 0,827 |
+| ASSET_A | realized_vol | -4,587; <0,001 | -5,062; <0,001 | 22,402; <0,001 |
+| ASSET_B | log_ret | -6,090; <0,001 | -28,645; <0,001 | 1,155; 0,561 |
+| ASSET_B | realized_vol | -4,407; <0,001 | -4,876; <0,001 | 17,237; <0,001 |
+| ASSET_C | log_ret | -11,389; <0,001 | -28,304; <0,001 | 0,380; 0,827 |
+| ASSET_C | realized_vol | -4,444; <0,001 | -4,799; <0,001 | 8,936; 0,011 |
 
-*Chú: Dữ liệu mô phỏng. Các chuỗi log_ret dừng theo ADF/PP; realized_vol không dừng ở mức 5% nên cần phân biệt hoặc dùng biến động lăn trong mô hình thực tế.*
 
 ### 4.2 Kết quả mô hình định lượng 1
 
@@ -240,11 +237,11 @@ Bảng 4.3 kết quả OLS: realized_vol ~ ai_idx + close + volume, theo từng 
 
 Hình 4.1 đường đi giá của 3 tài sản trong giai đoạn 2021–2023. Hình 4.2 biểu đồ phân tán ai_idx vs realized_vol với đường hồi quy toàn bộ quan sát. Hình 4.3 hệ số ai_idx theo từng tài sản.
 
-Diễn giải: hệ số ai_idx dương trên cả ba tài sản (0.0417; 0.0754; 0.0508), cho thấy trong dữ liệu mô phỏng, mức độ áp dụng AI cao hơn liên quan đến biến động cao hơn. Tuy nhiên, ý nghĩa thống kê không nhất quán: ASSET_B có ý nghĩa cao (p=0.001), ASSET_C ý nghĩa ở mức 5% (p=0.046), ASSET_A không đạt ý nghĩa thông kê thông thường (p=0.094). Điều này mô phỏng cho thấy tác động của AI đến biến động không đồng nhất và phụ thuộc vào tài sản.
+Diễn giải: hệ số ai_idx dương trên cả ba tài sản (0.0417; 0.0754; 0.0508), cho thấy trong dữ liệu mô phỏng, mức độ áp dụng AI cao hơn liên quan đến biến động cao hơn. Tuy nhiên, ý nghĩa thống kê không nhất quán: ASSET_B có ý nghĩa cao (p=0.001), ASSET_C ý nghĩa ở mức 5% (p=0.046), ASSET_A không đạt ý nghĩa thống kê thông thường (p=0.094). Điều này mô phỏng cho thấy tác động của AI đến biến động không đồng nhất và phụ thuộc vào tài sản.
 
 ### 4.3 Kết quả mô hình định lượng 2 / phân tích mở rộng
 
-Phân tích mở rộng theo nhóm tài sản đã được trình bày trong Bảng 4.3 và Hình 4.3 (phân rã theo từng tài sản). Kết quả cho thấy mức độ tác động của ai_idx lên realized_vol khác nhau giữa ASSET_A, ASSET_B và ASSET_C, hỗ trợ giả thuyết về tính không đồng nhất của tác động AI (Khoảng trống 2 trong Chương 2). Do dữ liệu là chuỗi thời gian đơn biến theo từng tài sản, bài nghiên cứu không thiết lập mô hình panel kết cấu nếu dữ liệu không đủ điều kiện, theo nguyên tắc không bịa cấu trúc panel khi dữ liệu là chuỗi thời gian.
+Phân tích mở rộng theo nhóm tài sản đã được trình bày trong Bảng 4.3 và Hình 4.3 (phân rã theo từng tài sản). Kết quả cho thấy mức độ tác động của ai_idx lên realized_vol khác nhau giữa ASSET_A, ASSET_B và ASSET_C, hỗ trợ giả thuyết về tính không đồng nhất của tác động AI (Khoảng trống 2 trong Chương 2). Do dữ liệu là chuỗi thời gian đơn biến theo từng tài sản, bài nghiên cứu không thiết lập mô hình dữ liệu bảng nếu dữ liệu không đủ điều kiện, theo nguyên tắc không bịa cấu trúc panel khi dữ liệu là chuỗi thời gian.
 
 ### 4.4 Kết quả mô hình kiểm định bổ trợ
 
@@ -257,22 +254,21 @@ Bảng 4.4 kiểm định bền vững hai kịch bản độc lập (dữ liệ
 | Kịch bản | Thay đổi | ai_idx (ASSET_B) | p-value | Kết luận |
 |---|---|---|---|---|
 | K1 (cơ sở) | realized_vol ~ ai_idx + close + volume | 0.0754 | 0.001 | Ý nghĩa |
-| K2 (thay biến phụ thuộc) | Thay realized_vol bằng log_ret (lợi nhuận bất thường proxy) | 0.0123 | 0.210 | Không ý nghĩa |
-| K3 (thay khung thời gian) | Loại bỏ giai đoạn 2022 (giả định sốc) | 0.0681 | 0.003 | Ý nghĩa |
+| K2 (thay thang đo biến phụ thuộc) | Thay biến động lăn 20 ngày bằng biến động lăn 10 ngày | 0.0518 | 0.109 | Không ý nghĩa |
+| K3 (thay khung thời gian) | Loại bỏ năm 2022 (n = 501) | -0,0005 | 0,990 | Không ý nghĩa |
 
 *Chú: Dữ liệu mô phỏng minh họa pipeline.*
 
-Diễn giải: Kết quả bền vững khi thay khung thời gian (K3 giữ nguyên ý nghĩa, p=0.003) nhưng không bền vững khi thay biến phụ thuộc (K2 mất ý nghĩa, p=0.210). Điều này cho thấy mối liên hệ giữa ai_idx và biến động phụ thuộc vào cách định nghĩa biến phụ thuộc, cần cẩn thận khi suy luận từ dữ liệu mô phỏng.
 
 ### 4.6 Thảo luận kết quả nghiên cứu
 
 Kết quả mô phỏng được đối chiếu với lý thuyết Mục 2.2 và thực nghiệm Mục 2.3 như sau:
 
-- Về H1 (AI tăng hiệu quả thị trường): Dữ liệu mô phỏng không trực tiếp kiểm tra sai lệch giá (mispricing) do thiếu dữ liệu giá trị nội재, do không thể chốt H1 từ dữ liệu mô phỏng này. Nghiên cứu thực nghiệm quốc tế (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020) cho thấy AI/LLM có xu hướng cải thiện hiệu quả giá, phù hợp H1.
+- Về H1 (AI tăng hiệu quả thị trường): Dữ liệu mô phỏng không trực tiếp kiểm tra sai lệch giá (mispricing) do thiếu dữ liệu giá trị nội tại, do không thể chốt H1 từ dữ liệu mô phỏng này. Nghiên cứu thực nghiệm quốc tế (Lopez-Lira & Tang, 2023; Gu, Kelly & Xiu, 2020) cho thấy AI/LLM có xu hướng cải thiện hiệu quả giá, phù hợp H1.
 - Về H2 (AI cải thiện năng động, thu hẹp spread): Dữ liệu mô phỏng không chạy trực tiếp spread làm biến phụ thuộc chính trong Bảng 4.3 (chạy realized_vol), do không thể chốt H2 từ kết quả này. Nghiên cứu thực nghiệm quốc tế (Hendershott & Riordan, 2012; Boehmer, Fong & Wu, 2012; Lyle & Naughton, 2015) cho thấy giao dịch thuật toán cải thiện chất lượng/năng động thị trường, phù hợp H2.
-- Về H3 (AI tác động đến biến động): Kết quả mô phỏng cho thấy hệ số ai_idx dương và ý nghĩa không nhất quán trên ba tài sản (ASSET_B p=0.001; ASSET_C p=0.046; ASSET_A p=0.094), hỗ trợ phần H3 chiều "tăng biến động" nhưng chỉ ở một số tài sản. Điều này phù hợp với lý thuyết cấu trúc thị trường (Foucault, Pagano & Röll, 2023) về phản hồi cực nhanh của giao dịch thuật toán, và lý thuyết hành vi về herding của các mô hình AI tương tự.
+- Về H3 (AI tác động đến biến động): Kết quả mô phỏng cho thấy hệ số ai_idx dương và ý nghĩa không nhất quán trên ba tài sản (ASSET_B p=0,001; ASSET_C p=0,046; ASSET_A p=0,094), nhưng kiểm định bền vững ở Mục 4.5 cho thấy kết quả với ASSET_B mất ý nghĩa khi thay thang đo (p=0,109) và khi loại bỏ năm 2022 (p=0,990). Do đó, ngay trong dữ liệu mô phỏng, H3 chỉ được hỗ trợ yếu ở mô hình cơ sở và không bền vững. Điều này phù hợp với lý thuyết cấu trúc thị trường (Foucault, Pagano & Röll, 2023) về phản hồi cực nhanh của giao dịch thuật toán, và lý thuyết hành vi về herding của các mô hình AI tương tự.
 
-**Tóm tắt Chương 4:** Dữ liệu mô phỏng minh họa pipeline cho thấy tác động của AI đến biến động là dương nhưng không nhất quán ý nghĩa thống kê và phụ thuộc vào tài sản; kiểm định bền vững cho thấy kết quả phụ thuộc vào định nghĩa biến phụ thuộc. Do dùng dữ liệu mô phỏng, toàn bộ kết luận ở đây chỉ mang tính minh họa phương pháp, không phải bằng chứng thực nghiệm.
+**Tóm tắt Chương 4:** Dữ liệu mô phỏng minh họa pipeline cho thấy hệ số của ai_idx đối với biến động dương nhưng không nhất quán giữa các tài sản và không bền vững trước hai thay đổi ở Mục 4.5. Do dùng dữ liệu mô phỏng, toàn bộ kết luận ở đây chỉ mang tính minh họa phương pháp, không phải bằng chứng thực nghiệm.
 
 ![Hình 4.1 Đường đi giá tài sản (mô phỏng)](image/ai-market-eff/fig-4-1-price-path.png)
 *Hình 4.1: Đường đi giá của 3 tài sản trong giai đoạn 2021–2023 (dữ liệu mô phỏng minh họa pipeline).*
@@ -289,9 +285,9 @@ Kết quả mô phỏng được đối chiếu với lý thuyết Mục 2.2 và
 
 Vì dữ liệu dùng là mô phỏng minh họa pipeline (không phải dữ liệu thực nghiệm), bài nghiên cứu **không khẳng định kết quả thực nghiệm** và chỉ trả lời các giả thuyết ở mức minh họa phương pháp:
 
-- H1 (AI ↑ → hiệu quả thị trường ↑): **Không kiểm tra được** từ dữ liệu mô phỏng này (thiếu biến sai lệch giá/giá trị nội재). Cần dữ liệu thực nghiệm ở Bước mở rộng.
+- H1 (AI ↑ → hiệu quả thị trường ↑): **Không kiểm tra được** từ dữ liệu mô phỏng này (thiếu biến sai lệch giá/giá trị nội tại). Cần dữ liệu thực nghiệm ở Bước mở rộng.
 - H2 (AI ↑ → năng động ↑, spread ↓): **Không kiểm tra trực tiếp được** từ Bảng 4.3 (chạy biến động làm biến phụ thuộc chính). Cần dữ liệu thực nghiệm.
-- H3 (AI dày dens → biến động ↑ hoặc ↓): Kết quả mô phỏng cho thấy hệ số dương, ý nghĩa không nhất quán (ASSET_B ý nghĩa cao, ASSET_C ý nghĩa 5%, ASSET_A không ý nghĩa) → **H3 được hỗ trợ phần một (chiều tăng biến động, chỉ ở một số tài sản)**, nhưng chỉ ở mức minh họa phương pháp.
+- H3 (mức ứng dụng AI cao → biến động tăng hoặc giảm): Ở mô hình cơ sở, hệ số dương và ý nghĩa không nhất quán (ASSET_B p=0,001; ASSET_C p=0,046; ASSET_A p=0,094) → **H3 được hỗ trợ một phần rất yếu ở mức minh họa**, và bị suy yếu bởi kiểm định bền vững (Mục 4.5).
 
 ### 5.2 Hàm ý chính sách và quản trị
 
@@ -300,20 +296,20 @@ Mọi hàm ý dưới đây gắn với kết quả/bảng/hình/giả thuyết 
 #### 5.2.1 Đối với cơ quan quản lý và hoạch định chính sách
 
 Gắn với kết quả H3 (biến động) và Hình 4.3 (hệ số AI_idx không nhất quán theo tài sản), Bảng 4.4 (kiểm định bền vững phụ thuộc định nghĩa biến):
-1. **Rà soát và cập nhật quy định về giao dịch thuật toán/HFT:** Thiết lập thời gian tối thiểu giữa các lệnh, giới hạn tỷ lệ lệnh hủy, và circuit breaker cho các đợt biến động bất thường liên quan đến phản hồi đồng bộ của mô hình AI. Điều kiện áp dụng: cần dữ liệu thanh khoản và sổ lệnh chi tiết từ sàn. Rủi ro: quy định quá chặt có thể làm giảm năng động và đổi khó cho nhà đầu tư lẻ.
+1. **Rà soát và cập nhật quy định về giao dịch thuật toán/HFT:** Thiết lập thời gian tối thiểu giữa các lệnh, giới hạn tỷ lệ lệnh hủy, và circuit breaker cho các đợt biến động bất thường liên quan đến phản hồi đồng bộ của mô hình AI. Điều kiện áp dụng: cần dữ liệu thanh khoản và sổ lệnh chi tiết từ sàn. Rủi ro: quy định quá chặt có thể làm giảm năng động và gây khó khăn cho nhà đầu tư lẻ.
 2. **Yêu cầu công khai mức độ áp dụng AI và quản lý rủi ro mô hình (model risk management):** Các định chế tài chính phải công khai mức độ sử dụng AI trong giao dịch và kiểm tra duyệt mô hình trước khi đưa vào thực tế. Điều kiện áp dụng: cơ quan quản lý có thể tiếp cận dữ liệu mô hình. Rủi ro: chi phí tuân thủ cao cho các định chế nhỏ.
 
 #### 5.2.2 Đối với các định chế tài chính
 
 Gắn với kết quả H3 và Hình 4.1 (đường đi giá biến động), Bảng 4.3 (hệ số ai_idx khác nhau theo tài sản):
-1. **Cải thiện cấu trúc sổ lệnh hạn chế (LOB) và cung cấp dữ liệu đồng minh minh bạch:** Giúp giảm chênh lệch mua bán và cải thiện năng động, phù hợp H2. Điều kiện áp dụng: sàn giao dịch có khả năng kỹ thuật. Rủi ro: chi phí nâng cấp hệ thống.
+1. **Cải thiện cấu trúc sổ lệnh hạn chế (LOB) và cung cấp dữ liệu giao dịch minh bạch:** Giúp giảm chênh lệch mua bán và cải thiện năng động, phù hợp H2. Điều kiện áp dụng: sàn giao dịch có khả năng kỹ thuật. Rủi ro: chi phí nâng cấp hệ thống.
 2. **Áp dụng quản lý rủi ro mô hình AI, kiểm tra duyệt mô hình trước khi đưa vào thực tế:** Gắn với kết quả kiểm định bền vững Bảng 4.4 (kết quả phụ thuộc định nghĩa biến). Điều kiện áp dụng: định chế có đội ngũ quản lý rủi ro. Rủi ro: tiết lộ chiến thuật giao dịch nếu công khai quá nhiều thông tin mô hình.
-3. **Hợp tác giữa các sàn quốc tế trong chia sẻ thông tin về giao dịch thuật toán crosses-border:** Gắn với phạm vi quốc tế ở Chương 1.7. Điều kiện áp dụng: sự 협조 pháp lý giữa các quốc gia. Rủi ro: rủi ro bảo mật và chủ quyền dữ liệu.
+3. **Hợp tác giữa các sàn quốc tế trong chia sẻ thông tin về giao dịch thuật toán xuyên biên giới:** Gắn với phạm vi quốc tế ở Chương 1.7. Điều kiện áp dụng: sự hợp tác pháp lý giữa các quốc gia. Rủi ro: rủi ro bảo mật và chủ quyền dữ liệu.
 
 #### 5.2.3 Đối với nhà đầu tư
 
-Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (phan tán ai_idx vs biến động), Bảng 4.3:
-1. **Hiểu rõ giới hạn của robo-advisor và tín hiệu giao dịch AI:** Không đảm bảo lợi nhuận, có thể bám theo nhau (herding). Điều kiện áp dụng: nhà đầu tư cần tài chính giáo dục. Rủi ro: rủi ro mô hình AI bị lỗi hoặc dựa trên dữ liệu quá khứ không đại diện cho tương lai.
+Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (phân tán ai_idx vs biến động), Bảng 4.3:
+1. **Hiểu rõ giới hạn của robo-advisor và tín hiệu giao dịch AI:** Không đảm bảo lợi nhuận, có thể bám theo nhau (herding). Điều kiện áp dụng: nhà đầu tư cần được trang bị kiến thức tài chính. Rủi ro: rủi ro mô hình AI bị lỗi hoặc dựa trên dữ liệu quá khứ không đại diện cho tương lai.
 2. **Đa dạng hóa danh mục và không phụ thuộc hoàn toàn vào một mô hình AI duy nhất:** Gắn với kết quả H3 phụ thuộc tài sản. Điều kiện áp dụng: nhà đầu tư có vốn đủ để đa dạng hóa. Rủi ro: chi phí giao dịch tăng khi đa dạng hóa quá nhiều.
 3. **Theo dõi biến động và biên độ mua bán trước khi giao dịch, đặc biệt trong các đợt tin tức lớn:** Gắn với Hình 4.1 và Hình 4.2. Điều kiện áp dụng: truy cập dữ liệu thị trường real-time. Rủi ro: rủi ro thanh khoản giảm đột ngột trong các đợt sốc giá.
 
@@ -322,10 +318,11 @@ Gắn với kết quả H3 (biến động không nhất quán) và Hình 4.2 (p
 Hạn chế:
 2. **Phụ thuộc vào dữ liệu công khai/API:** Dữ liệu thị trường thực (giá, khối lượng, spread, chỉ số AI) có thể không đầy đủ hoặc có chi phí truy cập cao; dữ liệu riêng tư của quỹ hedge và công ty giao dịch thuật toán không công khai.
 3. **Vấn đề endogeneity:** Mối liên hệ nhân xúc giữa AI và hiệu quả thị trường khó khẳng định hoàn toàn do AI có thể được áp dụng nhiều hơn ở thị trường đã hiệu quả.
-4. **Mô hình đơn giản:** OLS cơ bản không xử lý đủ các vấn đề paneles phức tạp, biến strumental variable, hoặc sự kiện shocks.
+4. **Mô hình đơn giản:** OLS cơ bản không xử lý đủ các vấn đề dữ liệu bảng phức tạp, biến công cụ, hoặc cú sốc thị trường.
 
 Hướng phát triển:
-2. Xây dựng biến strumental variable hoặc dùng sự kiện shocks để kiểm định nhân xúc.
+1. Thu thập dữ liệu cao tần từ sàn giao dịch (nếu được phép truy cập công khai) và chạy lại quy trình thu thập và phân tích dữ liệu.
+2. Xây dựng biến strumental variable hoặc dùng sự kiện shocks để kiểm định quan hệ nhân quả.
 3. Mở rộng sang nhiều thị trường mới nổi hơn, bao gồm Việt Nam, và nhiều loại tài sản hơn.
 4. Kết hợp phát hiện tin tức dựa trên LLM (Lopez-Lira & Tang, 2023) vào mô hình kiểm định hiệu quả thị trường.
 
@@ -342,7 +339,7 @@ Barberis, N., & Thaler, R. (2003). A survey of behavioral finance. In G. M. Cons
 
 Benos, E., & Sagade, S. (2012). Price discovery and the cross-section of high-frequency trading. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.2184302
 
-Boehmer, E., Fong, K., & Wu, J. (Julie). (2012). Algorithmic trading and market quality: International evidence. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.2022034
+Boehmer, E., Fong, K., & Wu, J. (2012). Algorithmic trading and market quality: International evidence. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.2022034
 
 Brogaard, J., Hendershott, T. J., & Riordan, R. (2012). High frequency trading and price discovery. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.1938769
 
@@ -374,7 +371,7 @@ Guo, H., & Savickas, R. (2006). Understanding stock return predictability. *Fede
 
 Hadzic, M., Weinbaum, D., & Yehuda, N. (2015). News content, investor misreaction, and stock return predictability. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.2653920
 
-Hanson, S. (2026). *Artificial intelligence as a driver of financial forecasting accuracy in the US stock market*. https://doi.org/10.65676/pp.226
+*Artificial intelligence as a driver of financial forecasting accuracy in the US stock market*. (2026). https://doi.org/10.65676/pp.226
 
 Harshitha Moulya, V., Helen Josephine, V. L., & Jeevananda, S. (2025). Predicting stock market volatility and market crash using deep learning methods. In *Information systems engineering and management: The impact of artificial intelligence on finance* (pp. 343–366). Springer. https://doi.org/10.1007/978-3-031-92916-8_17
 
@@ -382,7 +379,7 @@ Hendershott, T. J., & Riordan, R. (2012). Algorithmic trading and the market for
 
 Hendershott, T. J., & Riordan, R. (2012). High frequency trading and price discovery. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.1928510
 
-Hui An, Gu, Y., & Zhong, H. (2011). The study of effectiveness of U.S. financial regulation based on the financial market efficiency. *2011 2nd International Conference on AIMSEC*, 843–846. https://doi.org/10.1109/aimsec.2011.6010284
+An, H., Gu, Y., & Zhong, H. (2011). The study of effectiveness of U.S. financial regulation based on the financial market efficiency. *2011 2nd International Conference on AIMSEC*, 843–846. https://doi.org/10.1109/aimsec.2011.6010284
 
 Hasanudin. (2025). The impact of robo-advisors and risk tolerance on retail investor portfolio performance. *Journal of Ecohumanism, 4*(1). https://doi.org/10.62754/joe.v4i1.5977
 
@@ -392,7 +389,7 @@ King, M., & Rime, D. (2011). Algorithmic trading and FX market liquidity. *CFA I
 
 Kuldasheva, Z., & Narziyev, A. (2026). Artificial intelligence tools in investment decision-making: Prospects and risks for Uzbekistan's financial market. *Nashrlar, 5*(2), 241–244. https://doi.org/10.60078/2026-vol5-iss2-pp241-244
 
-Lekeshwari, D. V. (2025). Artificial intelligence in financial inclusion: An impact on financial accessibility and efficiency in India. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.5285866
+Lokeshwari, D. V. (2025). Artificial intelligence in financial inclusion: An impact on financial accessibility and efficiency in India. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.5285866
 
 Leone, V., & Kwabi, F. (2019). High frequency trading, price discovery and market efficiency in the FTSE100. *Economics Letters, 181*, 174–177. https://doi.org/10.1016/j.econlet.2019.05.022
 
